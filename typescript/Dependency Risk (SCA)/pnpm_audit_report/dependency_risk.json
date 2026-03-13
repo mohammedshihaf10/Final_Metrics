@@ -1,0 +1,13 @@
+{
+  "audit_returncode": 1,
+  "tree_returncode": 0,
+  "top_level_dependencies": 34,
+  "transitive_dependencies": 1946,
+  "vulnerability_summary": {
+    "info": 0,
+    "low": 4,
+    "moderate": 7,
+    "high": 26,
+    "critical": 1
+  }
+}

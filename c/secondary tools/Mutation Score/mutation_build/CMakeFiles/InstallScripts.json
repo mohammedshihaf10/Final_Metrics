@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Projects/Metrics_derived/c/secondary tools/Mutation Score/mutation_build/cmake_install.cmake",
+		"D:/Projects/Metrics_derived/c/secondary tools/Mutation Score/mutation_build/tests/cmake_install.cmake",
+		"D:/Projects/Metrics_derived/c/secondary tools/Mutation Score/mutation_build/fuzzing/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

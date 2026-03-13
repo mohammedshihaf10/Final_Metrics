@@ -1,0 +1,489 @@
+{
+  "definitions_total": 1001,
+  "definitions_covered": 903,
+  "definitions_with_covered_use": 836,
+  "definition_use_pairs_total": 6311,
+  "definition_use_pairs": [
+    {
+      "name": "sequence_length",
+      "def_line": 705,
+      "use_line": 728
+    },
+    {
+      "name": "sequence_length",
+      "def_line": 705,
+      "use_line": 757
+    },
+    {
+      "name": "sequence_length",
+      "def_line": 705,
+      "use_line": 812
+    },
+    {
+      "name": "second_code",
+      "def_line": 727,
+      "use_line": 743
+    },
+    {
+      "name": "second_code",
+      "def_line": 727,
+      "use_line": 745
+    },
+    {
+      "name": "second_code",
+      "def_line": 727,
+      "use_line": 753
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 609
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 613
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 618
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 624
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 629
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 635
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 643
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "use_line": 655
+    },
+    {
+      "name": "utf8_position",
+      "def_line": 704,
+      "use_line": 794
+    },
+    {
+      "name": "utf8_position",
+      "def_line": 704,
+      "use_line": 797
+    },
+    {
+      "name": "second_sequence",
+      "def_line": 726,
+      "use_line": 730
+    },
+    {
+      "name": "second_sequence",
+      "def_line": 726,
+      "use_line": 736
+    },
+    {
+      "name": "second_sequence",
+      "def_line": 726,
+      "use_line": 743
+    },
+    {
+      "name": "copy",
+      "def_line": 432,
+      "use_line": 459
+    }
+  ],
+  "uncovered_definitions": [
+    {
+      "name": "node",
+      "def_line": 243
+    },
+    {
+      "name": "if",
+      "def_line": 2010
+    },
+    {
+      "name": "void",
+      "def_line": 2919
+    },
+    {
+      "name": "NULL",
+      "def_line": 859
+    },
+    {
+      "name": "if",
+      "def_line": 2035
+    },
+    {
+      "name": "count",
+      "def_line": 2630
+    },
+    {
+      "name": "string",
+      "def_line": 242
+    },
+    {
+      "name": "const",
+      "def_line": 2311
+    },
+    {
+      "name": "return",
+      "def_line": 2070
+    },
+    {
+      "name": "break",
+      "def_line": 903
+    },
+    {
+      "name": "NULL",
+      "def_line": 824
+    },
+    {
+      "name": "char",
+      "def_line": 158
+    },
+    {
+      "name": "cJSON",
+      "def_line": 106
+    },
+    {
+      "name": "struct",
+      "def_line": 223
+    },
+    {
+      "name": "new_type",
+      "def_line": 2080
+    },
+    {
+      "name": "const",
+      "def_line": 2241
+    },
+    {
+      "name": "char",
+      "def_line": 2089
+    },
+    {
+      "name": "new_key",
+      "def_line": 2079
+    },
+    {
+      "name": "NULL",
+      "def_line": 2178
+    },
+    {
+      "name": "char",
+      "def_line": 2311
+    }
+  ],
+  "definitions": [
+    {
+      "name": "sequence_length",
+      "def_line": 705,
+      "covered_definition": true,
+      "covered_use_lines": [
+        705,
+        728,
+        757,
+        812
+      ]
+    },
+    {
+      "name": "second_code",
+      "def_line": 727,
+      "covered_definition": true,
+      "covered_use_lines": [
+        727,
+        743,
+        745,
+        753
+      ]
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "covered_definition": true,
+      "covered_use_lines": [
+        595,
+        609,
+        613,
+        618,
+        624,
+        629,
+        635,
+        643,
+        655
+      ]
+    },
+    {
+      "name": "utf8_position",
+      "def_line": 704,
+      "covered_definition": true,
+      "covered_use_lines": [
+        704,
+        794,
+        797
+      ]
+    },
+    {
+      "name": "second_sequence",
+      "def_line": 726,
+      "covered_definition": true,
+      "covered_use_lines": [
+        726,
+        730,
+        736,
+        743
+      ]
+    },
+    {
+      "name": "node",
+      "def_line": 243,
+      "covered_definition": true,
+      "covered_use_lines": []
+    },
+    {
+      "name": "copy",
+      "def_line": 432,
+      "covered_definition": true,
+      "covered_use_lines": [
+        432,
+        459,
+        460,
+        468,
+        470
+      ]
+    },
+    {
+      "name": "number_buffer",
+      "def_line": 597,
+      "covered_definition": true,
+      "covered_use_lines": [
+        597,
+        609,
+        613,
+        618,
+        621,
+        624,
+        629,
+        645,
+        651
+      ]
+    },
+    {
+      "name": "number_string_length",
+      "def_line": 314,
+      "covered_definition": true,
+      "covered_use_lines": [
+        314,
+        343,
+        347,
+        357,
+        363,
+        364,
+        368
+      ]
+    },
+    {
+      "name": "i",
+      "def_line": 664,
+      "covered_definition": true,
+      "covered_use_lines": [
+        664,
+        666,
+        669,
+        671,
+        673,
+        675,
+        677,
+        679,
+        686
+      ]
+    },
+    {
+      "name": "input_pointer",
+      "def_line": 821,
+      "covered_definition": true,
+      "covered_use_lines": [
+        821,
+        867,
+        869,
+        871,
+        877,
+        882,
+        902,
+        907,
+        918,
+        940,
+        942
+      ]
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 823,
+      "covered_definition": true,
+      "covered_use_lines": [
+        823,
+        865,
+        871,
+        885,
+        888,
+        891,
+        894,
+        897,
+        902,
+        907,
+        923
+      ]
+    },
+    {
+      "name": "copy",
+      "def_line": 191,
+      "covered_definition": true,
+      "covered_use_lines": [
+        191,
+        199,
+        200
+      ]
+    },
+    {
+      "name": "first_code",
+      "def_line": 701,
+      "covered_definition": true,
+      "covered_use_lines": [
+        701,
+        715,
+        718,
+        724,
+        753,
+        758
+      ]
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "covered_definition": true,
+      "covered_use_lines": [
+        663,
+        671,
+        675,
+        679,
+        689,
+        693
+      ]
+    },
+    {
+      "name": "first_sequence",
+      "def_line": 702,
+      "covered_definition": true,
+      "covered_use_lines": [
+        702,
+        708,
+        715,
+        726
+      ]
+    },
+    {
+      "name": "decimal_point",
+      "def_line": 598,
+      "covered_definition": true,
+      "covered_use_lines": [
+        598,
+        645
+      ]
+    },
+    {
+      "name": "input_end",
+      "def_line": 822,
+      "covered_definition": true,
+      "covered_use_lines": [
+        822,
+        836,
+        839,
+        841,
+        847,
+        849,
+        851,
+        857,
+        867,
+        877,
+        907,
+        928
+      ]
+    },
+    {
+      "name": "skipped_bytes",
+      "def_line": 835,
+      "covered_definition": true,
+      "covered_use_lines": [
+        835,
+        846,
+        857
+      ]
+    },
+    {
+      "name": "sequence_length",
+      "def_line": 876,
+      "covered_definition": true,
+      "covered_use_lines": [
+        876,
+        907,
+        908,
+        918
+      ]
+    }
+  ],
+  "covered_lines_sample": [
+    94,
+    96,
+    99,
+    101,
+    103,
+    106,
+    109,
+    111,
+    113,
+    116,
+    124,
+    127,
+    129,
+    133,
+    135,
+    137,
+    140,
+    145,
+    147,
+    149,
+    153,
+    188,
+    190,
+    191,
+    193,
+    195,
+    198,
+    199,
+    200,
+    204,
+    206,
+    209,
+    211,
+    214,
+    215,
+    216,
+    217,
+    220,
+    221,
+    223
+  ]
+}

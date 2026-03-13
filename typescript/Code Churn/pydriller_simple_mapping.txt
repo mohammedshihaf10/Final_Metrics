@@ -1,0 +1,139 @@
+pydriller notebook output to classification mapping
+==================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+code_churn.json relevant raw data
+```json
+{
+  "summary": {
+    "total_commits": 320,
+    "total_files_touched": 283,
+    "total_file_modifications": 1676
+  },
+  "top_files": [
+    {
+      "path": "packages\\zod\\src\\v4\\core\\schemas.ts",
+      "commit_count": 93,
+      "added_lines": 5401,
+      "deleted_lines": 845,
+      "total_churn": 6246
+    },
+    {
+      "path": "packages\\zod\\src\\v4\\core\\to-json-schema.ts",
+      "commit_count": 49,
+      "added_lines": 2176,
+      "deleted_lines": 1563,
+      "total_churn": 3739
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+pydriller_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- code_churn.json
+
+
+Final classification
+--------------------
+1. Risk-based testing prioritization
+2. Regression testing focus
+3. Defect prediction
+4. Test case maintenance identification
+5. Change Impact analysis
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Code Churn\pydriller_report\code_churn.json
+
+
+Mapping
+-------
+
+Risk-based testing prioritization
+- maps to these notebook output metrics:
+  - code_churn.json -> summary.total_commits
+  - code_churn.json -> top_files[].path
+  - code_churn.json -> top_files[].commit_count
+  - code_churn.json -> top_files[].total_churn
+- final mapping:
+  - Risk-based testing prioritization = Available from pydriller notebook output
+
+
+Regression testing focus
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files[].path
+  - code_churn.json -> top_files[].commit_count
+  - code_churn.json -> top_files[].last_commit
+- final mapping:
+  - Regression testing focus = Available from pydriller notebook output
+
+
+Defect prediction
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files[].added_lines
+  - code_churn.json -> top_files[].deleted_lines
+  - code_churn.json -> top_files[].total_churn
+- final mapping:
+  - Defect prediction = Available from pydriller notebook output
+
+
+Test case maintenance identification
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files[].path
+  - code_churn.json -> top_files[].commit_count
+  - code_churn.json -> top_files[].total_churn
+- final mapping:
+  - Test case maintenance identification = Available from pydriller notebook output
+
+
+Change Impact analysis
+- maps to these notebook output metrics:
+  - code_churn.json -> summary.total_files_touched
+  - code_churn.json -> summary.total_file_modifications
+  - code_churn.json -> top_files[]
+- final mapping:
+  - Change Impact analysis = Available from pydriller notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- code_churn.json -> summary.total_commits = 320
+- code_churn.json -> summary.total_files_touched = 283
+- code_churn.json -> summary.total_file_modifications = 1676
+- code_churn.json -> top hotspot = packages\zod\src\v4\core\schemas.ts with total_churn 6246
+
+
+Final classification result
+---------------------------
+- Risk-based testing prioritization = Available
+- Regression testing focus = Available
+- Defect prediction = Available
+- Test case maintenance identification = Available
+- Change Impact analysis = Available
+
+
+Short version
+-------------
+- Risk-based testing prioritization -> commit_count / total_churn / top_files
+- Regression testing focus -> top changed files / last_commit
+- Defect prediction -> added_lines / deleted_lines / total_churn
+- Test case maintenance identification -> churn in test and source files
+- Change Impact analysis -> total_files_touched / total_file_modifications / top_files
+
+
+Not covered by pydriller
+------------------------
+- none
+
+
+Parameters from output used for mapping
+---------------------------------------
+- code_churn.json -> summary.total_commits, summary.total_files_touched, summary.total_file_modifications
+- code_churn.json -> top_files[].path, top_files[].commit_count, top_files[].added_lines, top_files[].deleted_lines, top_files[].total_churn, top_files[].last_commit

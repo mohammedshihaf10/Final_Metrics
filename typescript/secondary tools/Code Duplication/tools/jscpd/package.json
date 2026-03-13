@@ -1,0 +1,7 @@
+{
+  "name": "typescript-jscpd-tool",
+  "private": true,
+  "dependencies": {
+    "jscpd": "^4.0.5"
+  }
+}

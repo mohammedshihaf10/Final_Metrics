@@ -1,0 +1,218 @@
+git-churn notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+git-churn output
+```json
+{
+  "summary": {
+    "total_files_touched": 257,
+    "total_commits": 1109
+  },
+  "top_files": [
+    {
+      "path": "cJSON.c",
+      "commit_count": 444,
+      "added_lines": 8160,
+      "deleted_lines": 4457,
+      "total_churn": 12617
+    },
+    {
+      "path": "test/tests/testunity.c",
+      "commit_count": 3,
+      "added_lines": 5505,
+      "deleted_lines": 168,
+      "total_churn": 5673
+    },
+    {
+      "path": "cJSON_Utils.c",
+      "commit_count": 144,
+      "added_lines": 2773,
+      "deleted_lines": 1297,
+      "total_churn": 4070
+    },
+    {
+      "path": "README.md",
+      "commit_count": 64,
+      "added_lines": 1350,
+      "deleted_lines": 701,
+      "total_churn": 2051
+    },
+    {
+      "path": "src/unity.c",
+      "commit_count": 5,
+      "added_lines": 1722,
+      "deleted_lines": 152,
+      "total_churn": 1874
+    },
+    {
+      "path": "test.c",
+      "commit_count": 36,
+      "added_lines": 865,
+      "deleted_lines": 441,
+      "total_churn": 1306
+    },
+    {
+      "path": "test/tests/test_generate_test_runner.rb",
+      "commit_count": 2,
+      "added_lines": 1257,
+      "deleted_lines": 5,
+      "total_churn": 1262
+    },
+    {
+      "path": "cJSON.h",
+      "commit_count": 142,
+      "added_lines": 788,
+      "deleted_lines": 355,
+      "total_churn": 1143
+    },
+    {
+      "path": "src/unity_internals.h",
+      "commit_count": 5,
+      "added_lines": 952,
+      "deleted_lines": 80,
+      "total_churn": 1032
+    },
+    {
+      "path": "tests/misc_tests.c",
+      "commit_count": 37,
+      "added_lines": 920,
+      "deleted_lines": 84,
+      "total_churn": 1004
+    },
+    {
+      "path": "CMakeLists.txt",
+      "commit_count": 143,
+      "added_lines": 624,
+      "deleted_lines": 345,
+      "total_churn": 969
+    },
+    {
+      "path": "auto/generate_test_runner.rb",
+      "commit_count": 4,
+      "added_lines": 695,
+      "deleted_lines": 241,
+      "total_churn": 936
+    },
+    {
+      "path": "test_utils.c",
+      "commit_count": 16,
+      "added_lines": 462,
+      "deleted_lines": 462,
+      "total_churn": 924
+    },
+    {
+      "path": "CHANGELOG.md",
+      "commit_count": 36,
+      "added_lines": 650,
+      "deleted_lines": 174,
+      "total_churn": 824
+    },
+    {
+      "path": "docs/UnityAssertionsReference.md",
+      "commit_count": 2,
+      "added_lines": 770,
+      "deleted_lines": 0,
+      "total_churn": 770
+    },
+    {
+      "path": "README",
+      "commit_count": 5,
+      "added_lines": 497,
+      "deleted_lines": 250,
+      "total_churn": 747
+    },
+    {
+      "path": "auto/generate_module.rb",
+      "commit_count": 3,
+      "added_lines": 455,
+      "deleted_lines": 147,
+      "total_churn": 602
+    },
+    {
+      "path": "extras/fixture/test/unity_fixture_Test.c",
+      "commit_count": 1,
+      "added_lines": 543,
+      "deleted_lines": 0,
+      "total_churn": 543
+    },
+    {
+      "path": "docs/UnityConfigurationGuide.md",
+      "commit_count": 2,
+      "added_lines": 478,
+      "deleted_lines": 43,
+      "total_churn": 521
+    },
+    {
+      "path": "src/unity.h",
+      "commit_count": 4,
+      "added_lines": 510,
+      "deleted_lines": 7,
+      "total_churn": 517
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+git_churn_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- git_churn_report.json
+
+Final classification
+--------------------
+1. Risk-based testing prioritization
+2. Regression testing focus
+3. Defect prediction
+4. Change Impact analysis
+
+Mapping
+-------
+
+Risk-based testing prioritization
+- maps to these notebook output metrics:
+  - git-churn output -> summary, top_files
+- final mapping:
+  - Risk-based testing prioritization = Available from git-churn notebook output
+
+
+Regression testing focus
+- maps to these notebook output metrics:
+  - git-churn output -> summary, top_files
+- final mapping:
+  - Regression testing focus = Available from git-churn notebook output
+
+
+Defect prediction
+- maps to these notebook output metrics:
+  - git-churn output -> summary, top_files
+- final mapping:
+  - Defect prediction = Available from git-churn notebook output
+
+
+Change Impact analysis
+- maps to these notebook output metrics:
+  - git-churn output -> summary, top_files
+- final mapping:
+  - Change Impact analysis = Available from git-churn notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- summary = {'total_files_touched': 257, 'total_commits': 1109}
+- top_files count = 20
+
+Final classification result
+---------------------------
+- Risk-based testing prioritization = Available
+- Regression testing focus = Available
+- Defect prediction = Available
+- Change Impact analysis = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- git-churn output -> summary, top_files

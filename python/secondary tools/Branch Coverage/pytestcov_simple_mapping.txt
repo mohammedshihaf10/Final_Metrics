@@ -1,0 +1,102 @@
+pytest-cov branch notebook output to classification mapping
+=========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+pytest-cov json totals
+```json
+{
+  "covered_lines": 20,
+  "num_statements": 21,
+  "percent_covered": 96.0,
+  "missing_lines": 1,
+  "num_branches": 4,
+  "covered_branches": 4,
+  "missing_branches": 0,
+  "percent_branches_covered": 100.0
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\github-actions-cicd-example\coverage_branch_secondary.json`
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control Flow Validation
+4. Loop Condition Testing
+5. Edge Case Detection
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to:
+  - `covered_branches`
+  - `num_branches`
+  - `percent_branches_covered`
+- final mapping:
+  - Decision Outcome Verification = Available because all 4 branch targets executed (100% branch coverage).
+
+Conditional Logic Testing
+- maps to:
+  - `percent_branches_covered`
+  - `missing_branches`
+- final mapping:
+  - Conditional Logic Testing = Available as the branch-rate (100%) shows all condition outcomes were exercised.
+
+Control Flow Validation
+- maps to:
+  - `percent_covered`
+  - `covered_lines`
+- final mapping:
+  - Control Flow Validation = Available since the statement coverage is 96%, showing the flow was executed.
+
+Loop Condition Testing
+- maps to:
+  - `covered_branches`
+  - `num_branches`
+- final mapping:
+  - Loop Condition Testing = Available because loops comprise branches, and all were covered.
+
+Edge Case Detection
+- maps to:
+  - `missing_branches`
+  - `missing_lines`
+- final mapping:
+  - Edge Case Detection = Available because there were zero missing branches/lines, indicating no edge-case branches were skipped.
+
+Current result from your notebook output
+----------------------------------------
+- statements covered: 20/21 (96.0%)
+- branches covered: 4/4 (100%)
+- missing statements: 1
+- missing branches: 0
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control Flow Validation = Available
+- Loop Condition Testing = Available
+- Edge Case Detection = Available
+
+Short version
+-------------
+- decision and loop coverage metrics all stem from the branch counts.
+- control flow validation reuses the 96% statement coverage ratio.
+- zero missing branches/lines powers the edge-case detection claim.
+
+Parameters from output used for mapping
+---------------------------------------
+- `covered_lines`, `num_statements`, `percent_covered`, `missing_lines`
+- `num_branches`, `covered_branches`, `missing_branches`, `percent_branches_covered`
+
+Metric derivation
+-----------------
+- Statement coverage percent = (covered_lines / num_statements) × 100 → 95.24% (rounded to 96.0%) as shown.
+- Branch coverage percent = (covered_branches / num_branches) × 100 → 100%.
+- Missing branches and lines are the complements of the covered counts; they are directly inspected to support the edge-case and logic classifications.

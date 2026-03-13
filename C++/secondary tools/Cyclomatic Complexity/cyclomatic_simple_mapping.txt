@@ -1,0 +1,1204 @@
+c-cyclomatic-parser notebook output to classification mapping
+=============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-cyclomatic-parser output
+```json
+{
+  "functions": [
+    {
+      "function_name": "TIXML_SNPRINTF",
+      "line": 2,
+      "complexity": 1
+    },
+    {
+      "function_name": "TIXML_SNPRINTF",
+      "line": 58,
+      "complexity": 1
+    },
+    {
+      "function_name": "TIXML_SNPRINTF",
+      "line": 65,
+      "complexity": 1
+    },
+    {
+      "function_name": "TIXML_VSNPRINTF",
+      "line": 74,
+      "complexity": 1
+    },
+    {
+      "function_name": "TIXML_VSCPRINTF",
+      "line": 92,
+      "complexity": 3
+    },
+    {
+      "function_name": "warning",
+      "line": 112,
+      "complexity": 1
+    },
+    {
+      "function_name": "TIXML_VSCPRINTF",
+      "line": 115,
+      "complexity": 2
+    },
+    {
+      "function_name": "StrPair",
+      "line": 176,
+      "complexity": 1
+    },
+    {
+      "function_name": "TransferTo",
+      "line": 182,
+      "complexity": 2
+    },
+    {
+      "function_name": "Reset",
+      "line": 207,
+      "complexity": 2
+    },
+    {
+      "function_name": "SetStr",
+      "line": 218,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseText",
+      "line": 231,
+      "complexity": 6
+    },
+    {
+      "function_name": "ParseName",
+      "line": 256,
+      "complexity": 6
+    },
+    {
+      "function_name": "CollapseWhitespace",
+      "line": 276,
+      "complexity": 5
+    },
+    {
+      "function_name": "GetStr",
+      "line": 305,
+      "complexity": 21
+    },
+    {
+      "function_name": "SetBoolSerialization",
+      "line": 413,
+      "complexity": 3
+    },
+    {
+      "function_name": "ReadBOM",
+      "line": 423,
+      "complexity": 5
+    },
+    {
+      "function_name": "ConvertUTF32ToUTF8",
+      "line": 441,
+      "complexity": 9
+    },
+    {
+      "function_name": "GetCharacterRef",
+      "line": 494,
+      "complexity": 22
+    },
+    {
+      "function_name": "ToStr",
+      "line": 582,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 588,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 594,
+      "complexity": 2
+    },
+    {
+      "function_name": "ToStr",
+      "line": 600,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 603,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 609,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 615,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToStr",
+      "line": 621,
+      "complexity": 1
+    },
+    {
+      "function_name": "ToInt",
+      "line": 627,
+      "complexity": 4
+    },
+    {
+      "function_name": "ToUnsigned",
+      "line": 644,
+      "complexity": 3
+    },
+    {
+      "function_name": "ToBool",
+      "line": 652,
+      "complexity": 7
+    },
+    {
+      "function_name": "ToFloat",
+      "line": 678,
+      "complexity": 2
+    },
+    {
+      "function_name": "ToDouble",
+      "line": 687,
+      "complexity": 2
+    },
+    {
+      "function_name": "ToInt64",
+      "line": 696,
+      "complexity": 4
+    },
+    {
+      "function_name": "ToUnsigned64",
+      "line": 716,
+      "complexity": 3
+    },
+    {
+      "function_name": "Identify",
+      "line": 726,
+      "complexity": 13
+    },
+    {
+      "function_name": "if",
+      "line": 809,
+      "complexity": 3
+    },
+    {
+      "function_name": "XMLNode",
+      "line": 822,
+      "complexity": 1
+    },
+    {
+      "function_name": "_document",
+      "line": 823,
+      "complexity": 1
+    },
+    {
+      "function_name": "_parent",
+      "line": 824,
+      "complexity": 1
+    },
+    {
+      "function_name": "_value",
+      "line": 825,
+      "complexity": 1
+    },
+    {
+      "function_name": "_parseLineNum",
+      "line": 826,
+      "complexity": 1
+    },
+    {
+      "function_name": "_firstChild",
+      "line": 827,
+      "complexity": 1
+    },
+    {
+      "function_name": "_prev",
+      "line": 828,
+      "complexity": 1
+    },
+    {
+      "function_name": "_userData",
+      "line": 829,
+      "complexity": 1
+    },
+    {
+      "function_name": "_memPool",
+      "line": 830,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLNode",
+      "line": 835,
+      "complexity": 2
+    },
+    {
+      "function_name": "while",
+      "line": 850,
+      "complexity": 1
+    },
+    {
+      "function_name": "while",
+      "line": 863,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetValue",
+      "line": 874,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetValue",
+      "line": 879,
+      "complexity": 2
+    },
+    {
+      "function_name": "NextSibling",
+      "line": 894,
+      "complexity": 1
+    },
+    {
+      "function_name": "DeleteChildren",
+      "line": 902,
+      "complexity": 2
+    },
+    {
+      "function_name": "Unlink",
+      "line": 912,
+      "complexity": 5
+    },
+    {
+      "function_name": "DeleteChild",
+      "line": 936,
+      "complexity": 1
+    },
+    {
+      "function_name": "InsertEndChild",
+      "line": 949,
+      "complexity": 3
+    },
+    {
+      "function_name": "InsertFirstChild",
+      "line": 979,
+      "complexity": 3
+    },
+    {
+      "function_name": "InsertAfterChild",
+      "line": 1010,
+      "complexity": 5
+    },
+    {
+      "function_name": "if",
+      "line": 1052,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1064,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1076,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1088,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1096,
+      "complexity": 26
+    },
+    {
+      "function_name": "DeleteNode",
+      "line": 1212,
+      "complexity": 3
+    },
+    {
+      "function_name": "if",
+      "line": 1232,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1244,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1247,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1250,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1257,
+      "complexity": 8
+    },
+    {
+      "function_name": "if",
+      "line": 1286,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLComment",
+      "line": 1312,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLComment",
+      "line": 1317,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1322,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1335,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLDeclaration",
+      "line": 1360,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLDeclaration",
+      "line": 1365,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1371,
+      "complexity": 3
+    },
+    {
+      "function_name": "if",
+      "line": 1384,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLUnknown",
+      "line": 1409,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLUnknown",
+      "line": 1414,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1419,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1432,
+      "complexity": 1
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 1466,
+      "complexity": 7
+    },
+    {
+      "function_name": "SetName",
+      "line": 1494,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1502,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1511,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1520,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1529,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1538,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1547,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1556,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1563,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1569,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1577,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1585,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1592,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1600,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1607,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetAttribute",
+      "line": 1614,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLElement",
+      "line": 1623,
+      "complexity": 1
+    },
+    {
+      "function_name": "_closingType",
+      "line": 1624,
+      "complexity": 1
+    },
+    {
+      "function_name": "_rootAttribute",
+      "line": 1625,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLElement",
+      "line": 1630,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1643,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1654,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1657,
+      "complexity": 1
+    },
+    {
+      "function_name": "while",
+      "line": 1716,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1724,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1731,
+      "complexity": 3
+    },
+    {
+      "function_name": "SetText",
+      "line": 1742,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1750,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1758,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1765,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1772,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1780,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetText",
+      "line": 1788,
+      "complexity": 1
+    },
+    {
+      "function_name": "if",
+      "line": 1798,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1811,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1824,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1837,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1850,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1863,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 1876,
+      "complexity": 2
+    },
+    {
+      "function_name": "FindOrCreateAttribute",
+      "line": 1936,
+      "complexity": 5
+    },
+    {
+      "function_name": "DeleteAttribute",
+      "line": 1964,
+      "complexity": 4
+    },
+    {
+      "function_name": "ParseAttributes",
+      "line": 1983,
+      "complexity": 12
+    },
+    {
+      "function_name": "DeleteAttribute",
+      "line": 2042,
+      "complexity": 2
+    },
+    {
+      "function_name": "CreateAttribute",
+      "line": 2052,
+      "complexity": 1
+    },
+    {
+      "function_name": "InsertNewChildElement",
+      "line": 2063,
+      "complexity": 2
+    },
+    {
+      "function_name": "InsertNewComment",
+      "line": 2069,
+      "complexity": 2
+    },
+    {
+      "function_name": "InsertNewText",
+      "line": 2075,
+      "complexity": 2
+    },
+    {
+      "function_name": "InsertNewDeclaration",
+      "line": 2081,
+      "complexity": 2
+    },
+    {
+      "function_name": "InsertNewUnknown",
+      "line": 2087,
+      "complexity": 2
+    },
+    {
+      "function_name": "ParseDeep",
+      "line": 2099,
+      "complexity": 6
+    },
+    {
+      "function_name": "if",
+      "line": 2130,
+      "complexity": 1
+    },
+    {
+      "function_name": "Next",
+      "line": 2133,
+      "complexity": 2
+    },
+    {
+      "function_name": "if",
+      "line": 2145,
+      "complexity": 6
+    },
+    {
+      "function_name": "if",
+      "line": 2170,
+      "complexity": 3
+    },
+    {
+      "function_name": "XMLDocument",
+      "line": 2207,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLNode",
+      "line": 2208,
+      "complexity": 1
+    },
+    {
+      "function_name": "_writeBOM",
+      "line": 2209,
+      "complexity": 1
+    },
+    {
+      "function_name": "_processEntities",
+      "line": 2210,
+      "complexity": 1
+    },
+    {
+      "function_name": "_errorID",
+      "line": 2211,
+      "complexity": 1
+    },
+    {
+      "function_name": "_whitespaceMode",
+      "line": 2212,
+      "complexity": 1
+    },
+    {
+      "function_name": "_errorStr",
+      "line": 2213,
+      "complexity": 1
+    },
+    {
+      "function_name": "_errorLineNum",
+      "line": 2214,
+      "complexity": 1
+    },
+    {
+      "function_name": "_charBuffer",
+      "line": 2215,
+      "complexity": 1
+    },
+    {
+      "function_name": "_parseCurLineNum",
+      "line": 2216,
+      "complexity": 1
+    },
+    {
+      "function_name": "_parsingDepth",
+      "line": 2217,
+      "complexity": 1
+    },
+    {
+      "function_name": "_unlinked",
+      "line": 2218,
+      "complexity": 1
+    },
+    {
+      "function_name": "_elementPool",
+      "line": 2219,
+      "complexity": 1
+    },
+    {
+      "function_name": "_attributePool",
+      "line": 2220,
+      "complexity": 1
+    },
+    {
+      "function_name": "_textPool",
+      "line": 2221,
+      "complexity": 1
+    },
+    {
+      "function_name": "_commentPool",
+      "line": 2222,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLDocument",
+      "line": 2229,
+      "complexity": 1
+    },
+    {
+      "function_name": "MarkInUse",
+      "line": 2235,
+      "complexity": 3
+    },
+    {
+      "function_name": "Clear",
+      "line": 2248,
+      "complexity": 4
+    },
+    {
+      "function_name": "if",
+      "line": 2285,
+      "complexity": 1
+    },
+    {
+      "function_name": "NextSibling",
+      "line": 2290,
+      "complexity": 1
+    },
+    {
+      "function_name": "NewElement",
+      "line": 2295,
+      "complexity": 1
+    },
+    {
+      "function_name": "NewComment",
+      "line": 2303,
+      "complexity": 1
+    },
+    {
+      "function_name": "NewText",
+      "line": 2311,
+      "complexity": 1
+    },
+    {
+      "function_name": "NewDeclaration",
+      "line": 2319,
+      "complexity": 2
+    },
+    {
+      "function_name": "NewUnknown",
+      "line": 2327,
+      "complexity": 1
+    },
+    {
+      "function_name": "callfopen",
+      "line": 2334,
+      "complexity": 5
+    },
+    {
+      "function_name": "DeleteNode",
+      "line": 2350,
+      "complexity": 4
+    },
+    {
+      "function_name": "LoadFile",
+      "line": 2370,
+      "complexity": 3
+    },
+    {
+      "function_name": "LoadFile",
+      "line": 2389,
+      "complexity": 7
+    },
+    {
+      "function_name": "SaveFile",
+      "line": 2443,
+      "complexity": 3
+    },
+    {
+      "function_name": "SaveFile",
+      "line": 2462,
+      "complexity": 2
+    },
+    {
+      "function_name": "Parse",
+      "line": 2473,
+      "complexity": 6
+    },
+    {
+      "function_name": "if",
+      "line": 2506,
+      "complexity": 1
+    },
+    {
+      "function_name": "ClearError",
+      "line": 2516,
+      "complexity": 1
+    },
+    {
+      "function_name": "SetError",
+      "line": 2523,
+      "complexity": 3
+    },
+    {
+      "function_name": "ErrorIDToName",
+      "line": 2552,
+      "complexity": 3
+    },
+    {
+      "function_name": "Parse",
+      "line": 2576,
+      "complexity": 2
+    },
+    {
+      "function_name": "PushDepth",
+      "line": 2592,
+      "complexity": 2
+    },
+    {
+      "function_name": "PopDepth",
+      "line": 2600,
+      "complexity": 1
+    },
+    {
+      "function_name": "XMLPrinter",
+      "line": 2606,
+      "complexity": 1
+    },
+    {
+      "function_name": "_elementJustOpened",
+      "line": 2607,
+      "complexity": 1
+    },
+    {
+      "function_name": "_stack",
+      "line": 2608,
+      "complexity": 1
+    },
+    {
+      "function_name": "_firstElement",
+      "line": 2609,
+      "complexity": 1
+    },
+    {
+      "function_name": "_fp",
+      "line": 2610,
+      "complexity": 1
+    },
+    {
+      "function_name": "_depth",
+      "line": 2611,
+      "complexity": 1
+    },
+    {
+      "function_name": "_textDepth",
+      "line": 2612,
+      "complexity": 1
+    },
+    {
+      "function_name": "_processEntities",
+      "line": 2613,
+      "complexity": 1
+    },
+    {
+      "function_name": "_compactMode",
+      "line": 2614,
+      "complexity": 1
+    },
+    {
+      "function_name": "_buffer",
+      "line": 2615,
+      "complexity": 5
+    },
+    {
+      "function_name": "Print",
+      "line": 2636,
+      "complexity": 3
+    },
+    {
+      "function_name": "Write",
+      "line": 2658,
+      "complexity": 2
+    },
+    {
+      "function_name": "Putc",
+      "line": 2671,
+      "complexity": 2
+    },
+    {
+      "function_name": "PrintSpace",
+      "line": 2684,
+      "complexity": 2
+    },
+    {
+      "function_name": "PrintString",
+      "line": 2692,
+      "complexity": 18
+    },
+    {
+      "function_name": "PushHeader",
+      "line": 2747,
+      "complexity": 3
+    },
+    {
+      "function_name": "PrepareForNewNode",
+      "line": 2758,
+      "complexity": 4
+    },
+    {
+      "function_name": "OpenElement",
+      "line": 2776,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2789,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2800,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2808,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2816,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2824,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2832,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushAttribute",
+      "line": 2840,
+      "complexity": 1
+    },
+    {
+      "function_name": "CloseElement",
+      "line": 2848,
+      "complexity": 7
+    },
+    {
+      "function_name": "SealElementIfJustOpened",
+      "line": 2876,
+      "complexity": 2
+    },
+    {
+      "function_name": "PushText",
+      "line": 2886,
+      "complexity": 2
+    },
+    {
+      "function_name": "PushText",
+      "line": 2902,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2910,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2918,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2926,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2934,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2942,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushText",
+      "line": 2950,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushComment",
+      "line": 2958,
+      "complexity": 1
+    },
+    {
+      "function_name": "PushDeclaration",
+      "line": 2968,
+      "complexity": 3
+    },
+    {
+      "function_name": "PushUnknown",
+      "line": 2978,
+      "complexity": 1
+    },
+    {
+      "function_name": "VisitEnter",
+      "line": 2988,
+      "complexity": 2
+    },
+    {
+      "function_name": "VisitEnter",
+      "line": 2998,
+      "complexity": 4
+    },
+    {
+      "function_name": "VisitExit",
+      "line": 3014,
+      "complexity": 1
+    },
+    {
+      "function_name": "Visit",
+      "line": 3021,
+      "complexity": 1
+    },
+    {
+      "function_name": "Visit",
+      "line": 3028,
+      "complexity": 1
+    },
+    {
+      "function_name": "Visit",
+      "line": 3034,
+      "complexity": 1
+    },
+    {
+      "function_name": "Visit",
+      "line": 3041,
+      "complexity": 1
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+cyclomatic_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- c-cyclomatic-parser output
+
+Final classification
+--------------------
+1. Control Flow Testing
+2. Decision Coverage
+3. Condition Coverage
+4. Path Coverage
+5. Maintainability Analysis
+6. Test Prioritization
+
+Mapping
+-------
+
+Control Flow Testing
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> function_name, line, complexity
+- final mapping:
+  - Control Flow Testing = Available from c-cyclomatic-parser notebook output
+
+Decision Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Decision Coverage = Not available from c-cyclomatic-parser notebook output
+
+Condition Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Condition Coverage = Not available from c-cyclomatic-parser notebook output
+
+Path Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Path Coverage = Not available from c-cyclomatic-parser notebook output
+
+Maintainability Analysis
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> function_name, line, complexity
+- final mapping:
+  - Maintainability Analysis = Available from c-cyclomatic-parser notebook output
+
+Test Prioritization
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> function_name, line, complexity
+- final mapping:
+  - Test Prioritization = Available from c-cyclomatic-parser notebook output
+Current result from your notebook output
+----------------------------------------
+- top_function_1 = ParseDeep complexity=26
+- top_function_2 = GetCharacterRef complexity=22
+- total_functions = 222
+
+Final classification result
+---------------------------
+- Control Flow Testing = Available
+- Decision Coverage = N/A
+- Condition Coverage = N/A
+- Path Coverage = N/A
+- Maintainability Analysis = Available
+- Test Prioritization = Available
+
+Short version
+-------------
+- Control Flow Testing -> highest complexity ParseDeep (26)
+- Test Prioritization -> next complexity hotspot GetCharacterRef (22)
+- Decision Coverage -> not available
+- Condition Coverage -> not available
+- Path Coverage -> not available here
+
+Parameters from output used for mapping
+---------------------------------------
+- c-cyclomatic-parser output -> function_name, line, complexity

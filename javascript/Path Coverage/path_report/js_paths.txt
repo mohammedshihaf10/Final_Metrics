@@ -1,0 +1,45 @@
+{
+  "files": 114,
+  "function_count": 179,
+  "top_level_functions": 66,
+  "sample_call_paths": [
+    [
+      "currencyRegex@lib\\isCurrency.js:4"
+    ],
+    [
+      "isValidFormat@lib\\isDate.js:9"
+    ],
+    [
+      "zip@lib\\isDate.js:13"
+    ],
+    [
+      "decimalRegExp@lib\\isDecimal.js:6"
+    ],
+    [
+      "getPositionWeightThroughLengthAndIndex@lib\\isEAN.js:35"
+    ],
+    [
+      "calculateCheckDigit@lib\\isEAN.js:50",
+      "getPositionWeightThroughLengthAndIndex@lib\\isEAN.js:35"
+    ],
+    [
+      "validateDisplayName@lib\\isEmail.js:37"
+    ],
+    [
+      "hasOnlyValidCountryCodes@lib\\isIBAN.js:100"
+    ],
+    [
+      "hasValidIbanFormat@lib\\isIBAN.js:123",
+      "hasOnlyValidCountryCodes@lib\\isIBAN.js:100"
+    ],
+    [
+      "hasValidIbanChecksum@lib\\isIBAN.js:167"
+    ],
+    [
+      "checkAddressCode@lib\\isIdentityCard.js:281"
+    ],
+    [
+      "checkBirthDayCode@lib\\isIdentityCard.js:283"
+    ]
+  ]
+}

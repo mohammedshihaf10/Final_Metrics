@@ -1,0 +1,3 @@
+C:\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\cJSON_test.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\cJSON_test.dir/objects.a @CMakeFiles\cJSON_test.dir\objects1.rsp
+C:\msys64\mingw64\bin\cc.exe  -fvisibility=hidden -Wl,--whole-archive CMakeFiles\cJSON_test.dir/objects.a -Wl,--no-whole-archive -o cJSON_test.exe -Wl,--out-implib,libcJSON_test.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cJSON_test.dir\linkLibs.rsp

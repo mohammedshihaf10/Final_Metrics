@@ -1,0 +1,22 @@
+Technique: Maintainability Index
+
+Primary tool: JavaNCSS MI runner
+
+Raw output fields:
+- NCSS totals
+- Class and function counts
+- Average complexity inputs
+- Computed maintainability index proxy
+
+Classification mapping:
+- Maintainability Assessment
+- Code Quality Monitoring
+- Code Review Assistance
+- Refactoring Prioritization
+- Risk Identification
+- Technical Debt Detection
+- Testability Evaluation
+
+Notes:
+- This runner is Java-specific and computes an MI-style proxy from JavaNCSS-style structural metrics.
+- Use it with CK and PMD for stronger maintainability decisions.

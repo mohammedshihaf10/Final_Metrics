@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Projects/sample repo/c/cJSON/build-branch/cmake_install.cmake",
+		"D:/Projects/sample repo/c/cJSON/build-branch/tests/cmake_install.cmake",
+		"D:/Projects/sample repo/c/cJSON/build-branch/fuzzing/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

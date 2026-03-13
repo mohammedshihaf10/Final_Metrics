@@ -1,0 +1,55 @@
+# Environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+/.venv
+/.virtualenv
+env/
+venv/
+**/.venv/
+**/.virtualenv/
+pip-wheel-metadata/
+pip-log.txt
+.csharp_exec/
+.dotnet_sdks/
+StrykerOutput/
+TestResults/
+
+# Python caches
+*pycache*/
+**/.pytest_cache/
+**/pytest-cache-files*
+**/.tmp/
+**/site-packages/
+pip-selfcheck.json
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+.jupyter_runtime/
+notebook_execution_summary*.json
+notebook_failed_rerun.json
+notebook_final_rerun.json
+*.ipynb~ 
+
+# Tool caches / logs
+*.log
+python_run_results*.json
+java_run_results*.json
+c_run_results*.json
+cpp_run_results*.json
+typescript_run_results*.json
+javascript_run_results*.json
+*-report/
+raw_outputs/
+
+# Build / coverage artifacts
+.coverage
+coverage*.xml
+coverage*.json
+*.info
+build-coverage/
+
+# Misc
+*.tmp
+node_modules/

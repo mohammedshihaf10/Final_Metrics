@@ -1,0 +1,133 @@
+typescript dataflow output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all definition summary output
+```json
+{
+  "definitions_total": 4770,
+  "definitions_covered": 3608,
+  "definitions_with_covered_use": 3331,
+  "definition_use_pairs_total": 464194,
+  "covered_definition_use_pairs": 299807,
+  "uncovered_definition_use_pairs": 164387,
+  "c_use_pairs": 463045,
+  "p_use_pairs": 1149
+}
+```
+
+This file shows which metrics from the output of
+run_all_definition.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_definition_report.json
+
+
+Final classification
+--------------------
+1. Variable Definition Detection
+2. Coverage Measurement
+3. Reporting Validation
+4. Definition-Use Mapping
+5. Uncovered Definition Detection
+6. Edge Case Handling
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\All Definition Coverage\dataflow_report\all_definition_report.json
+
+
+Mapping
+-------
+
+Variable Definition Detection
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definitions_total
+  - all_definition_report.json -> uncovered_definitions
+- final mapping:
+  - Variable Definition Detection = Available from typescript dataflow output
+
+
+Coverage Measurement
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definitions_covered
+  - all_definition_report.json -> definitions_with_covered_use
+  - all_definition_report.json -> covered_definition_use_pairs
+- final mapping:
+  - Coverage Measurement = Available from typescript dataflow output
+
+
+Reporting Validation
+- maps to these notebook output metrics:
+  - all_definition_report.json
+- final mapping:
+  - Reporting Validation = Available from typescript dataflow output
+
+
+Definition-Use Mapping
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definition_use_pairs_total
+  - all_definition_report.json -> sample_pairs
+- final mapping:
+  - Definition-Use Mapping = Available from typescript dataflow output
+
+
+Uncovered Definition Detection
+- maps to these notebook output metrics:
+  - all_definition_report.json -> uncovered_definitions
+- final mapping:
+  - Uncovered Definition Detection = Available from typescript dataflow output
+
+
+Edge Case Handling
+- maps to these notebook output metrics:
+  - all_definition_report.json -> uncovered_definition_use_pairs
+  - all_definition_report.json -> p_use_pairs
+- final mapping:
+  - Edge Case Handling = Available from typescript dataflow output
+
+
+Current result from your notebook output
+----------------------------------------
+- all_definition_report.json -> definitions_total = 4770
+- all_definition_report.json -> definitions_covered = 3608
+- all_definition_report.json -> definitions_with_covered_use = 3331
+- all_definition_report.json -> definition_use_pairs_total = 464194
+- all_definition_report.json -> covered_definition_use_pairs = 299807
+- all_definition_report.json -> uncovered_definition_use_pairs = 164387
+
+
+Final classification result
+---------------------------
+- Variable Definition Detection = Available
+- Coverage Measurement = Available
+- Reporting Validation = Available
+- Definition-Use Mapping = Available
+- Uncovered Definition Detection = Available
+- Edge Case Handling = Available
+
+
+Short version
+-------------
+- Variable Definition Detection -> total definitions and uncovered definitions
+- Coverage Measurement -> covered definitions and covered DU pairs
+- Reporting Validation -> JSON report
+- Definition-Use Mapping -> total DU pairs and sample pairs
+- Uncovered Definition Detection -> uncovered definitions
+- Edge Case Handling -> uncovered DU pairs and predicate-use count
+
+
+Not covered by typescript dataflow analyzer
+-------------------------------------------
+- Exact dynamic runtime def-use tracing -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- all_definition_report.json -> definitions_total, definitions_covered, definitions_with_covered_use
+- all_definition_report.json -> definition_use_pairs_total, covered_definition_use_pairs, uncovered_definition_use_pairs
+- all_definition_report.json -> c_use_pairs, p_use_pairs, uncovered_definitions, sample_pairs

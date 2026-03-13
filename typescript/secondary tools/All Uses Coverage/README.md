@@ -1,0 +1,12 @@
+﻿# All Uses Coverage
+
+This folder exposes the existing runner as a notebook-style secondary tool.
+
+Shared target repo:
+- `..\\zod`
+
+Typical flow:
+1. `py -3.12 .\\run_all_uses.py install`
+2. `py -3.12 .\\run_all_uses.py run --repo "..\\zod"`
+
+Run coverage first so the coverage artifact exists, then run the dataflow step.

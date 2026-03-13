@@ -1,0 +1,315 @@
+{
+  "definitions_total": 16,
+  "definitions_covered": 16,
+  "definitions_with_covered_use": 16,
+  "definition_use_pairs_total": 20,
+  "definitions": [
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "Empty",
+      "name": "exception",
+      "def_line": 28,
+      "covered_definition": true,
+      "covered_use_lines": [
+        30
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "WhiteSpace",
+      "name": "exception",
+      "def_line": 53,
+      "covered_definition": true,
+      "covered_use_lines": [
+        55
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "covered_definition": true,
+      "covered_use_lines": [
+        36
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "covered_definition": true,
+      "covered_use_lines": [
+        69
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "m",
+      "def_line": 28,
+      "covered_definition": true,
+      "covered_use_lines": [
+        29
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "exception",
+      "def_line": 31,
+      "covered_definition": true,
+      "covered_use_lines": [
+        33
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 139,
+      "covered_definition": true,
+      "covered_use_lines": [
+        141
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 281,
+      "covered_definition": true,
+      "covered_use_lines": [
+        283
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 31,
+      "covered_definition": true,
+      "covered_use_lines": [
+        33
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 62,
+      "covered_definition": true,
+      "covered_use_lines": [
+        65
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 36,
+      "covered_definition": true,
+      "covered_use_lines": [
+        40,
+        42
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "covered_definition": true,
+      "covered_use_lines": [
+        71,
+        73
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 61,
+      "covered_definition": true,
+      "covered_use_lines": [
+        64,
+        66
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 92,
+      "covered_definition": true,
+      "covered_use_lines": [
+        95,
+        97
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "covered_definition": true,
+      "covered_use_lines": [
+        36
+      ]
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 63,
+      "covered_definition": true,
+      "covered_use_lines": [
+        65
+      ]
+    }
+  ],
+  "definition_use_pairs": [
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "Empty",
+      "name": "exception",
+      "def_line": 28,
+      "use_line": 30
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "WhiteSpace",
+      "name": "exception",
+      "def_line": 53,
+      "use_line": 55
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "use_line": 36
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 69
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "m",
+      "def_line": 28,
+      "use_line": 29
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "exception",
+      "def_line": 31,
+      "use_line": 33
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 139,
+      "use_line": 141
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 281,
+      "use_line": 283
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 31,
+      "use_line": 33
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 62,
+      "use_line": 65
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 36,
+      "use_line": 40
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 36,
+      "use_line": 42
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 71
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 73
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 61,
+      "use_line": 64
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 61,
+      "use_line": 66
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 92,
+      "use_line": 95
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 92,
+      "use_line": 97
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "use_line": 36
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 63,
+      "use_line": 65
+    }
+  ],
+  "uncovered_definitions": []
+}

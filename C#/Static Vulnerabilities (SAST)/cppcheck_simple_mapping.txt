@@ -1,0 +1,157 @@
+dotnet format analyzers notebook output to classification mapping
+===============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dotnet format security analyzer summary
+```text
+diagnostic_count = 0
+requested_diagnostics:
+  CA2100
+  CA3001
+  CA3002
+  CA3003
+  CA3004
+  CA3005
+  CA3006
+  CA3007
+  CA3008
+  CA3009
+  CA3010
+  CA3011
+  CA3012
+  CA3061
+  CA3075
+  CA5350
+  CA5351
+  CA5358
+  CA5364
+  CA5368
+  CA5369
+  CA5379
+  CA5380
+  CA5381
+  CA5386
+```
+
+dotnet format security console summary
+```text
+No matching security diagnostics were emitted for the requested CA security rule set in this GuardClauses run.
+```
+
+This file shows which metrics from the output of
+cppcheck_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dotnet format analyzer report JSON
+- dotnet format security summary JSON
+
+
+Final classification
+--------------------
+1. Security Vulnerability detection
+2. Secure Coding validation
+3. Input Validation Testing
+4. Data flow security analysis
+5. Authentication and authorization weakness detection
+6. Dependency and library vulnerability detection(partial)
+7. Compliance and security standard validation
+
+
+Mapping
+-------
+
+Security Vulnerability detection
+- maps to these notebook output metrics:
+  - dotnet format security summary JSON -> diagnostic_count for requested security rules
+- final mapping:
+  - Security Vulnerability detection = Available from dotnet format security analyzer output
+
+
+Secure Coding validation
+- maps to these notebook output metrics:
+  - dotnet format security summary JSON -> requested security rule list and observed diagnostic_count
+- final mapping:
+  - Secure Coding validation = Available from dotnet format security analyzer output
+
+
+Input Validation Testing
+- maps to these notebook output metrics:
+  - dotnet format security report JSON -> security diagnostics when emitted
+- final mapping:
+  - Input Validation Testing = Available from dotnet format security analyzer output
+
+
+Data flow security analysis
+- maps to these notebook output metrics:
+  - dotnet format security report JSON -> FilePath, LineNumber, DiagnosticId when emitted
+- final mapping:
+  - Data flow security analysis = Available from dotnet format security analyzer output
+
+
+Authentication and authorization weakness detection
+- maps to these notebook output metrics:
+  - none in current run
+- final mapping:
+  - Authentication and authorization weakness detection = Not available from current GuardClauses security analyzer output
+
+
+Dependency and library vulnerability detection(partial)
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Dependency and library vulnerability detection(partial) = Not available from dotnet format security analyzer output
+
+
+Compliance and security standard validation
+- maps to these notebook output metrics:
+  - requested CA security rule set in dotnet format analyzer run
+- final mapping:
+  - Compliance and security standard validation = Available from dotnet format security analyzer output
+
+
+Current result from your notebook output
+----------------------------------------
+- dotnet format security analyzer JSON report was generated successfully
+- requested CA security diagnostics were evaluated
+- current GuardClauses run produced 0 emitted security diagnostics
+
+
+Final classification result
+---------------------------
+- Security Vulnerability detection = Available
+- Secure Coding validation = Available
+- Input Validation Testing = Available
+- Data flow security analysis = Available
+- Authentication and authorization weakness detection = N/A
+- Dependency and library vulnerability detection(partial) = N/A
+- Compliance and security standard validation = Available
+
+
+Short version
+-------------
+- Security Vulnerability detection -> security rule set executed, current run emitted 0 findings
+- Secure Coding validation -> CA security diagnostics requested
+- Input Validation Testing -> supported when security diagnostics are emitted
+- Data flow security analysis -> supported when security diagnostics are emitted
+- Authentication and authorization weakness detection -> not available in current run
+- Dependency and library vulnerability detection(partial) -> not available
+- Compliance and security standard validation -> security rule set validated through analyzer execution
+
+
+Not covered by dotnet format analyzers
+--------------------------------------
+- Authentication and authorization weakness detection -> not available from current analyzer output
+- Dependency and library vulnerability detection(partial) -> not available from current analyzer output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- dotnet format security summary JSON -> diagnostic_count
+- dotnet format security summary JSON -> requested_diagnostics
+- dotnet format report JSON -> FilePath when present
+- dotnet format report JSON -> LineNumber when present
+- dotnet format report JSON -> DiagnosticId when present
+- dotnet format report JSON -> FormatDescription when present

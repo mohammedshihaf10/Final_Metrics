@@ -1,0 +1,3769 @@
+dup-line-scan notebook output to classification mapping
+=======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dup-line-scan output
+```json
+{
+  "tool": "dup-line-scan",
+  "files_tested": 75,
+  "duplicate_blocks": 1204,
+  "results": [
+    {
+      "block": "/*\nCopyright (c) 2009-2017 Dave Gamble and cJSON contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "test.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 1,
+          "end_line": 5
+        }
+      ]
+    },
+    {
+      "block": "Copyright (c) 2009-2017 Dave Gamble and cJSON contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "test.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 2,
+          "end_line": 6
+        }
+      ]
+    },
+    {
+      "block": "\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "test.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 3,
+          "end_line": 7
+        }
+      ]
+    },
+    {
+      "block": "Permission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "test.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 4,
+          "end_line": 8
+        }
+      ]
+    },
+    {
+      "block": "of this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "test.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 5,
+          "end_line": 9
+        }
+      ]
+    },
+    {
+      "block": "in the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "test.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 6,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "block": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "test.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 7,
+          "end_line": 11
+        }
+      ]
+    },
+    {
+      "block": "copies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "test.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 8,
+          "end_line": 12
+        }
+      ]
+    },
+    {
+      "block": "furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "test.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 9,
+          "end_line": 13
+        }
+      ]
+    },
+    {
+      "block": "\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "test.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 10,
+          "end_line": 14
+        }
+      ]
+    },
+    {
+      "block": "The above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "test.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 11,
+          "end_line": 15
+        }
+      ]
+    },
+    {
+      "block": "all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "test.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 12,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "block": "\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "test.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 13,
+          "end_line": 17
+        }
+      ]
+    },
+    {
+      "block": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "test.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 14,
+          "end_line": 18
+        }
+      ]
+    },
+    {
+      "block": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "test.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 15,
+          "end_line": 19
+        }
+      ]
+    },
+    {
+      "block": "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "test.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 16,
+          "end_line": 20
+        }
+      ]
+    },
+    {
+      "block": "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n*/",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "test.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 17,
+          "end_line": 21
+        }
+      ]
+    },
+    {
+      "block": "LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n*/\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "test.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "cJSON.h",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "cJSON_Utils.h",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\cjson_add.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\compare_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\json_patch_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\minify_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\misc_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\misc_utils_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\old_utils_tests.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_array.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_examples.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_hex4.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_number.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_object.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_string.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_value.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\parse_with_opts.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\print_array.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\print_number.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\print_object.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\print_string.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\print_value.c",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tests\\readme_examples.c",
+          "start_line": 18,
+          "end_line": 22
+        }
+      ]
+    },
+    {
+      "block": "\n/* disable warnings about old C89 functions in MSVC */\n#if !defined(_CRT_SECURE_NO_DEPRECATE) && defined(_MSC_VER)\n#define _CRT_SECURE_NO_DEPRECATE\n#endif",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 25,
+          "end_line": 29
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 22,
+          "end_line": 26
+        }
+      ]
+    },
+    {
+      "block": "/* disable warnings about old C89 functions in MSVC */\n#if !defined(_CRT_SECURE_NO_DEPRECATE) && defined(_MSC_VER)\n#define _CRT_SECURE_NO_DEPRECATE\n#endif\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 26,
+          "end_line": 30
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 23,
+          "end_line": 27
+        }
+      ]
+    },
+    {
+      "block": "#pragma GCC visibility push(default)\n#endif\n#if defined(_MSC_VER)\n#pragma warning (push)\n/* disable warning about single line comments in system headers */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 32,
+          "end_line": 36
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 29,
+          "end_line": 33
+        }
+      ]
+    },
+    {
+      "block": "#endif\n#if defined(_MSC_VER)\n#pragma warning (push)\n/* disable warning about single line comments in system headers */\n#pragma warning (disable : 4001)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 33,
+          "end_line": 37
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 30,
+          "end_line": 34
+        }
+      ]
+    },
+    {
+      "block": "#if defined(_MSC_VER)\n#pragma warning (push)\n/* disable warning about single line comments in system headers */\n#pragma warning (disable : 4001)\n#endif",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 34,
+          "end_line": 38
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 31,
+          "end_line": 35
+        }
+      ]
+    },
+    {
+      "block": "#pragma warning (push)\n/* disable warning about single line comments in system headers */\n#pragma warning (disable : 4001)\n#endif\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 35,
+          "end_line": 39
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 32,
+          "end_line": 36
+        }
+      ]
+    },
+    {
+      "block": "\n/* define our own boolean type */\n#ifdef true\n#undef true\n#endif",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 60,
+          "end_line": 64
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 54,
+          "end_line": 58
+        }
+      ]
+    },
+    {
+      "block": "/* define our own boolean type */\n#ifdef true\n#undef true\n#endif\n#define true ((cJSON_bool)1)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 61,
+          "end_line": 65
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 55,
+          "end_line": 59
+        }
+      ]
+    },
+    {
+      "block": "#ifdef true\n#undef true\n#endif\n#define true ((cJSON_bool)1)\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 62,
+          "end_line": 66
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 56,
+          "end_line": 60
+        }
+      ]
+    },
+    {
+      "block": "#undef true\n#endif\n#define true ((cJSON_bool)1)\n\n#ifdef false",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 63,
+          "end_line": 67
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 57,
+          "end_line": 61
+        }
+      ]
+    },
+    {
+      "block": "#endif\n#define true ((cJSON_bool)1)\n\n#ifdef false\n#undef false",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 64,
+          "end_line": 68
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 58,
+          "end_line": 62
+        }
+      ]
+    },
+    {
+      "block": "#define true ((cJSON_bool)1)\n\n#ifdef false\n#undef false\n#endif",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 65,
+          "end_line": 69
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 59,
+          "end_line": 63
+        }
+      ]
+    },
+    {
+      "block": "\n#ifdef false\n#undef false\n#endif\n#define false ((cJSON_bool)0)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 66,
+          "end_line": 70
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 60,
+          "end_line": 64
+        }
+      ]
+    },
+    {
+      "block": "#ifdef false\n#undef false\n#endif\n#define false ((cJSON_bool)0)\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 67,
+          "end_line": 71
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 61,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "block": "{\nif ((string1 == NULL) || (string2 == NULL))\n{\nreturn 1;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 134,
+          "end_line": 138
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 84,
+          "end_line": 88
+        }
+      ]
+    },
+    {
+      "block": "if ((string1 == NULL) || (string2 == NULL))\n{\nreturn 1;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 135,
+          "end_line": 139
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 85,
+          "end_line": 89
+        }
+      ]
+    },
+    {
+      "block": "{\nreturn 1;\n}\n\nif (string1 == string2)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 136,
+          "end_line": 140
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 86,
+          "end_line": 90
+        }
+      ]
+    },
+    {
+      "block": "return 1;\n}\n\nif (string1 == string2)\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 137,
+          "end_line": 141
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 87,
+          "end_line": 91
+        }
+      ]
+    },
+    {
+      "block": "}\n\nif (string1 == string2)\n{\nreturn 0;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 138,
+          "end_line": 142
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 88,
+          "end_line": 92
+        }
+      ]
+    },
+    {
+      "block": "\nif (string1 == string2)\n{\nreturn 0;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 139,
+          "end_line": 143
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 89,
+          "end_line": 93
+        }
+      ]
+    },
+    {
+      "block": "if (string1 == string2)\n{\nreturn 0;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 140,
+          "end_line": 144
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 90,
+          "end_line": 94
+        }
+      ]
+    },
+    {
+      "block": "}\n\nfor(; tolower(*string1) == tolower(*string2); (void)string1++, string2++)\n{\nif (*string1 == '\\0')",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 143,
+          "end_line": 147
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 98,
+          "end_line": 102
+        }
+      ]
+    },
+    {
+      "block": "\nfor(; tolower(*string1) == tolower(*string2); (void)string1++, string2++)\n{\nif (*string1 == '\\0')\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 144,
+          "end_line": 148
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 99,
+          "end_line": 103
+        }
+      ]
+    },
+    {
+      "block": "for(; tolower(*string1) == tolower(*string2); (void)string1++, string2++)\n{\nif (*string1 == '\\0')\n{\nreturn 0;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 145,
+          "end_line": 149
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 100,
+          "end_line": 104
+        }
+      ]
+    },
+    {
+      "block": "{\nif (*string1 == '\\0')\n{\nreturn 0;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 146,
+          "end_line": 150
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 101,
+          "end_line": 105
+        }
+      ]
+    },
+    {
+      "block": "if (*string1 == '\\0')\n{\nreturn 0;\n}\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 147,
+          "end_line": 151
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 102,
+          "end_line": 106
+        }
+      ]
+    },
+    {
+      "block": "{\nreturn 0;\n}\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 148,
+          "end_line": 152
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 103,
+          "end_line": 107
+        }
+      ]
+    },
+    {
+      "block": "return 0;\n}\n}\n\nreturn tolower(*string1) - tolower(*string2);",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 149,
+          "end_line": 153
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 104,
+          "end_line": 108
+        }
+      ]
+    },
+    {
+      "block": "}\n}\n\nreturn tolower(*string1) - tolower(*string2);\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 150,
+          "end_line": 154
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 105,
+          "end_line": 109
+        }
+      ]
+    },
+    {
+      "block": "}\n\nreturn tolower(*string1) - tolower(*string2);\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 151,
+          "end_line": 155
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 106,
+          "end_line": 110
+        }
+      ]
+    },
+    {
+      "block": "if (copy == NULL)\n{\nreturn NULL;\n}\nmemcpy(copy, string, length);",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 200,
+          "end_line": 204
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 73,
+          "end_line": 77
+        }
+      ]
+    },
+    {
+      "block": "{\nreturn NULL;\n}\nmemcpy(copy, string, length);\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 201,
+          "end_line": 205
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 74,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "block": "return NULL;\n}\nmemcpy(copy, string, length);\n\nreturn copy;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 202,
+          "end_line": 206
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 75,
+          "end_line": 79
+        }
+      ]
+    },
+    {
+      "block": "}\nmemcpy(copy, string, length);\n\nreturn copy;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 203,
+          "end_line": 207
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 76,
+          "end_line": 80
+        }
+      ]
+    },
+    {
+      "block": "memcpy(copy, string, length);\n\nreturn copy;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 204,
+          "end_line": 208
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 77,
+          "end_line": 81
+        }
+      ]
+    },
+    {
+      "block": "{\nitem->valueint = INT_MIN;\n}\nelse\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 394,
+          "end_line": 398
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 2514,
+          "end_line": 2518
+        }
+      ]
+    },
+    {
+      "block": "}\nelse\n{\nreturn NULL;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 524,
+          "end_line": 528
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 332,
+          "end_line": 336
+        }
+      ]
+    },
+    {
+      "block": "return NULL;\n}\n}\nelse\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 527,
+          "end_line": 531
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 545,
+          "end_line": 549
+        }
+      ]
+    },
+    {
+      "block": "{\np->hooks.deallocate(p->buffer);\np->length = 0;\np->buffer = NULL;\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 540,
+          "end_line": 544
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 553,
+          "end_line": 557
+        }
+      ]
+    },
+    {
+      "block": "p->hooks.deallocate(p->buffer);\np->length = 0;\np->buffer = NULL;\n\nreturn NULL;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 541,
+          "end_line": 545
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 554,
+          "end_line": 558
+        }
+      ]
+    },
+    {
+      "block": "p->length = 0;\np->buffer = NULL;\n\nreturn NULL;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 542,
+          "end_line": 546
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 555,
+          "end_line": 559
+        }
+      ]
+    },
+    {
+      "block": "}\n\n/* securely comparison of floating-point variables */\nstatic cJSON_bool compare_double(double a, double b)\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 581,
+          "end_line": 585
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 109,
+          "end_line": 113
+        }
+      ]
+    },
+    {
+      "block": "\n/* securely comparison of floating-point variables */\nstatic cJSON_bool compare_double(double a, double b)\n{\ndouble maxVal = fabs(a) > fabs(b) ? fabs(a) : fabs(b);",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 582,
+          "end_line": 586
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 110,
+          "end_line": 114
+        }
+      ]
+    },
+    {
+      "block": "/* securely comparison of floating-point variables */\nstatic cJSON_bool compare_double(double a, double b)\n{\ndouble maxVal = fabs(a) > fabs(b) ? fabs(a) : fabs(b);\nreturn (fabs(a - b) <= maxVal * DBL_EPSILON);",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 583,
+          "end_line": 587
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 111,
+          "end_line": 115
+        }
+      ]
+    },
+    {
+      "block": "static cJSON_bool compare_double(double a, double b)\n{\ndouble maxVal = fabs(a) > fabs(b) ? fabs(a) : fabs(b);\nreturn (fabs(a - b) <= maxVal * DBL_EPSILON);\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 584,
+          "end_line": 588
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 112,
+          "end_line": 116
+        }
+      ]
+    },
+    {
+      "block": "{\ndouble maxVal = fabs(a) > fabs(b) ? fabs(a) : fabs(b);\nreturn (fabs(a - b) <= maxVal * DBL_EPSILON);\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 585,
+          "end_line": 589
+        },
+        {
+          "path": "cJSON_Utils.c",
+          "start_line": 113,
+          "end_line": 117
+        }
+      ]
+    },
+    {
+      "block": "\nif (output_buffer == NULL)\n{\nreturn false;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 600,
+          "end_line": 604
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 957,
+          "end_line": 961
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1595,
+          "end_line": 1599
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1780,
+          "end_line": 1784
+        }
+      ]
+    },
+    {
+      "block": "if (output_buffer == NULL)\n{\nreturn false;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 601,
+          "end_line": 605
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 958,
+          "end_line": 962
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1596,
+          "end_line": 1600
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1781,
+          "end_line": 1785
+        }
+      ]
+    },
+    {
+      "block": "if (output_pointer == NULL)\n{\nreturn false;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 636,
+          "end_line": 640
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1609,
+          "end_line": 1613
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1794,
+          "end_line": 1798
+        }
+      ]
+    },
+    {
+      "block": "{\n/* input ends unexpectedly */\ngoto fail;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 709,
+          "end_line": 713
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 731,
+          "end_line": 735
+        }
+      ]
+    },
+    {
+      "block": "input_buffer->offset++;\n\nreturn true;\n\nfail:",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 929,
+          "end_line": 933
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1576,
+          "end_line": 1580
+        }
+      ]
+    },
+    {
+      "block": "}\n\nreturn false;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 943,
+          "end_line": 947
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1412,
+          "end_line": 1416
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1584,
+          "end_line": 1588
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1769,
+          "end_line": 1773
+        }
+      ]
+    },
+    {
+      "block": "output[output_length + 1] = '\\\"';\noutput[output_length + 2] = '\\0';\n\nreturn true;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1013,
+          "end_line": 1017
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1064,
+          "end_line": 1068
+        }
+      ]
+    },
+    {
+      "block": "output[output_length + 2] = '\\0';\n\nreturn true;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1014,
+          "end_line": 1018
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1065,
+          "end_line": 1069
+        }
+      ]
+    },
+    {
+      "block": "}\n\nreturn buffer;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1105,
+          "end_line": 1109
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1121,
+          "end_line": 1125
+        }
+      ]
+    },
+    {
+      "block": "}\n\nreturn NULL;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1216,
+          "end_line": 1220
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1296,
+          "end_line": 1300
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 2865,
+          "end_line": 2869
+        }
+      ]
+    },
+    {
+      "block": "output = ensure(output_buffer, 5);\nif (output == NULL)\n{\nreturn false;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1430,
+          "end_line": 1434
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1448,
+          "end_line": 1452
+        }
+      ]
+    },
+    {
+      "block": "\ndefault:\nreturn false;\n}\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1485,
+          "end_line": 1489
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 3186,
+          "end_line": 3190
+        }
+      ]
+    },
+    {
+      "block": "default:\nreturn false;\n}\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1486,
+          "end_line": 1490
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 3187,
+          "end_line": 3191
+        }
+      ]
+    },
+    {
+      "block": "cJSON *current_item = NULL;\n\nif (input_buffer->depth >= CJSON_NESTING_LIMIT)\n{\nreturn false; /* to deeply nested */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1495,
+          "end_line": 1499
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1660,
+          "end_line": 1664
+        }
+      ]
+    },
+    {
+      "block": "\nif (input_buffer->depth >= CJSON_NESTING_LIMIT)\n{\nreturn false; /* to deeply nested */\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1496,
+          "end_line": 1500
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1661,
+          "end_line": 1665
+        }
+      ]
+    },
+    {
+      "block": "if (input_buffer->depth >= CJSON_NESTING_LIMIT)\n{\nreturn false; /* to deeply nested */\n}\ninput_buffer->depth++;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1497,
+          "end_line": 1501
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1662,
+          "end_line": 1666
+        }
+      ]
+    },
+    {
+      "block": "{\nreturn false; /* to deeply nested */\n}\ninput_buffer->depth++;\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1498,
+          "end_line": 1502
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1663,
+          "end_line": 1667
+        }
+      ]
+    },
+    {
+      "block": "}\n\n/* check if we skipped to the end of the buffer */\nif (cannot_access_at_index(input_buffer, 0))\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1515,
+          "end_line": 1519
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1678,
+          "end_line": 1682
+        }
+      ]
+    },
+    {
+      "block": "\n/* check if we skipped to the end of the buffer */\nif (cannot_access_at_index(input_buffer, 0))\n{\ninput_buffer->offset--;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1516,
+          "end_line": 1520
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1679,
+          "end_line": 1683
+        }
+      ]
+    },
+    {
+      "block": "/* check if we skipped to the end of the buffer */\nif (cannot_access_at_index(input_buffer, 0))\n{\ninput_buffer->offset--;\ngoto fail;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1517,
+          "end_line": 1521
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1680,
+          "end_line": 1684
+        }
+      ]
+    },
+    {
+      "block": "if (cannot_access_at_index(input_buffer, 0))\n{\ninput_buffer->offset--;\ngoto fail;\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1518,
+          "end_line": 1522
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1681,
+          "end_line": 1685
+        }
+      ]
+    },
+    {
+      "block": "{\ninput_buffer->offset--;\ngoto fail;\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1519,
+          "end_line": 1523
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1682,
+          "end_line": 1686
+        }
+      ]
+    },
+    {
+      "block": "input_buffer->offset--;\ngoto fail;\n}\n\n/* step back to character in front of the first element */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1520,
+          "end_line": 1524
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1683,
+          "end_line": 1687
+        }
+      ]
+    },
+    {
+      "block": "goto fail;\n}\n\n/* step back to character in front of the first element */\ninput_buffer->offset--;",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1521,
+          "end_line": 1525
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1684,
+          "end_line": 1688
+        }
+      ]
+    },
+    {
+      "block": "}\n\n/* step back to character in front of the first element */\ninput_buffer->offset--;\n/* loop through the comma separated array elements */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1522,
+          "end_line": 1526
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1685,
+          "end_line": 1689
+        }
+      ]
+    },
+    {
+      "block": "\n/* step back to character in front of the first element */\ninput_buffer->offset--;\n/* loop through the comma separated array elements */\ndo",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1523,
+          "end_line": 1527
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1686,
+          "end_line": 1690
+        }
+      ]
+    },
+    {
+      "block": "/* step back to character in front of the first element */\ninput_buffer->offset--;\n/* loop through the comma separated array elements */\ndo\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1524,
+          "end_line": 1528
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1687,
+          "end_line": 1691
+        }
+      ]
+    },
+    {
+      "block": "input_buffer->offset--;\n/* loop through the comma separated array elements */\ndo\n{\n/* allocate next item */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1525,
+          "end_line": 1529
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1688,
+          "end_line": 1692
+        }
+      ]
+    },
+    {
+      "block": "/* loop through the comma separated array elements */\ndo\n{\n/* allocate next item */\ncJSON *new_item = cJSON_New_Item(&(input_buffer->hooks));",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1526,
+          "end_line": 1530
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1689,
+          "end_line": 1693
+        }
+      ]
+    },
+    {
+      "block": "do\n{\n/* allocate next item */\ncJSON *new_item = cJSON_New_Item(&(input_buffer->hooks));\nif (new_item == NULL)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1527,
+          "end_line": 1531
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1690,
+          "end_line": 1694
+        }
+      ]
+    },
+    {
+      "block": "{\n/* allocate next item */\ncJSON *new_item = cJSON_New_Item(&(input_buffer->hooks));\nif (new_item == NULL)\n{",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1528,
+          "end_line": 1532
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1691,
+          "end_line": 1695
+        }
+      ]
+    },
+    {
+      "block": "/* allocate next item */\ncJSON *new_item = cJSON_New_Item(&(input_buffer->hooks));\nif (new_item == NULL)\n{\ngoto fail; /* allocation failure */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1529,
+          "end_line": 1533
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1692,
+          "end_line": 1696
+        }
+      ]
+    },
+    {
+      "block": "cJSON *new_item = cJSON_New_Item(&(input_buffer->hooks));\nif (new_item == NULL)\n{\ngoto fail; /* allocation failure */\n}",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1530,
+          "end_line": 1534
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1693,
+          "end_line": 1697
+        }
+      ]
+    },
+    {
+      "block": "if (new_item == NULL)\n{\ngoto fail; /* allocation failure */\n}\n",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1531,
+          "end_line": 1535
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1694,
+          "end_line": 1698
+        }
+      ]
+    },
+    {
+      "block": "{\ngoto fail; /* allocation failure */\n}\n\n/* attach next item to list */",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1532,
+          "end_line": 1536
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1695,
+          "end_line": 1699
+        }
+      ]
+    },
+    {
+      "block": "goto fail; /* allocation failure */\n}\n\n/* attach next item to list */\nif (head == NULL)",
+      "occurrences": [
+        {
+          "path": "cJSON.c",
+          "start_line": 1533,
+          "end_line": 1537
+        },
+        {
+          "path": "cJSON.c",
+          "start_line": 1696,
+          "end_line": 1700
+        }
+      ]
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+copydetect_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- copydetect_report.txt
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to these notebook output metrics:
+  - dup-line-scan output -> tool, files_tested, duplicate_blocks
+- final mapping:
+  - Maintainability Testing = Available from dup-line-scan notebook output
+
+
+Defect Propagation Risk Detection
+- maps to these notebook output metrics:
+  - dup-line-scan output -> tool, files_tested, duplicate_blocks
+- final mapping:
+  - Defect Propagation Risk Detection = Available from dup-line-scan notebook output
+
+
+Refactoring Identification
+- maps to these notebook output metrics:
+  - dup-line-scan output -> tool, files_tested, duplicate_blocks
+- final mapping:
+  - Refactoring Identification = Available from dup-line-scan notebook output
+
+
+Code Quality Assessment
+- maps to these notebook output metrics:
+  - dup-line-scan output -> tool, files_tested, duplicate_blocks
+- final mapping:
+  - Code Quality Assessment = Available from dup-line-scan notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- tool = dup-line-scan
+- files_tested = 75
+- duplicate_blocks = 1204
+- results count = 100
+
+Final classification result
+---------------------------
+- Maintainability Testing = Available
+- Defect Propagation Risk Detection = Available
+- Refactoring Identification = Available
+- Code Quality Assessment = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- dup-line-scan output -> tool, files_tested, duplicate_blocks, results

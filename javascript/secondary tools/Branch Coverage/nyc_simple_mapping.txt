@@ -1,0 +1,147 @@
+nyc notebook output to classification mapping
+============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage-summary.json relevant raw data
+```json
+{
+  "total": {
+    "branches": {"total": 1756, "covered": 1696, "pct": 96.58},
+    "statements": {"total": 2740, "covered": 2740, "pct": 100}
+  }
+}
+```
+
+cobertura-coverage.xml relevant raw data
+```xml
+<coverage lines-valid="2426" lines-covered="2426" line-rate="1" branches-valid="1756" branches-covered="1696" branch-rate="0.9658" timestamp="1773307691132" complexity="0" version="0.1">
+```
+
+This file shows which metrics from the output of
+nyc_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- coverage-summary.json
+- cobertura-coverage.xml
+
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control flow validation
+4. Loop condition testing
+5. Edge case detection
+6. Logic Error detection
+7. Test case completeness
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\validator.js\coverage\coverage-summary.json
+- D:\Projects\sample repo\javascript\validator.js\coverage\cobertura-coverage.xml
+
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.covered
+  - coverage-summary.json -> total.branches.total
+- final mapping:
+  - Decision Outcome Verification = Available from nyc notebook output
+
+
+Conditional Logic Testing
+- maps to these notebook output metrics:
+  - cobertura-coverage.xml -> branch-rate
+  - cobertura-coverage.xml -> branches-covered
+  - cobertura-coverage.xml -> branches-valid
+- final mapping:
+  - Conditional Logic Testing = Available from nyc notebook output
+
+
+Control flow validation
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.pct
+- final mapping:
+  - Control flow validation = Available from nyc notebook output
+
+
+Loop condition testing
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.total
+  - coverage-summary.json -> total.branches.covered
+- final mapping:
+  - Loop condition testing = Available from nyc notebook output
+
+
+Edge case detection
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.pct
+- final mapping:
+  - Edge case detection = Available from nyc notebook output
+
+
+Logic Error detection
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.total
+  - coverage-summary.json -> total.branches.covered
+- final mapping:
+  - Logic Error detection = Available from nyc notebook output
+
+
+Test case completeness
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.branches.pct
+  - cobertura-coverage.xml -> branch-rate
+- final mapping:
+  - Test case completeness = Available from nyc notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- coverage-summary.json -> total.branches.total = 1756
+- coverage-summary.json -> total.branches.covered = 1696
+- coverage-summary.json -> total.branches.pct = 96.58
+- cobertura-coverage.xml -> branch-rate = 0.9658
+- cobertura-coverage.xml -> branches-covered = 1696
+- cobertura-coverage.xml -> branches-valid = 1756
+
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control flow validation = Available
+- Loop condition testing = Available
+- Edge case detection = Available
+- Logic Error detection = Available
+- Test case completeness = Available
+
+
+Short version
+-------------
+- Decision Outcome Verification -> covered branches / total branches
+- Conditional Logic Testing -> branch-rate / branches-covered / branches-valid
+- Control flow validation -> branch percentage
+- Loop condition testing -> branch totals
+- Edge case detection -> branch percentage
+- Logic Error detection -> uncovered branch gap
+- Test case completeness -> branch percentage / branch-rate
+
+
+Not covered by nyc
+------------------
+- Standalone condition coverage metric -> not available from nyc notebook output
+- Path coverage metric -> not available from nyc notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- coverage-summary.json -> total.branches.total, total.branches.covered, total.branches.pct
+- cobertura-coverage.xml -> branches-valid, branches-covered, branch-rate, lines-valid, lines-covered, line-rate

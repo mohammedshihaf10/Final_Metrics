@@ -1,0 +1,151 @@
+{
+  "files": 355,
+  "diagnostics": 174,
+  "rule_counts": {
+    "sonarjs/cognitive-complexity": 166,
+    "ban/ban": 6,
+    "@typescript-eslint/no-this-alias": 2
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\bench\\benchUtil.ts",
+      "line": 36,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 9 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\bench\\datetime-regex.ts",
+      "line": 28,
+      "column": 36,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 8 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\bench\\metabench.ts",
+      "line": 14,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 7 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\bench\\metabench.ts",
+      "line": 36,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 7 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\bench\\metabench.ts",
+      "line": 82,
+      "column": 9,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 8 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\docs\\app\\llms.txt\\route.ts",
+      "line": 6,
+      "column": 10,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 18 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\docs\\app\\llms.txt\\route.ts",
+      "line": 40,
+      "column": 23,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 20 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\docs\\loaders\\stars.ts",
+      "line": 4,
+      "column": 23,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 13 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\tsc\\generate.ts",
+      "line": 49,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 48 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\tsc\\generate.ts",
+      "line": 198,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 34 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 206,
+      "column": 7,
+      "ruleId": "ban/ban",
+      "message": "Definition for rule 'ban/ban' was not found."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 224,
+      "column": 44,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 15 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\datetime.ts",
+      "line": 28,
+      "column": 36,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 8 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\parseUtil.ts",
+      "line": 128,
+      "column": 10,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 13 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 40,
+      "column": 39,
+      "ruleId": "ban/ban",
+      "message": "Definition for rule 'ban/ban' was not found."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 41,
+      "column": 40,
+      "ruleId": "ban/ban",
+      "message": "Definition for rule 'ban/ban' was not found."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 66,
+      "column": 40,
+      "ruleId": "ban/ban",
+      "message": "Definition for rule 'ban/ban' was not found."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 175,
+      "column": 57,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 19 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\locales\\en.ts",
+      "line": 4,
+      "column": 45,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 102 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\tests\\function.test.ts",
+      "line": 145,
+      "column": 41,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 6 to the 5 allowed."
+    }
+  ]
+}

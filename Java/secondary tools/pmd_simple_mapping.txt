@@ -1,0 +1,102 @@
+pmd notebook output to classification mapping
+============================================
+
+Representative raw data from notebook output
+--------------------------------------------
+
+pmd text output
+```text
+src/main/java/com/example/Calculator.java:15:   The method 'classify(int)' has a cognitive complexity of 4
+src/main/java/com/example/DiscountService.java:4:   The method 'calculateDiscount(double, boolean, boolean)' has a cognitive complexity of 4
+```
+
+This file shows which metrics from the output of
+pmd_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- PMD text report output
+
+Final classification
+--------------------
+1. Code Understandability Analysis
+2. Maintainability Evaluation
+3. Testability Analysis
+4. Risk Detection
+5. Refactoring Guidance
+6. Code Review Support
+7. Testing Effort Prioritization
+
+Notebook output files used
+--------------------------
+- D:\Projects\Java\raw_outputs\pmd_raw.txt
+
+Mapping
+-------
+
+Code Understandability Analysis
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+  - PMD text output -> file and method location
+- final mapping:
+  - Code Understandability Analysis = Higher cognitive complexity means harder-to-read methods
+
+Maintainability Evaluation
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+- final mapping:
+  - Maintainability Evaluation = Complexity hotspots from PMD notebook output
+
+Testability Analysis
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+- final mapping:
+  - Testability Analysis = High cognitive complexity suggests harder-to-test logic
+
+Risk Detection
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+  - PMD text output -> file and method location
+- final mapping:
+  - Risk Detection = Methods with high cognitive complexity are risk candidates
+
+Refactoring Guidance
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+  - PMD text output -> message text
+- final mapping:
+  - Refactoring Guidance = PMD findings identify methods to simplify
+
+Code Review Support
+- maps to these notebook output metrics:
+  - PMD text output -> file and method location
+  - PMD text output -> message text
+- final mapping:
+  - Code Review Support = PMD findings can be reviewed directly as code-review prompts
+
+Testing Effort Prioritization
+- maps to these notebook output metrics:
+  - PMD text output -> cognitive complexity value
+- final mapping:
+  - Testing Effort Prioritization = Test high-complexity methods first
+
+Current result from your notebook output
+----------------------------------------
+- Available after running `pmd_notebook.ipynb`
+
+Final classification result
+---------------------------
+- All classifications above = Pending notebook execution
+
+Short version
+-------------
+- PMD cognitive complexity -> understandability, maintainability, risk, refactoring, testing effort
+
+Not covered by PMD cognitive complexity output
+----------------------------------------------
+- Statement Coverage -> not available from PMD notebook output
+- Branch Coverage -> not available from PMD notebook output
+
+Parameters from output used for mapping
+---------------------------------------
+- PMD text output -> cognitive complexity value, file, method, message

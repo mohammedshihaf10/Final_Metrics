@@ -1,0 +1,144 @@
+vitest coverage output to classification mapping
+================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+statement summary output
+```json
+{
+  "passed_tests": 3575,
+  "test_files": 323,
+  "statements": {
+    "total": 8536,
+    "covered": 6173,
+    "pct": 72.31
+  },
+  "lines": {
+    "total": 7715,
+    "covered": 5652,
+    "pct": 73.25
+  },
+  "functions": {
+    "total": 1970,
+    "covered": 1591,
+    "pct": 80.76
+  }
+}
+```
+
+vitest coverage console summary
+```text
+Test Files  323 passed
+Tests       3575 passed
+Statements  : 72.31% (6173/8536)
+Branches    : 51.57% (2802/5433)
+Functions   : 80.76% (1591/1970)
+Lines       : 73.25% (5652/7715)
+```
+
+This file shows which metrics from the output of
+run_vitest_coverage.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- statement_summary.json
+- vitest_coverage.log
+
+
+Final classification
+--------------------
+1. Code Execution verification
+2. Unit testing support
+3. Basic logic validation
+4. Dead code detection
+5. Test completeness evaluation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Statement Coverage\coverage_report\statement_summary.json
+- D:\Projects\sample repo\typescript\Statement Coverage\coverage_report\vitest_coverage.log
+
+
+Mapping
+-------
+
+Code Execution verification
+- maps to these notebook output metrics:
+  - statement_summary.json -> statements.covered
+  - statement_summary.json -> statements.total
+- final mapping:
+  - Code Execution verification = Available from vitest coverage output
+
+
+Unit testing support
+- maps to these notebook output metrics:
+  - statement_summary.json -> passed_tests
+  - statement_summary.json -> test_files
+- final mapping:
+  - Unit testing support = Available from vitest coverage output
+
+
+Basic logic validation
+- maps to these notebook output metrics:
+  - statement_summary.json -> statements.pct
+  - statement_summary.json -> lines.pct
+- final mapping:
+  - Basic logic validation = Available from vitest coverage output
+
+
+Dead code detection
+- maps to these notebook output metrics:
+  - statement_summary.json -> statements.total and covered
+  - statement_summary.json -> lines.total and covered
+- final mapping:
+  - Dead code detection = Available from vitest coverage output
+
+
+Test completeness evaluation
+- maps to these notebook output metrics:
+  - statement_summary.json -> statements.pct
+  - statement_summary.json -> functions.pct
+  - statement_summary.json -> lines.pct
+- final mapping:
+  - Test completeness evaluation = Available from vitest coverage output
+
+
+Current result from your notebook output
+----------------------------------------
+- statement_summary.json -> passed_tests = 3575
+- statement_summary.json -> statements.pct = 72.31
+- statement_summary.json -> functions.pct = 80.76
+- statement_summary.json -> lines.pct = 73.25
+
+
+Final classification result
+---------------------------
+- Code Execution verification = Available
+- Unit testing support = Available
+- Basic logic validation = Available
+- Dead code detection = Available
+- Test completeness evaluation = Available
+
+
+Short version
+-------------
+- Code Execution verification -> covered statements / total statements
+- Unit testing support -> passing tests
+- Basic logic validation -> line and statement coverage
+- Dead code detection -> uncovered line and statement gap
+- Test completeness evaluation -> statement, function, and line percentages
+
+
+Not covered by vitest coverage
+------------------------------
+- Exact path coverage metric -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- statement_summary.json -> passed_tests, test_files
+- statement_summary.json -> statements.total, statements.covered, statements.pct
+- statement_summary.json -> lines.total, lines.covered, lines.pct
+- statement_summary.json -> functions.total, functions.covered, functions.pct

@@ -1,0 +1,171 @@
+{
+  "files": 114,
+  "diagnostics": 255,
+  "rule_counts": {
+    "security/detect-object-injection": 129,
+    "security/detect-non-literal-regexp": 22,
+    "security/detect-unsafe-regex": 104
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 107,
+      "column": 18,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 108,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 109,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 110,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 118,
+      "column": 18,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 119,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 120,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 121,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 127,
+      "column": 18,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 128,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 129,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 135,
+      "column": 18,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 136,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 137,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 138,
+      "column": 3,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 151,
+      "column": 11,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\alpha.js",
+      "line": 155,
+      "column": 11,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\blacklist.js",
+      "line": 5,
+      "column": 22,
+      "ruleId": "security/detect-non-literal-regexp",
+      "severity": 1,
+      "message": "Found non-literal argument to RegExp Constructor"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isAbaRouting.js",
+      "line": 15,
+      "column": 37,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isAbaRouting.js",
+      "line": 16,
+      "column": 42,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    }
+  ]
+}

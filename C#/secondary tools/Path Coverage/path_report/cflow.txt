@@ -1,0 +1,12 @@
+TIXML_SNPRINTF() <inline int TIXML_SNPRINTF (char *buffer, size_t size, const char *format, ...) at tinyxml2.cpp:65>:
+    va_start()
+    vsnprintf_s()
+    va_end()
+TIXML_VSCPRINTF() <inline int TIXML_VSCPRINTF (const char *format, va_list va) at tinyxml2.cpp:115>:
+    new()
+    TIXMLASSERT()
+    vsnprintf()
+TIXML_VSNPRINTF() <inline int TIXML_VSNPRINTF (char *buffer, size_t size, const char *format, va_list va) at tinyxml2.cpp:74>:
+    vsnprintf_s()
+cflow:tinyxml2.cpp:115: TIXML_VSCPRINTF/2 redefined
+cflow:tinyxml2.cpp:92: this is the place of previous definition

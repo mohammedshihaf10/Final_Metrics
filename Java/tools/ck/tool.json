@@ -1,0 +1,10 @@
+{
+  "name": "ck",
+  "technique": "Cyclomatic Complexity",
+  "language": "Java",
+  "install": {
+    "type": "jar",
+    "url": "https://github.com/mauricioaniche/ck/releases/download/ck-0.7.1/ck-0.7.1-jar-with-dependencies.jar",
+    "archive_name": "ck-0.7.1-jar-with-dependencies.jar"
+  }
+}

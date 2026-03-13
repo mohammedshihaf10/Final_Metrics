@@ -1,0 +1,10 @@
+{
+  "diagnostic_count": 7,
+  "diagnostics": {
+    "xUnit1042": 6,
+    "CA1069": 1
+  },
+  "exit_code": 0,
+  "report_json": "D:\\Projects\\sample repo\\C#\\secondary tools\\Lint Rule Violation\\dotnet_format_report\\format-report.json",
+  "log_file": "D:\\Projects\\sample repo\\C#\\secondary tools\\Lint Rule Violation\\dotnet_format_report\\dotnet_format.log"
+}

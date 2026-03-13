@@ -1,0 +1,168 @@
+cppcheck notebook output to classification mapping
+=================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cppcheck XML findings excerpt
+```text
+missingIncludeSystem -> information -> Include file: <string.h> not found
+uselessAssignmentPtrArg -> warning -> Assignment of function parameter has no effect outside the function
+knownConditionTrueFalse -> style -> Condition '(input_end-input_pointer)<1' is always false
+nullPointerRedundantCheck -> warning -> possible null pointer dereference: input_buffer
+constParameterPointer -> style -> Parameter 'item' can be declared as pointer to const
+```
+
+This file shows which metrics from the output of
+cppcheck_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cppcheck XML output
+
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - cppcheck XML output -> error id, severity, message, location
+- final mapping:
+  - Rule Detection Test = Available from cppcheck notebook output
+
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - cppcheck XML output -> multiple findings across cJSON.c and tests
+- final mapping:
+  - Multiple Violations Detection = Available from cppcheck notebook output
+
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Configuration File Handling = Not available from cppcheck notebook output
+
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - cppcheck XML output -> machine-readable XML report
+- final mapping:
+  - CI/CD Integration Validation = Available from cppcheck notebook output
+
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - cppcheck XML output -> severity values such as information, style, warning
+- final mapping:
+  - Rule Severity Classification = Available from cppcheck notebook output
+
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Custom Rule Validation = Not available from cppcheck notebook output
+
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - cppcheck can report unused-variable style findings when present
+- final mapping:
+  - Unused Variable Detection = Available from cppcheck notebook output
+
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Naming Convention Validation = Not available from cppcheck notebook output
+
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - cppcheck XML output -> style findings such as knownConditionTrueFalse and constParameterPointer
+- final mapping:
+  - Code Style Rule Validation = Available from cppcheck notebook output
+
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - cppcheck XML output -> normalCheckLevelMaxBranches informational result
+- final mapping:
+  - Complexity Rule Detection = Available from cppcheck notebook output
+
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - False Positive Prevention = Not available from cppcheck notebook output
+
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - cppcheck XML output -> id, severity, msg, verbose, location
+- final mapping:
+  - Violation Reporting Validation = Available from cppcheck notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- cppcheck XML report was generated successfully
+- observed finding types include information, style, and warning
+- observed rule ids include missingIncludeSystem, uselessAssignmentPtrArg, knownConditionTrueFalse, nullPointerRedundantCheck, constParameterPointer
+
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Configuration File Handling = N/A
+- CI/CD Integration Validation = Available
+- Rule Severity Classification = Available
+- Custom Rule Validation = N/A
+- Unused Variable Detection = Available
+- Naming Convention Validation = N/A
+- Code Style Rule Validation = Available
+- Complexity Rule Detection = Available
+- False Positive Prevention = N/A
+- Violation Reporting Validation = Available
+
+
+Short version
+-------------
+- Rule Detection Test -> cppcheck XML findings
+- Multiple Violations Detection -> many findings in one run
+- Configuration File Handling -> not available
+- CI/CD Integration Validation -> XML output is scriptable
+- Rule Severity Classification -> information/style/warning levels
+- Custom Rule Validation -> not available
+- Unused Variable Detection -> supported when present
+- Naming Convention Validation -> not available
+- Code Style Rule Validation -> style findings reported
+- Complexity Rule Detection -> branch-analysis limit warning present
+- False Positive Prevention -> not available
+- Violation Reporting Validation -> XML contains ids, messages, and locations
+
+
+Parameters from output used for mapping
+---------------------------------------
+- cppcheck XML output -> id, severity, msg, verbose, location, file0

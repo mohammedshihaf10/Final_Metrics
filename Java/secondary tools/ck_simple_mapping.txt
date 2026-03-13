@@ -1,0 +1,124 @@
+ck notebook output to classification mapping
+===========================================
+
+Representative raw data from notebook output
+--------------------------------------------
+
+ck class.csv relevant raw data
+```text
+class,type,wmc,totalMethodsQty,maxNestedBlocksQty,loc
+com.example.Calculator,class,6,4,2,28
+com.example.DiscountService,class,5,2,2,23
+```
+
+ck method.csv relevant raw data
+```text
+class,method,wmc,maxNestedBlocksQty,loc
+com.example.Calculator,divide,2,1,6
+com.example.Calculator,classify,4,2,11
+com.example.DiscountService,calculateDiscount,4,2,16
+```
+
+This file shows which metrics from the output of
+ck_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- CK class metrics output
+- CK method metrics output
+
+Final classification
+--------------------
+1. Control Flow Testing
+2. Decision Coverage
+3. Condition Coverage
+4. Path Coverage
+5. Maintainability Analysis
+6. Test Prioritization
+
+Notebook output files used
+--------------------------
+- D:\Projects\Java\raw_outputs\ck_raw.txt
+- D:\Projects\Java\github-actions-cicd-example\class.csv
+- D:\Projects\Java\github-actions-cicd-example\method.csv
+
+Mapping
+-------
+
+Control Flow Testing
+- maps to these notebook output metrics:
+  - method.csv -> wmc
+  - method.csv -> maxNestedBlocksQty
+- final mapping:
+  - Control Flow Testing = High-risk control-flow methods identified from CK complexity metrics
+
+Decision Coverage
+- maps to these notebook output metrics:
+  - method.csv -> wmc
+  - class.csv -> wmc
+- final mapping:
+  - Decision Coverage = Not directly measured; CK only identifies where decision-heavy code exists
+
+Condition Coverage
+- maps to these notebook output metrics:
+  - method.csv -> wmc
+  - method.csv -> maxNestedBlocksQty
+- final mapping:
+  - Condition Coverage = Not directly measured; CK only indicates methods likely to need condition-focused tests
+
+Path Coverage
+- maps to these notebook output metrics:
+  - method.csv -> wmc
+  - method.csv -> maxNestedBlocksQty
+- final mapping:
+  - Path Coverage = Not available as execution evidence from CK notebook output
+
+Maintainability Analysis
+- maps to these notebook output metrics:
+  - class.csv -> wmc
+  - class.csv -> totalMethodsQty
+  - class.csv -> loc
+  - method.csv -> wmc
+  - method.csv -> loc
+- final mapping:
+  - Maintainability Analysis = Complexity and size hotspots from CK notebook output
+
+Test Prioritization
+- maps to these notebook output metrics:
+  - class.csv -> wmc
+  - method.csv -> wmc
+  - method.csv -> loc
+- final mapping:
+  - Test Prioritization = Prioritize testing for methods and classes with higher complexity
+
+Current result from your notebook output
+----------------------------------------
+- Available after running `ck_notebook.ipynb`
+
+Final classification result
+---------------------------
+- Control Flow Testing = Pending notebook execution
+- Decision Coverage = N/A from CK alone
+- Condition Coverage = N/A from CK alone
+- Path Coverage = N/A
+- Maintainability Analysis = Pending notebook execution
+- Test Prioritization = Pending notebook execution
+
+Short version
+-------------
+- Control Flow Testing -> method/class complexity metrics
+- Decision Coverage -> not directly available
+- Condition Coverage -> not directly available
+- Path Coverage -> not available
+- Maintainability Analysis -> `wmc`, nesting, size
+- Test Prioritization -> highest complexity first
+
+Not covered by CK
+-----------------
+- Code Execution verification -> not available from CK notebook output
+- Mutation Score -> not available from CK notebook output
+
+Parameters from output used for mapping
+---------------------------------------
+- class.csv -> `wmc`, `totalMethodsQty`, `maxNestedBlocksQty`, `loc`
+- method.csv -> `wmc`, `maxNestedBlocksQty`, `loc`

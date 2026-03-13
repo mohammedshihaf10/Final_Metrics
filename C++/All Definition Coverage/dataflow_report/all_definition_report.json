@@ -1,0 +1,443 @@
+{
+  "definitions_total": 1686,
+  "definitions_covered": 1110,
+  "definitions_with_covered_use": 1314,
+  "definition_use_pairs_total": 6997,
+  "definition_use_pairs": [
+    {
+      "name": "BYTE_MARK",
+      "def_line": 444,
+      "use_line": 481
+    },
+    {
+      "name": "SEMICOLON",
+      "def_line": 505,
+      "use_line": 528
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 518
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 522
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 524
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 528
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 529
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 534
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 535
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 537
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 540
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 541
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 543
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 544
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 546
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 547
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 564
+    },
+    {
+      "name": "ival",
+      "def_line": 654,
+      "use_line": 655
+    },
+    {
+      "name": "v",
+      "def_line": 699,
+      "use_line": 700
+    },
+    {
+      "name": "v",
+      "def_line": 699,
+      "use_line": 701
+    }
+  ],
+  "uncovered_definitions": [
+    {
+      "name": "void",
+      "def_line": 219
+    },
+    {
+      "name": "unknown",
+      "def_line": 1444
+    },
+    {
+      "name": "char",
+      "def_line": 1257
+    },
+    {
+      "name": "if",
+      "def_line": 1268
+    },
+    {
+      "name": "FALSE_VALS",
+      "def_line": 660
+    },
+    {
+      "name": "while",
+      "def_line": 224
+    },
+    {
+      "name": "start",
+      "def_line": 265
+    },
+    {
+      "name": "XMLDocument",
+      "def_line": 1284
+    },
+    {
+      "name": "false",
+      "def_line": 299
+    },
+    {
+      "name": "const",
+      "def_line": 1241
+    },
+    {
+      "name": "XMLText",
+      "def_line": 1284
+    },
+    {
+      "name": "IsPrefixHex",
+      "def_line": 589
+    },
+    {
+      "name": "const",
+      "def_line": 258
+    },
+    {
+      "name": "DeleteAttribute",
+      "def_line": 1975
+    },
+    {
+      "name": "XMLNode",
+      "def_line": 253
+    },
+    {
+      "name": "int64_t",
+      "def_line": 1677
+    },
+    {
+      "name": "static",
+      "def_line": 549
+    },
+    {
+      "name": "buf",
+      "def_line": 1776
+    },
+    {
+      "name": "int",
+      "def_line": 1663
+    },
+    {
+      "name": "MemPool",
+      "def_line": 1222
+    }
+  ],
+  "definitions": [
+    {
+      "name": "BYTE_MARK",
+      "def_line": 444,
+      "covered_definition": true,
+      "covered_use_lines": [
+        444,
+        481
+      ]
+    },
+    {
+      "name": "void",
+      "def_line": 219,
+      "covered_definition": false,
+      "covered_use_lines": []
+    },
+    {
+      "name": "SEMICOLON",
+      "def_line": 505,
+      "covered_definition": false,
+      "covered_use_lines": [
+        528
+      ]
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "covered_definition": true,
+      "covered_use_lines": [
+        509,
+        518,
+        522,
+        524,
+        528,
+        529,
+        534,
+        535,
+        537,
+        540,
+        541,
+        543,
+        544,
+        546,
+        547,
+        564
+      ]
+    },
+    {
+      "name": "ival",
+      "def_line": 654,
+      "covered_definition": true,
+      "covered_use_lines": [
+        654,
+        655
+      ]
+    },
+    {
+      "name": "v",
+      "def_line": 699,
+      "covered_definition": true,
+      "covered_use_lines": [
+        699,
+        700,
+        701
+      ]
+    },
+    {
+      "name": "doc",
+      "def_line": 1409,
+      "covered_definition": true,
+      "covered_use_lines": [
+        1409,
+        2713,
+        2719,
+        2723
+      ]
+    },
+    {
+      "name": "p",
+      "def_line": 1426,
+      "covered_definition": true,
+      "covered_use_lines": [
+        1426,
+        1966,
+        1969,
+        1970,
+        1978
+      ]
+    },
+    {
+      "name": "_value",
+      "def_line": 1422,
+      "covered_definition": true,
+      "covered_use_lines": [
+        1422,
+        2112,
+        2113,
+        2222,
+        2305,
+        2321,
+        2329
+      ]
+    },
+    {
+      "name": "unknown",
+      "def_line": 1444,
+      "covered_definition": true,
+      "covered_use_lines": []
+    },
+    {
+      "name": "char",
+      "def_line": 1257,
+      "covered_definition": true,
+      "covered_use_lines": []
+    },
+    {
+      "name": "doc",
+      "def_line": 1284,
+      "covered_definition": true,
+      "covered_use_lines": [
+        1284,
+        1286,
+        1289,
+        2313,
+        2314,
+        2315
+      ]
+    },
+    {
+      "name": "terminator",
+      "def_line": 510,
+      "covered_definition": true,
+      "covered_use_lines": [
+        510,
+        516,
+        537
+      ]
+    },
+    {
+      "name": "ucs",
+      "def_line": 502,
+      "covered_definition": true,
+      "covered_use_lines": [
+        502,
+        555,
+        567,
+        571
+      ]
+    },
+    {
+      "name": "mult",
+      "def_line": 504,
+      "covered_definition": true,
+      "covered_use_lines": [
+        504,
+        554,
+        556,
+        561,
+        562
+      ]
+    },
+    {
+      "name": "len",
+      "def_line": 222,
+      "covered_definition": true,
+      "covered_use_lines": [
+        222,
+        224,
+        225,
+        226
+      ]
+    },
+    {
+      "name": "count",
+      "def_line": 246,
+      "covered_definition": true,
+      "covered_use_lines": [
+        246,
+        1796,
+        1800
+      ]
+    },
+    {
+      "name": "radix",
+      "def_line": 508,
+      "covered_definition": true,
+      "covered_use_lines": [
+        508,
+        515,
+        556
+      ]
+    },
+    {
+      "name": "digitScaled",
+      "def_line": 554,
+      "covered_definition": true,
+      "covered_use_lines": [
+        554,
+        555
+      ]
+    },
+    {
+      "name": "TRUE_VALS",
+      "def_line": 659,
+      "covered_definition": false,
+      "covered_use_lines": [
+        662,
+        663
+      ]
+    }
+  ],
+  "covered_lines_sample": [
+    176,
+    178,
+    179,
+    182,
+    184,
+    195,
+    197,
+    198,
+    199,
+    201,
+    202,
+    203,
+    207,
+    209,
+    210,
+    212,
+    213,
+    214,
+    215,
+    218,
+    221,
+    222,
+    224,
+    225,
+    226,
+    227,
+    228,
+    231,
+    237,
+    238,
+    239,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    249,
+    252,
+    256
+  ]
+}

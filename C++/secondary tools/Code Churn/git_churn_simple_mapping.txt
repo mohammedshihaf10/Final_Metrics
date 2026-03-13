@@ -1,0 +1,229 @@
+git-churn notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+git-churn output
+```json
+{
+  "summary": {
+    "total_files_touched": 311,
+    "total_commits": 1282
+  },
+  "top_files": [
+    {
+      "path": "tinyxml2.cpp",
+      "commit_count": 376,
+      "added_lines": 7532,
+      "deleted_lines": 4385,
+      "total_churn": 11917
+    },
+    {
+      "path": "docs/tinyxml2_8h_source.html",
+      "commit_count": 12,
+      "added_lines": 6046,
+      "deleted_lines": 3880,
+      "total_churn": 9926
+    },
+    {
+      "path": "tinyxml2.h",
+      "commit_count": 347,
+      "added_lines": 6095,
+      "deleted_lines": 3662,
+      "total_churn": 9757
+    },
+    {
+      "path": "dream.xml",
+      "commit_count": 2,
+      "added_lines": 4546,
+      "deleted_lines": 4546,
+      "total_churn": 9092
+    },
+    {
+      "path": "resources/dreamout.xml",
+      "commit_count": 2,
+      "added_lines": 3891,
+      "deleted_lines": 3891,
+      "total_churn": 7782
+    },
+    {
+      "path": "xmltest.cpp",
+      "commit_count": 233,
+      "added_lines": 4333,
+      "deleted_lines": 1369,
+      "total_churn": 5702
+    },
+    {
+      "path": "dox",
+      "commit_count": 54,
+      "added_lines": 3652,
+      "deleted_lines": 1215,
+      "total_churn": 4867
+    },
+    {
+      "path": "resources/dream.xml",
+      "commit_count": 2,
+      "added_lines": 4546,
+      "deleted_lines": 0,
+      "total_churn": 4546
+    },
+    {
+      "path": "docs/doxygen.css",
+      "commit_count": 4,
+      "added_lines": 2781,
+      "deleted_lines": 556,
+      "total_churn": 3337
+    },
+    {
+      "path": "docs/search/search.js",
+      "commit_count": 4,
+      "added_lines": 1274,
+      "deleted_lines": 580,
+      "total_churn": 1854
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_element.html",
+      "commit_count": 12,
+      "added_lines": 1142,
+      "deleted_lines": 395,
+      "total_churn": 1537
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_document.html",
+      "commit_count": 12,
+      "added_lines": 1036,
+      "deleted_lines": 316,
+      "total_churn": 1352
+    },
+    {
+      "path": "readme.txt",
+      "commit_count": 12,
+      "added_lines": 722,
+      "deleted_lines": 435,
+      "total_churn": 1157
+    },
+    {
+      "path": "CMakeLists.txt",
+      "commit_count": 95,
+      "added_lines": 637,
+      "deleted_lines": 500,
+      "total_churn": 1137
+    },
+    {
+      "path": "docs/functions_func.html",
+      "commit_count": 12,
+      "added_lines": 611,
+      "deleted_lines": 525,
+      "total_churn": 1136
+    },
+    {
+      "path": "docs/functions.html",
+      "commit_count": 12,
+      "added_lines": 610,
+      "deleted_lines": 524,
+      "total_churn": 1134
+    },
+    {
+      "path": "tinyxml2/tinyxml2.vcxproj",
+      "commit_count": 22,
+      "added_lines": 560,
+      "deleted_lines": 560,
+      "total_churn": 1120
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_node.html",
+      "commit_count": 12,
+      "added_lines": 791,
+      "deleted_lines": 225,
+      "total_churn": 1016
+    },
+    {
+      "path": "tinyxml2/test.vcxproj",
+      "commit_count": 10,
+      "added_lines": 418,
+      "deleted_lines": 418,
+      "total_churn": 836
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_printer.html",
+      "commit_count": 12,
+      "added_lines": 570,
+      "deleted_lines": 170,
+      "total_churn": 740
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+git_churn_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- git-churn output
+
+Final classification
+--------------------
+1. Risk-based testing prioritization
+2. Regression testing focus
+3. Defect prediction
+4. Test case maintenance identification
+5. Change Impact analysis
+
+Mapping
+-------
+
+Risk-based testing prioritization
+- maps to these notebook output metrics:
+  - git-churn output -> summary.total_files_touched, summary.total_commits, top_files[].total_churn
+- final mapping:
+  - Risk-based testing prioritization = Available from git-churn notebook output
+
+Regression testing focus
+- maps to these notebook output metrics:
+  - git-churn output -> top_files[].commit_count, top_files[].total_churn, top_files[].path
+- final mapping:
+  - Regression testing focus = Available from git-churn notebook output
+
+Defect prediction
+- maps to these notebook output metrics:
+  - git-churn output -> top_files[].added_lines, top_files[].deleted_lines, top_files[].total_churn
+- final mapping:
+  - Defect prediction = Available from git-churn notebook output
+
+Test case maintenance identification
+- maps to these notebook output metrics:
+  - git-churn output -> top_files[].path, top_files[].commit_count, top_files[].total_churn
+- final mapping:
+  - Test case maintenance identification = Available from git-churn notebook output
+
+Change Impact analysis
+- maps to these notebook output metrics:
+  - git-churn output -> summary.total_files_touched, summary.total_commits, top_files[]
+- final mapping:
+  - Change Impact analysis = Available from git-churn notebook output
+Current result from your notebook output
+----------------------------------------
+- total_files_touched = 311
+- total_commits = 1282
+- top_file = tinyxml2.cpp
+- top_file_total_churn = 11917
+
+Final classification result
+---------------------------
+- Risk-based testing prioritization = Available
+- Regression testing focus = Available
+- Defect prediction = Available
+- Test case maintenance identification = Available
+- Change Impact analysis = Available
+
+Short version
+-------------
+- Risk-based testing prioritization -> hotspot file tinyxml2.cpp with churn 11917
+- Regression testing focus -> 1282 commits analyzed
+- Change Impact analysis -> 311 files touched
+
+Parameters from output used for mapping
+---------------------------------------
+- git-churn output -> summary.total_files_touched, summary.total_commits, top_files[].path, top_files[].commit_count, top_files[].added_lines, top_files[].deleted_lines, top_files[].total_churn

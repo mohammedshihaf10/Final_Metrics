@@ -1,0 +1,341 @@
+cfg-path-analyzer notebook output to classification mapping
+===========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cfg-path-analyzer output
+```json
+{
+  "covered_functions": 35,
+  "estimated_total_paths": 577,
+  "functions": [
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 94,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 99,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 109,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 124,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "case_insensitive_strcmp",
+      "lineno": 133,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "internal_malloc",
+      "lineno": 165,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "internal_free",
+      "lineno": 169,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "internal_realloc",
+      "lineno": 173,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "cJSON_strdup",
+      "lineno": 188,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 209,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "cJSON_New_Item",
+      "lineno": 241,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 253,
+      "estimated_paths": 8,
+      "covered": true
+    },
+    {
+      "name": "get_decimal_point",
+      "lineno": 279,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "buffer",
+      "lineno": 294,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "buffer",
+      "lineno": 298,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "index",
+      "lineno": 300,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "parse_number",
+      "lineno": 307,
+      "estimated_paths": 32,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 411,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 430,
+      "estimated_paths": 13,
+      "covered": true
+    },
+    {
+      "name": "ensure",
+      "lineno": 478,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "ensure",
+      "lineno": 485,
+      "estimated_paths": 15,
+      "covered": true
+    },
+    {
+      "name": "update_offset",
+      "lineno": 571,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "compare_double",
+      "lineno": 584,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "print_number",
+      "lineno": 591,
+      "estimated_paths": 13,
+      "covered": true
+    },
+    {
+      "name": "parse_hex4",
+      "lineno": 661,
+      "estimated_paths": 10,
+      "covered": true
+    },
+    {
+      "name": "utf16_literal_to_utf8",
+      "lineno": 698,
+      "estimated_paths": 17,
+      "covered": true
+    },
+    {
+      "name": "parse_string",
+      "lineno": 819,
+      "estimated_paths": 25,
+      "covered": true
+    },
+    {
+      "name": "print_string_ptr",
+      "lineno": 949,
+      "estimated_paths": 28,
+      "covered": true
+    },
+    {
+      "name": "print_string_ptr",
+      "lineno": 1070,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "print_string",
+      "lineno": 1071,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "buffer_skip_whitespace",
+      "lineno": 1085,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "BOM",
+      "lineno": 1110,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "skip_utf8_bom",
+      "lineno": 1111,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1126,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1142,
+      "estimated_paths": 16,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1222,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1227,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "print",
+      "lineno": 1234,
+      "estimated_paths": 9,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1302,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1307,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1312,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "CJSON_PUBLIC",
+      "lineno": 1343,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "parse_value",
+      "lineno": 1363,
+      "estimated_paths": 79,
+      "covered": true
+    },
+    {
+      "name": "print_object",
+      "lineno": 1775,
+      "estimated_paths": 243,
+      "covered": true
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+cfg_path_analyzer_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- path_coverage_secondary.json
+
+Final classification
+--------------------
+1. Path detection test
+2. Path execution tracking
+3. Complete coverage path verification
+4. Partial path coverage detection
+
+Mapping
+-------
+
+Path detection test
+- maps to these notebook output metrics:
+  - cfg-path-analyzer output -> covered_functions, estimated_total_paths, functions
+- final mapping:
+  - Path detection test = Available from cfg-path-analyzer notebook output
+
+
+Path execution tracking
+- maps to these notebook output metrics:
+  - cfg-path-analyzer output -> covered_functions, estimated_total_paths, functions
+- final mapping:
+  - Path execution tracking = Available from cfg-path-analyzer notebook output
+
+
+Complete coverage path verification
+- maps to these notebook output metrics:
+  - cfg-path-analyzer output -> covered_functions, estimated_total_paths, functions
+- final mapping:
+  - Complete coverage path verification = Available from cfg-path-analyzer notebook output
+
+
+Partial path coverage detection
+- maps to these notebook output metrics:
+  - cfg-path-analyzer output -> covered_functions, estimated_total_paths, functions
+- final mapping:
+  - Partial path coverage detection = Available from cfg-path-analyzer notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- covered_functions = 35
+- estimated_total_paths = 577
+- functions count = 44
+
+Final classification result
+---------------------------
+- Path detection test = Available
+- Path execution tracking = Available
+- Complete coverage path verification = Available
+- Partial path coverage detection = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- cfg-path-analyzer output -> covered_functions, estimated_total_paths, functions

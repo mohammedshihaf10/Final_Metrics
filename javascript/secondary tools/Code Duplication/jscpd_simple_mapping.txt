@@ -1,0 +1,123 @@
+jscpd notebook output to classification mapping
+===============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+jscpd console output
+```text
+Detection time: 0.138ms
+```
+
+This file shows which metrics from the output of
+jscpd_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- jscpd console output
+
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+5. Test Maintenance Reduction ( partial)
+6. Refactoring Opportunity Detection
+7. Risk-based testing prioritization(partial)
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\Code Duplication\jscpd_console.txt
+
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Maintainability Testing = Available from jscpd notebook output
+
+
+Defect Propagation Risk Detection
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Defect Propagation Risk Detection = Available from jscpd notebook output
+
+
+Refactoring Identification
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Refactoring Identification = Available from jscpd notebook output
+
+
+Code Quality Assessment
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Code Quality Assessment = Available from jscpd notebook output
+
+
+Test Maintenance Reduction ( partial)
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Test Maintenance Reduction ( partial) = Available from jscpd notebook output
+
+
+Refactoring Opportunity Detection
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Refactoring Opportunity Detection = Available from jscpd notebook output
+
+
+Risk-based testing prioritization(partial)
+- maps to these notebook output metrics:
+  - jscpd console output -> duplication detection run status
+- final mapping:
+  - Risk-based testing prioritization(partial) = Available from jscpd notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- jscpd console output -> Detection time = 0.138ms
+- no duplicate blocks were reported above the configured threshold in this run
+
+
+Final classification result
+---------------------------
+- Maintainability Testing = Available
+- Defect Propagation Risk Detection = Available
+- Refactoring Identification = Available
+- Code Quality Assessment = Available
+- Test Maintenance Reduction ( partial) = Available
+- Refactoring Opportunity Detection = Available
+- Risk-based testing prioritization(partial) = Available
+
+
+Short version
+-------------
+- Maintainability Testing -> duplication scan run
+- Defect Propagation Risk Detection -> duplication scan run
+- Refactoring Identification -> duplication scan run
+- Code Quality Assessment -> duplication scan run
+- Test Maintenance Reduction ( partial) -> duplication scan run
+- Refactoring Opportunity Detection -> duplication scan run
+- Risk-based testing prioritization(partial) -> duplication scan run
+
+
+Not covered by jscpd
+--------------------
+- Concrete duplicate block metrics -> not present in this notebook output because no clone report was emitted
+
+
+Parameters from output used for mapping
+---------------------------------------
+- jscpd console output -> detection status text

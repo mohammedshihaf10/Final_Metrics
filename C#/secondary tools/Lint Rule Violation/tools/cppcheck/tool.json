@@ -1,0 +1,6 @@
+{
+  "name": "secondary-cppcheck",
+  "language": "csharp",
+  "technique": "Lint Rule Violation",
+  "kind": "secondary"
+}

@@ -1,0 +1,710 @@
+Clone found (json):
+ - [1m[32mtest\GuardClauses.UnitTests\obj\GuardClauses.UnitTests.csproj.nuget.dgspec.json[39m[22m [121:17 - 141:22] (20 lines, 119 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\obj\GuardClauses.UnitTests.csproj.nuget.dgspec.json[39m[22m [55:9 - 75:24]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [230:2 - 241:74] (11 lines, 121 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [217:2 - 228:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [243:2 - 254:72] (11 lines, 121 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [217:2 - 228:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [256:5 - 267:73] (11 lines, 121 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [217:2 - 228:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [269:4 - 278:5] (9 lines, 99 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [217:2 - 226:55]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [25:5 - 32:56] (7 lines, 104 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [11:5 - 18:29]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [49:2 - 56:26] (7 lines, 102 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [11:7 - 18:29]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [60:2 - 71:26] (11 lines, 124 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [45:10 - 18:29]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 69:18] (9 lines, 88 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [104:2 - 114:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [71:2 - 81:4] (10 lines, 94 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 127:9]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [60:16 - 68:4] (8 lines, 96 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [42:8 - 50:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [87:16 - 96:48] (9 lines, 86 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 114:34]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [96:14 - 102:18] (6 lines, 87 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [81:16 - 87:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [102:16 - 112:14] (10 lines, 96 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 81:10]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [132:28 - 141:48] (9 lines, 110 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [87:18 - 114:34]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [141:14 - 147:18] (6 lines, 87 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [126:16 - 132:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [147:28 - 155:24] (8 lines, 98 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [102:18 - 110:23]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [158:2 - 166:2] (8 lines, 98 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [113:2 - 123:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [28:2 - 36:54] (8 lines, 118 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [18:9 - 26:27]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [69:2 - 81:2] (12 lines, 133 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 71:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [81:2 - 92:2] (11 lines, 122 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 82:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [31:2 - 38:2] (7 lines, 86 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [30:2 - 37:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [34:8 - 41:6] (7 lines, 82 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [47:16 - 54:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [41:2 - 51:6] (10 lines, 134 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [40:2 - 50:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [61:2 - 73:6] (12 lines, 133 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 71:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [73:2 - 84:6] (11 lines, 122 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 82:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [90:2 - 103:10] (13 lines, 130 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [270:2 - 284:18]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [164:2 - 171:24] (7 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [132:2 - 138:22]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [181:2 - 186:2] (5 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [148:2 - 154:7]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [8:1 - 16:6] (8 lines, 97 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [8:1 - 16:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [14:2 - 23:4] (9 lines, 94 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [14:2 - 22:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [16:8 - 25:7] (9 lines, 90 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [20:16 - 29:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [23:2 - 32:4] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [22:2 - 31:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [25:8 - 34:10] (9 lines, 91 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [33:16 - 42:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [32:2 - 44:7] (12 lines, 156 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [30:2 - 56:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [42:2 - 54:7] (12 lines, 160 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [40:2 - 70:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [62:2 - 73:2] (11 lines, 131 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [61:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [73:2 - 84:2] (11 lines, 122 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [73:2 - 82:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [32:2 - 39:4] (7 lines, 87 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [30:2 - 38:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [63:5 - 75:5] (12 lines, 132 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [75:5 - 86:5] (11 lines, 121 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 82:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [25:27 - 31:7] (6 lines, 85 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [14:29 - 20:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [36:54 - 42:10] (6 lines, 85 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [14:29 - 20:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [49:32 - 55:18] (6 lines, 89 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [14:29 - 31:28]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [60:38 - 66:4] (6 lines, 85 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [14:29 - 20:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [79:8 - 90:48] (11 lines, 110 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [90:2 - 282:34]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [90:14 - 97:18] (7 lines, 106 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [73:16 - 79:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [111:28 - 122:48] (11 lines, 134 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [79:18 - 282:34]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [122:14 - 129:18] (7 lines, 106 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [105:16 - 111:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [129:8 - 138:4] (9 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [117:2 - 126:3]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [56:2 - 71:4] (15 lines, 177 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [77:2 - 92:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [73:2 - 86:4] (13 lines, 144 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [94:2 - 107:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [88:2 - 104:4] (16 lines, 179 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [109:2 - 124:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [106:2 - 118:6] (12 lines, 140 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [126:2 - 138:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [120:6 - 129:6] (9 lines, 109 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [140:4 - 149:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [131:6 - 140:6] (9 lines, 109 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [151:4 - 160:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [20:2 - 27:5] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [20:2 - 27:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [27:2 - 36:5] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [27:2 - 36:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [36:2 - 43:5] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [36:2 - 43:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [43:2 - 54:5] (11 lines, 120 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [43:2 - 54:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [56:2 - 71:5] (15 lines, 184 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [56:2 - 71:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [73:2 - 85:5] (12 lines, 149 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [73:2 - 86:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [87:2 - 102:5] (15 lines, 184 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [88:2 - 104:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [104:2 - 116:5] (12 lines, 145 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [106:2 - 138:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [118:5 - 127:5] (9 lines, 109 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [140:4 - 149:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableLong.cs[39m[22m [129:5 - 138:5] (9 lines, 109 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [151:4 - 160:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [20:2 - 27:4] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [20:2 - 27:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [27:2 - 36:4] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [27:2 - 36:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [36:2 - 43:4] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [36:2 - 43:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [43:2 - 54:2] (11 lines, 119 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [43:2 - 54:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [56:2 - 71:2] (15 lines, 183 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [56:2 - 71:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [73:2 - 86:2] (13 lines, 150 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [73:2 - 86:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [88:2 - 104:2] (16 lines, 185 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [88:2 - 104:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableInt.cs[39m[22m [106:2 - 146:2] (40 lines, 677 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [106:2 - 166:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [20:2 - 27:6] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [20:2 - 27:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [27:2 - 36:6] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [27:2 - 36:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [36:2 - 43:6] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [36:2 - 43:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [43:2 - 54:3] (11 lines, 124 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [43:2 - 54:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [56:3 - 71:3] (15 lines, 183 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [77:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [73:3 - 86:3] (13 lines, 150 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [94:2 - 86:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [88:3 - 104:3] (16 lines, 185 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [109:2 - 104:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [106:3 - 118:6] (12 lines, 140 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [126:2 - 138:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [20:2 - 27:7] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [20:2 - 27:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [27:2 - 36:7] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [27:2 - 36:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [36:2 - 43:7] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [36:2 - 43:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [43:2 - 54:2] (11 lines, 125 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [43:2 - 54:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [56:2 - 71:2] (15 lines, 184 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [77:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [69:14 - 76:18] (7 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [52:16 - 58:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [73:2 - 86:2] (13 lines, 151 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [94:2 - 86:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [88:2 - 104:2] (16 lines, 186 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [109:2 - 104:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [102:14 - 109:18] (7 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [84:16 - 91:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [106:2 - 120:7] (14 lines, 144 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [126:2 - 138:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [123:2 - 132:7] (9 lines, 97 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [120:2 - 129:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDouble.cs[39m[22m [134:2 - 143:7] (9 lines, 97 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [131:2 - 140:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [20:2 - 27:8] (7 lines, 79 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [20:2 - 27:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [27:2 - 36:8] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [27:2 - 36:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [36:2 - 44:8] (8 lines, 81 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [36:2 - 43:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [44:2 - 55:2] (11 lines, 125 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableShort.cs[39m[22m [43:2 - 54:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [57:2 - 72:2] (15 lines, 184 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [77:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [70:14 - 77:18] (7 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [53:16 - 59:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [74:2 - 87:2] (13 lines, 151 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [94:2 - 86:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [89:2 - 105:2] (16 lines, 186 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [109:2 - 104:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [103:14 - 110:18] (7 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [85:16 - 92:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [107:2 - 119:8] (12 lines, 140 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableTimeSpan.cs[39m[22m [126:2 - 138:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [121:2 - 130:8] (9 lines, 97 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [120:2 - 129:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableDecimal.cs[39m[22m [132:2 - 141:8] (9 lines, 97 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnumerableFloat.cs[39m[22m [131:2 - 140:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnum.cs[39m[22m [88:2 - 98:37] (10 lines, 88 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnum.cs[39m[22m [40:16 - 51:28]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnum.cs[39m[22m [123:15 - 134:5] (11 lines, 104 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [270:5 - 281:21]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForEnum.cs[39m[22m [149:16 - 160:48] (11 lines, 110 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [90:2 - 135:49]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [14:2 - 22:7] (8 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [14:2 - 23:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [22:2 - 31:7] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [23:2 - 32:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [31:2 - 41:7] (10 lines, 135 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [30:2 - 42:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [65:2 - 77:4] (12 lines, 134 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [77:2 - 88:4] (11 lines, 123 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [71:2 - 82:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [14:2 - 22:8] (8 lines, 92 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [14:2 - 23:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [22:2 - 31:8] (9 lines, 108 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForFloat.cs[39m[22m [23:2 - 32:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [31:2 - 41:8] (10 lines, 135 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [30:2 - 42:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [41:2 - 53:8] (12 lines, 138 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDouble.cs[39m[22m [41:2 - 54:7]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [64:4 - 75:2] (11 lines, 131 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [60:2 - 77:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDecimal.cs[39m[22m [75:4 - 86:2] (11 lines, 122 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [117:18 - 88:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDateTime.cs[39m[22m [40:9 - 45:2] (5 lines, 77 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [32:9 - 37:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDateTime.cs[39m[22m [77:2 - 88:9] (11 lines, 131 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [69:2 - 71:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForDateTime.cs[39m[22m [89:2 - 101:9] (12 lines, 124 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForStructIComparable.cs[39m[22m [81:2 - 82:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrWhiteSpace.cs[39m[22m [127:17 - 138:55] (11 lines, 115 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [270:5 - 282:34]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrWhiteSpace.cs[39m[22m [140:18 - 150:5] (10 lines, 96 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [104:3 - 114:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfSQLDateRange.cs[39m[22m [10:5 - 22:24] (12 lines, 161 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [10:1 - 22:18]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfSQLDateRange.cs[39m[22m [22:24 - 37:24] (15 lines, 192 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [22:18 - 37:18]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfSQLDateRange.cs[39m[22m [46:24 - 61:24] (15 lines, 170 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [45:18 - 60:18]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfSQLDateRange.cs[39m[22m [61:24 - 76:24] (15 lines, 172 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [60:18 - 75:18]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfSQLDateRange.cs[39m[22m [109:2 - 125:2] (16 lines, 226 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfSQLDateRange.cs[39m[22m [130:10 - 147:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [16:17 - 23:2] (7 lines, 81 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [16:11 - 23:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [25:17 - 32:2] (7 lines, 82 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [24:11 - 32:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [35:17 - 42:2] (7 lines, 94 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForShort.cs[39m[22m [34:11 - 54:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [44:17 - 53:2] (9 lines, 110 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForUint.cs[39m[22m [42:11 - 68:6]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [8:5 - 16:17] (8 lines, 101 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForTimeSpan.cs[39m[22m [8:1 - 16:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [14:2 - 25:17] (11 lines, 142 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [14:2 - 25:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [23:2 - 35:17] (12 lines, 171 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [23:2 - 35:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [32:2 - 44:17] (12 lines, 183 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [32:2 - 44:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [42:2 - 54:17] (12 lines, 181 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForNullableInt.cs[39m[22m [42:2 - 54:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrOutOfRangeForInt.cs[39m[22m [54:17 - 62:17] (8 lines, 100 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInt.cs[39m[22m [54:11 - 62:11]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrInvalidInput.cs[39m[22m [52:6 - 60:5] (8 lines, 81 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [79:3 - 86:78]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [134:5 - 146:78] (12 lines, 125 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [120:7 - 132:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [148:2 - 158:70] (10 lines, 101 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [120:6 - 130:50]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [170:16 - 183:52] (13 lines, 113 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [199:4 - 213:55]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [212:14 - 220:18] (8 lines, 91 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [160:16 - 168:16]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [231:5 - 241:5] (10 lines, 96 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrWhiteSpace.cs[39m[22m [143:5 - 153:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNull.cs[39m[22m [106:52 - 116:7] (10 lines, 94 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [274:16 - 284:4]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [231:2 - 241:4] (10 lines, 114 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [217:2 - 227:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [245:2 - 259:72] (14 lines, 176 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [217:2 - 245:74]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [259:2 - 273:73] (14 lines, 176 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [217:2 - 245:74]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [273:2 - 288:75] (15 lines, 178 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [217:2 - 245:74]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [293:9 - 301:2] (8 lines, 94 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [219:9 - 227:2]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [314:2 - 327:2] (13 lines, 110 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [199:4 - 213:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [177:2 - 189:74] (12 lines, 123 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [163:2 - 175:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [191:2 - 203:72] (12 lines, 123 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [163:2 - 175:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [205:5 - 217:73] (12 lines, 123 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [163:2 - 175:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [219:4 - 231:75] (12 lines, 123 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [163:2 - 175:71]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [233:2 - 243:79] (10 lines, 101 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [163:2 - 173:59]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [254:2 - 267:5] (13 lines, 114 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegativeOrZero.cs[39m[22m [314:6 - 213:55]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [259:18 - 271:34] (12 lines, 113 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNullOrEmpty.cs[39m[22m [200:22 - 212:50]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstNegative.cs[39m[22m [264:5 - 275:9] (11 lines, 113 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [275:5 - 286:5]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstInvalidFormatTests.cs[39m[22m [30:2 - 40:59] (10 lines, 93 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstInvalidFormatTests.cs[39m[22m [18:7 - 28:32]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstInvalidFormatTests.cs[39m[22m [52:5 - 65:14] (13 lines, 153 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstOutOfRangeForInvalidInput.cs[39m[22m [90:2 - 104:13]
+
+Clone found (csharp):
+ - [1m[32mtest\GuardClauses.UnitTests\GuardAgainstDefault.cs[39m[22m [70:8 - 83:8] (13 lines, 158 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\GuardAgainstZero.cs[39m[22m [270:5 - 104:13]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\obj\Debug\netstandard2.0\GuardClauses.AssemblyInfo.cs[39m[22m [1:1 - 25:53] (24 lines, 194 tokens)
+   [1m[32msrc\GuardClauses\obj\Debug\netstandard2.1\GuardClauses.AssemblyInfo.cs[39m[22m [1:1 - 25:53]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\obj\Debug\net8.0\GuardClauses.AssemblyInfo.cs[39m[22m [1:1 - 25:53] (24 lines, 194 tokens)
+   [1m[32msrc\GuardClauses\obj\Debug\netstandard2.1\GuardClauses.AssemblyInfo.cs[39m[22m [1:1 - 25:53]
+
+Clone found (json):
+ - [1m[32msrc\GuardClauses\bin\Debug\net8.0\Ardalis.GuardClauses.deps.json[39m[22m [8:27 - 55:2] (47 lines, 317 tokens)
+   [1m[32msrc\GuardClauses\bin\Debug\netstandard2.1\Ardalis.GuardClauses.deps.json[39m[22m [9:29 - 56:2]
+
+Clone found (json):
+ - [1m[32msrc\GuardClauses\obj\project.assets.json[39m[22m [83:56 - 112:2] (29 lines, 196 tokens)
+   [1m[32msrc\GuardClauses\obj\project.assets.json[39m[22m [22:25 - 50:2]
+
+Clone found (json):
+ - [1m[32msrc\GuardClauses\obj\project.assets.json[39m[22m [113:9 - 152:2] (39 lines, 267 tokens)
+   [1m[32msrc\GuardClauses\obj\project.assets.json[39m[22m [74:28 - 112:2]
+
+Clone found (json):
+ - [1m[32msrc\GuardClauses\obj\project.assets.json[39m[22m [476:10 - 618:2] (142 lines, 891 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\obj\GuardClauses.UnitTests.csproj.nuget.dgspec.json[39m[22m [7:86 - 148:2]
+
+Clone found (json):
+ - [1m[32msrc\GuardClauses\obj\GuardClauses.csproj.nuget.dgspec.json[39m[22m [4:86 - 149:2] (145 lines, 912 tokens)
+   [1m[32mtest\GuardClauses.UnitTests\obj\GuardClauses.UnitTests.csproj.nuget.dgspec.json[39m[22m [4:107 - 148:2]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstOutOfRangeExtensions.cs[39m[22m [85:2 - 95:8] (10 lines, 137 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstOutOfRangeExtensions.cs[39m[22m [54:2 - 64:6]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstOutOfRangeExtensions.cs[39m[22m [237:25 - 261:7] (24 lines, 194 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstOutOfRangeExtensions.cs[39m[22m [209:2 - 234:12]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [52:5 - 63:6] (11 lines, 106 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [21:5 - 33:2]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [64:5 - 76:2] (12 lines, 106 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [33:5 - 45:2]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [122:5 - 128:5] (6 lines, 85 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstNullExtensions.cs[39m[22m [93:7 - 99:7]
+
+Clone found (csharp):
+ - [1m[32msrc\GuardClauses\GuardAgainstNegativeExtensions.cs[39m[22m [273:15 - 279:3] (6 lines, 94 tokens)
+   [1m[32msrc\GuardClauses\GuardAgainstNegativeExtensions.cs[39m[22m [132:9 - 137:2]
+
+[32mJSON report saved to D:\Projects\sample repo\C#\secondary tools\Code Duplication\jscpd_report\jscpd-report.json[39m
+[3m[90mDetection time:[39m[23m: 840.352ms

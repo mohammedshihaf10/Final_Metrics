@@ -1,0 +1,160 @@
+vitest branch coverage output to classification mapping
+=======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+branch summary output
+```json
+{
+  "passed_tests": 3575,
+  "test_files": 323,
+  "branches": {
+    "total": 5433,
+    "covered": 2802,
+    "pct": 51.57
+  },
+  "lines": {
+    "total": 7715,
+    "covered": 5652,
+    "pct": 73.25
+  },
+  "statements": {
+    "total": 8536,
+    "covered": 6173,
+    "pct": 72.31
+  }
+}
+```
+
+vitest branch console summary
+```text
+Test Files  323 passed
+Tests       3575 passed
+Branches    : 51.57% (2802/5433)
+Lines       : 73.25% (5652/7715)
+Statements  : 72.31% (6173/8536)
+```
+
+This file shows which metrics from the output of
+run_vitest_coverage.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- branch_summary.json
+- vitest_coverage.log
+
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control flow validation
+4. Loop condition testing
+5. Edge case detection
+6. Logic Error detection
+7. Test case completeness
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Branch Coverage\coverage_report\branch_summary.json
+- D:\Projects\sample repo\typescript\Branch Coverage\coverage_report\vitest_coverage.log
+
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.covered
+  - branch_summary.json -> branches.total
+  - branch_summary.json -> branches.pct
+- final mapping:
+  - Decision Outcome Verification = Available from vitest branch coverage output
+
+
+Conditional Logic Testing
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.pct
+- final mapping:
+  - Conditional Logic Testing = Available from vitest branch coverage output
+
+
+Control flow validation
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.pct
+  - branch_summary.json -> lines.pct
+- final mapping:
+  - Control flow validation = Available from vitest branch coverage output
+
+
+Loop condition testing
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.total and covered
+- final mapping:
+  - Loop condition testing = Available from vitest branch coverage output
+
+
+Edge case detection
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.total and covered
+- final mapping:
+  - Edge case detection = Available from vitest branch coverage output
+
+
+Logic Error detection
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.pct
+- final mapping:
+  - Logic Error detection = Available from vitest branch coverage output
+
+
+Test case completeness
+- maps to these notebook output metrics:
+  - branch_summary.json -> branches.pct
+- final mapping:
+  - Test case completeness = Available from vitest branch coverage output
+
+
+Current result from your notebook output
+----------------------------------------
+- branch_summary.json -> passed_tests = 3575
+- branch_summary.json -> branches.covered = 2802
+- branch_summary.json -> branches.total = 5433
+- branch_summary.json -> branches.pct = 51.57
+
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control flow validation = Available
+- Loop condition testing = Available
+- Edge case detection = Available
+- Logic Error detection = Available
+- Test case completeness = Available
+
+
+Short version
+-------------
+- Decision Outcome Verification -> covered branches / total branches
+- Conditional Logic Testing -> branch percentage
+- Control flow validation -> branch and line coverage
+- Loop condition testing -> branch totals
+- Edge case detection -> uncovered branch gap
+- Logic Error detection -> branch percentage
+- Test case completeness -> branch percentage
+
+
+Not covered by vitest branch coverage
+-------------------------------------
+- Exact condition coverage metric -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- branch_summary.json -> passed_tests, test_files
+- branch_summary.json -> branches.total, branches.covered, branches.pct
+- branch_summary.json -> lines.total, lines.covered, lines.pct
+- branch_summary.json -> statements.total, statements.covered, statements.pct

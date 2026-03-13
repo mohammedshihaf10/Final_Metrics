@@ -1,0 +1,9 @@
+{
+  "name": "typescript-cognitive-complexity-tool",
+  "private": true,
+  "dependencies": {
+    "@typescript-eslint/parser": "^8.29.0",
+    "eslint": "^8.57.1",
+    "eslint-plugin-sonarjs": "^0.25.1"
+  }
+}

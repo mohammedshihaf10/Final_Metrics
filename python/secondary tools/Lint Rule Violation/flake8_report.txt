@@ -1,0 +1,1 @@
+.\actionscicd\somecode.py:9:80: E501 line too long (83 > 79 characters)

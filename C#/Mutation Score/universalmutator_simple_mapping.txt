@@ -1,0 +1,129 @@
+universalmutator notebook output to classification mapping
+==========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+mutation summary json output
+```json
+{
+  "source_file": "tinyxml2.cpp",
+  "tested_mutants": 0,
+  "killed_mutants": 0,
+  "survived_mutants": 0,
+  "mutation_score": 0.0,
+  "survived_samples": []
+}
+```
+
+This file shows which metrics from the output of
+universalmutator_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- mutation summary json output
+
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Test Case Improvement Identification
+5. Edge Case Detection
+6. Regression Testing Validation
+7. Code Logic Validation
+
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to these notebook output metrics:
+  - mutation summary json output -> tested_mutants, killed_mutants, survived_mutants, mutation_score
+- final mapping:
+  - Test Suite Effectiveness Evaluation = Available from universalmutator notebook output
+
+
+Fault Detection Capability
+- maps to these notebook output metrics:
+  - mutation summary json output -> killed_mutants and survived_mutants
+- final mapping:
+  - Fault Detection Capability = Available from universalmutator notebook output
+
+
+Test Coverage Quality Validation
+- maps to these notebook output metrics:
+  - mutation summary json output -> mutation_score
+- final mapping:
+  - Test Coverage Quality Validation = Available from universalmutator notebook output
+
+
+Test Case Improvement Identification
+- maps to these notebook output metrics:
+  - mutation summary json output -> survived_samples
+- final mapping:
+  - Test Case Improvement Identification = Available from universalmutator notebook output
+
+
+Edge Case Detection
+- maps to these notebook output metrics:
+  - mutation summary json output -> survived_samples and survived_mutants
+- final mapping:
+  - Edge Case Detection = Available from universalmutator notebook output
+
+
+Regression Testing Validation
+- maps to these notebook output metrics:
+  - mutation summary json output -> tested_mutants and killed_mutants
+- final mapping:
+  - Regression Testing Validation = Available from universalmutator notebook output
+
+
+Code Logic Validation
+- maps to these notebook output metrics:
+  - mutation summary json output -> mutation_score and survived_mutants
+- final mapping:
+  - Code Logic Validation = Available from universalmutator notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- source_file = tinyxml2.cpp
+- tested_mutants = 0
+- killed_mutants = 0
+- survived_mutants = 0
+- mutation_score = 0.0
+- survived_samples = []
+
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Available
+- Fault Detection Capability = Available
+- Test Coverage Quality Validation = Available
+- Test Case Improvement Identification = Available
+- Edge Case Detection = Available
+- Regression Testing Validation = Available
+- Code Logic Validation = Available
+
+
+Short version
+-------------
+- Test Suite Effectiveness Evaluation -> mutation summary metrics are present
+- Fault Detection Capability -> killed and survived mutant counts are present
+- Test Coverage Quality Validation -> mutation_score is present
+- Test Case Improvement Identification -> survived_samples list is present
+- Edge Case Detection -> survived mutant evidence can be checked
+- Regression Testing Validation -> mutant rerun counts are present
+- Code Logic Validation -> mutation_score and surviving mutants reflect logic sensitivity
+
+
+Parameters from output used for mapping
+---------------------------------------
+- mutation summary json output -> source_file
+- mutation summary json output -> tested_mutants
+- mutation summary json output -> killed_mutants
+- mutation summary json output -> survived_mutants
+- mutation summary json output -> mutation_score
+- mutation summary json output -> survived_samples

@@ -1,0 +1,358 @@
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:305:22: warning: function 'GetStr' has cognitive complexity of 80 (threshold 25) [readability-function-cognitive-complexity]
+  305 | const char* StrPair::GetStr()
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:307:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  307 |     TIXMLASSERT( _start );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:308:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  308 |     TIXMLASSERT( _end );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:309:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  309 |     if ( _flags & NEEDS_FLUSH ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:313:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  313 |         if ( _flags ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:317:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  317 |             while( p < _end ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:318:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+  318 |                 if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == CR ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:318:61: note: +1
+  318 |                 if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == CR ) {
+      |                                                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:322:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  322 |                     if ( *(p+1) == LF ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:325:21: note: +1, nesting level increased to 5
+  325 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:331:22: note: +1, nesting level increased to 4
+  331 |                 else if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == LF ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:331:66: note: +1
+  331 |                 else if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == LF ) {
+      |                                                                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:332:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  332 |                     if ( *(p+1) == CR ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:335:21: note: +1, nesting level increased to 5
+  335 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:341:22: note: +1, nesting level increased to 4
+  341 |                 else if ( (_flags & NEEDS_ENTITY_PROCESSING) && *p == '&' ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:341:62: note: +1
+  341 |                 else if ( (_flags & NEEDS_ENTITY_PROCESSING) && *p == '&' ) {
+      |                                                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:347:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  347 |                     if ( *(p+1) == '#' ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:352:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  352 |                         if ( adjusted == 0 ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:357:25: note: +1, nesting level increased to 6
+  357 |                         else {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:358:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  358 |                             TIXMLASSERT( 0 <= len && len <= buflen );
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:359:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  359 |                             TIXMLASSERT( q + len <= adjusted );
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:365:21: note: +1, nesting level increased to 5
+  365 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:367:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  367 |                         for( int i = 0; i < NUM_ENTITIES; ++i ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:369:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  369 |                             if ( strncmp( p + 1, entity.pattern, entity.length ) == 0
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:370:37: note: +1
+  370 |                                     && *( p + entity.length + 1 ) == ';' ) {
+      |                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:379:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  379 |                         if ( !entityFound ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:386:17: note: +1, nesting level increased to 4
+  386 |                 else {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:396:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  396 |         if ( _flags & NEEDS_WHITESPACE_COLLAPSING ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:401:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  401 |     TIXMLASSERT( _start );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:494:22: warning: function 'GetCharacterRef' has cognitive complexity of 32 (threshold 25) [readability-function-cognitive-complexity]
+  494 | const char* XMLUtil::GetCharacterRef(const char* p, char* value, int* length)
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:501:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  501 |     if (*(p + 1) == '#' && *(p + 2)) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:501:25: note: +1
+  501 |     if (*(p + 1) == '#' && *(p + 2)) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:512:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  512 |         if (*(p + 2) == 'x') {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:520:9: note: +1, nesting level increased to 2
+  520 |         else {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:524:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  524 |         if (!(*q)) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:529:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  529 |         if (!q) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:532:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  532 |         TIXMLASSERT(*q == SEMICOLON);
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:537:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  537 |         while (*q != terminator) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:540:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  540 |             if (*q >= '0' && *q <= '9') {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:540:27: note: +1
+  540 |             if (*q >= '0' && *q <= '9') {
+      |                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:543:18: note: +1, nesting level increased to 3
+  543 |             else if (hex && (*q >= 'a' && *q <= 'f')) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:543:26: note: +1
+  543 |             else if (hex && (*q >= 'a' && *q <= 'f')) {
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:546:18: note: +1, nesting level increased to 3
+  546 |             else if (hex && (*q >= 'A' && *q <= 'F')) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:546:26: note: +1
+  546 |             else if (hex && (*q >= 'A' && *q <= 'F')) {
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:549:13: note: +1, nesting level increased to 3
+  549 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:552:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  552 |             TIXMLASSERT(digit < radix);
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:561:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  561 |             if (mult > MAX_CODE_POINT) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:567:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  567 |         if (ucs > MAX_CODE_POINT) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:572:3: note: +2, including nesting penalty of 1, nesting level increased to 2
+  572 |                 if (length == 0) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1096:16: warning: function 'ParseDeep' has cognitive complexity of 51 (threshold 25) [readability-function-cognitive-complexity]
+ 1096 | char* XMLNode::ParseDeep( char* p, StrPair* parentEndTag, int* curLineNumPtr )
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1116:2: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1116 |         if (_document->Error())
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:2: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1120 |         while( p && *p ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:11: note: +1
+ 1120 |         while( p && *p ) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1124:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1124 |         TIXMLASSERT( p );
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1125:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1125 |         if ( node == 0 ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1134:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1134 |         if ( !p ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1136:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1136 |             if ( !_document->Error() ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1143:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1143 |         if ( decl ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1154:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1154 |             if (ToDocument()) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1155:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1155 |                 if (FirstChild()) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1159:37: note: +1
+ 1159 |                         LastChild() &&
+      |                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1162:17: note: +1, nesting level increased to 4
+ 1162 |                 else {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1166:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1166 |             if ( !wellLocated ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1174:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1174 |         if ( ele ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1176:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1176 |             if ( ele->ClosingType() == XMLElement::CLOSING ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1177:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1177 |                 if ( parentEndTag ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1188:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1188 |             if ( endTag.Empty() ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1189:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1189 |                 if ( ele->ClosingType() == XMLElement::OPEN ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1193:13: note: +1, nesting level increased to 3
+ 1193 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1194:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1194 |                 if ( ele->ClosingType() != XMLElement::OPEN ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1197:22: note: +1, nesting level increased to 4
+ 1197 |                 else if ( !XMLUtil::StringEqual( endTag.GetStr(), ele->Name() ) ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1201:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1201 |             if ( mismatch ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1983:19: warning: function 'ParseAttributes' has cognitive complexity of 28 (threshold 25) [readability-function-cognitive-complexity]
+ 1983 | char* XMLElement::ParseAttributes( char* p, int* curLineNumPtr )
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1988:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1988 |     while( p ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1990:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1990 |         if ( !(*p) ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1996:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1996 |         if (XMLUtil::IsNameStartChar( static_cast<unsigned char>(*p) ) ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1998:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1998 |             TIXMLASSERT( attrib );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:21: note: +1
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2014:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2014 |             if ( prevAttribute ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2015:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2015 |                 TIXMLASSERT( prevAttribute->_next == 0 );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2018:13: note: +1, nesting level increased to 3
+ 2018 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2019:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2019 |                 TIXMLASSERT( _rootAttribute == 0 );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2025:14: note: +1, nesting level increased to 2
+ 2025 |         else if ( *p == '>' ) {
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2030:14: note: +1, nesting level increased to 2
+ 2030 |         else if ( *p == '/' && *(p+1) == '>' ) {
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2030:29: note: +1
+ 2030 |         else if ( *p == '/' && *(p+1) == '>' ) {
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2034:9: note: +1, nesting level increased to 2
+ 2034 |         else {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2692:18: warning: function 'PrintString' has cognitive complexity of 58 (threshold 25) [readability-function-cognitive-complexity]
+ 2692 | void XMLPrinter::PrintString( const char* p, bool restricted )
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2697:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 2697 |     if ( _processEntities ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2698:39: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2698 |         const bool* flag = restricted ? _restrictedEntityFlag : _entityFlag;
+      |                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2699:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2699 |         while ( *q ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2700:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2700 |             TIXMLASSERT( p <= q );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2702:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2702 |             if ( *q > 0 && *q < ENTITY_RANGE ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2702:25: note: +1
+ 2702 |             if ( *q > 0 && *q < ENTITY_RANGE ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2706:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2706 |                 if ( flag[static_cast<unsigned char>(*q)] ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2707:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2707 |                     while ( p < q ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2709:65: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2709 |                         const int toPrint = ( INT_MAX < delta ) ? INT_MAX : static_cast<int>(delta);
+      |                                                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2714:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2714 |                     for( int i=0; i<NUM_ENTITIES; ++i ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2715:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2715 |                         if ( entities[i].value == *q ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2723:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2723 |                     if ( !entityPatternPrinted ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2725:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2725 |                         TIXMLASSERT( false );
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2731:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2731 |             TIXMLASSERT( p <= q );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2735:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2735 |         if ( p < q ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2737:53: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2737 |             const int toPrint = ( INT_MAX < delta ) ? INT_MAX : static_cast<int>(delta);
+      |                                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2741:5: note: +1, nesting level increased to 1
+ 2741 |     else {
+      |     ^
+5 warnings generated.

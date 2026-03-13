@@ -1,0 +1,145 @@
+lizard notebook output to classification mapping
+===============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+lizard output
+```text
+================================================
+  NLOC    CCN   token  PARAM  length  location
+------------------------------------------------
+       3      1     19      0       3 (anonymous)@16-18@packages/zod/src\v3\benchmarks\datetime.ts
+       3      1     10      0       3 (anonymous)@19-21@packages/zod/src\v3\benchmarks\datetime.ts
+       3      1     10      0       3 (anonymous)@22-24@packages/zod/src\v3\benchmarks\datetime.ts
+...
+===========================================================================================================
+!!!! Warnings (cyclomatic_complexity > 15 or length > 1000 or nloc > 1000000 or parameter_count > 100) !!!!
+================================================
+  NLOC    CCN   token  PARAM  length  location
+------------------------------------------------
+      41     24    210      0      50 getParsedType@175-224@packages/zod/src\v3\helpers\util.ts
+      80     37    363      0      81 (anonymous)@7-87@packages/zod/src\v3\tests\firstparty.test.ts
+      28     17    227      3      32 isValidJWT@698-729@packages/zod/src\v3\types.ts
+...
+Total nloc   Avg.NLOC  AvgCCN  Avg.token   Fun Cnt  Warning cnt   Fun Rt   nloc Rt
+------------------------------------------------------------------------------------------
+     52280       6.3     1.4       42.0     5708           15      0.00    0.03
+```
+
+This file shows which metrics from the output of
+lizard_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- lizard output
+
+
+Final classification
+--------------------
+1. Maintainability Assessment
+2. Code Quality Monitoring
+3. Code Review Assistance
+4. Refactoring Prioritization
+5. Risk Identification
+6. Technical Debt Detection
+7. Testability Evaluation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Maintainability Index\lizard_report.txt
+
+
+Mapping
+-------
+
+Maintainability Assessment
+- maps to these notebook output metrics:
+  - lizard output -> NLOC, CCN, token, PARAM, length, location
+  - lizard output -> Warning cnt
+- final mapping:
+  - Maintainability Assessment = Available from lizard notebook output
+
+
+Code Quality Monitoring
+- maps to these notebook output metrics:
+  - lizard output -> Avg.NLOC, AvgCCN, Avg.token, Fun Cnt, Warning cnt
+- final mapping:
+  - Code Quality Monitoring = Available from lizard notebook output
+
+
+Code Review Assistance
+- maps to these notebook output metrics:
+  - lizard output -> NLOC, CCN, location
+- final mapping:
+  - Code Review Assistance = Available from lizard notebook output
+
+
+Refactoring Prioritization
+- maps to these notebook output metrics:
+  - lizard output -> CCN, NLOC, length, location
+- final mapping:
+  - Refactoring Prioritization = Available from lizard notebook output
+
+
+Risk Identification
+- maps to these notebook output metrics:
+  - lizard output -> CCN, Warning cnt, location
+- final mapping:
+  - Risk Identification = Available from lizard notebook output
+
+
+Technical Debt Detection
+- maps to these notebook output metrics:
+  - lizard output -> CCN, NLOC, Warning cnt
+- final mapping:
+  - Technical Debt Detection = Available from lizard notebook output
+
+
+Testability Evaluation
+- maps to these notebook output metrics:
+  - lizard output -> CCN, NLOC, length
+- final mapping:
+  - Testability Evaluation = Available from lizard notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- lizard output -> highest observed CCN in warning section = 41
+- lizard output -> Total nloc = 52280
+- lizard output -> Fun Cnt = 5708
+- lizard output -> Warning cnt = 15
+
+
+Final classification result
+---------------------------
+- Maintainability Assessment = Available
+- Code Quality Monitoring = Available
+- Code Review Assistance = Available
+- Refactoring Prioritization = Available
+- Risk Identification = Available
+- Technical Debt Detection = Available
+- Testability Evaluation = Available
+
+
+Short version
+-------------
+- Maintainability Assessment -> NLOC / CCN / token / PARAM / length / warning count
+- Code Quality Monitoring -> averages / function count / warning count
+- Code Review Assistance -> NLOC / CCN / location
+- Refactoring Prioritization -> CCN / NLOC / length
+- Risk Identification -> CCN / warning count
+- Technical Debt Detection -> CCN / NLOC / warning count
+- Testability Evaluation -> CCN / NLOC / length
+
+
+Not covered by lizard
+---------------------
+- none
+
+
+Parameters from output used for mapping
+---------------------------------------
+- lizard output -> NLOC, CCN, token, PARAM, length, location
+- lizard output -> Avg.NLOC, AvgCCN, Avg.token, Fun Cnt, Warning cnt, Fun Rt, nloc Rt

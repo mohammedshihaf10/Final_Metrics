@@ -1,0 +1,90 @@
+mccabe notebook output to classification mapping
+===============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+mccabe report output
+```text
+9:0: 'add_arrays' 1
+15:0: 'load_datafile' 3
+32:0: 'unused_fn' 1
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Cyclomatic Complexity\mccabe_report.txt`
+
+Final classification
+--------------------
+1. Control Flow Testing
+2. Decision Coverage
+3. Condition Coverage
+4. Path Coverage
+5. Maintainability Analysis
+6. Test Prioritization
+
+Mapping
+-------
+
+Control Flow Testing
+- maps to:
+  - cyclomatic complexity scores
+- final mapping:
+  - Control Flow Testing = Not directly available; mccabe only reports static complexity, not executed paths.
+
+Decision Coverage
+- maps to:
+  - cyclomatic complexity scores
+- final mapping:
+  - Decision Coverage = Not directly available because mccabe lacks runtime coverage data.
+
+Condition Coverage
+- maps to:
+  - cyclomatic complexity scores
+- final mapping:
+  - Condition Coverage = Not directly available for the same reason.
+
+Path Coverage
+- maps to:
+  - cyclomatic complexity scores (used as path estimate)
+- final mapping:
+  - Path Coverage = Not claimed; the scores only hint at possible paths but do not show execution.
+
+Maintainability Analysis
+- maps to:
+  - per-function complexity counts (1, 3, 1)
+- final mapping:
+  - Maintainability Analysis = Available because `load_datafile` has the highest cyclomatic complexity (3) while the others remain trivial, so reviewers can focus on the nontrivial function.
+
+Test Prioritization
+- maps to:
+  - per-function ranking by complexity
+- final mapping:
+  - Test Prioritization = Partial, as the recorded scores help prioritize tests yet there is no runtime evidence of coverage.
+
+Current result from your notebook output
+----------------------------------------
+- functions analyzed: `add_arrays`, `load_datafile`, `unused_fn`
+- cyclomatic complexity scores: 1, 3, 1
+- highest score: 3 (load_datafile)
+
+Final classification result
+---------------------------
+- Control Flow Testing = N/A
+- Decision Coverage = N/A
+- Condition Coverage = N/A
+- Path Coverage = N/A
+- Maintainability Analysis = Available
+- Test Prioritization = Partial
+
+Parameters from output used for mapping
+---------------------------------------
+- function names and line numbers from `mccabe_report.txt`
+- cyclomatic complexity per function
+
+Metric derivation
+-----------------
+- Cyclomatic complexity is read directly from the `mccabe_report.txt` lines (score = number after function name).
+- Maintainability Analysis uses the highest complexity as the indicator of where to spend attention; here `load_datafile` (score 3) is the only function with more than 1.
+- Test Prioritization reuses the same ranking to schedule sooner tests for higher-CC functions.

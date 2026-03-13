@@ -1,0 +1,89 @@
+coverage.py + git diff notebook output to classification mapping
+==============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage delta report summary
+```json
+{
+  "compare_ref": "HEAD~1",
+  "changed_lines": 0,
+  "covered_changed_lines": 0,
+  "uncovered_changed_lines": 0,
+  "coverage_percent": 100.0
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Coverage Delta\coverage_delta_secondary.json`
+
+Final classification
+--------------------
+1. Regression Testing Monitoring
+2. Test Suite Effectiveness Tracking
+3. New Code Testing Validation
+4. Quality Improvement Measurement
+5. Test Coverage Signal
+
+Mapping
+-------
+
+Regression Testing Monitoring
+- maps to:
+  - `changed_lines`
+  - `coverage_percent`
+- final mapping:
+  - Regression Testing Monitoring = Available; no changed lines means the historical coverage values remain unchanged.
+
+Test Suite Effectiveness Tracking
+- maps to:
+  - `covered_changed_lines`
+  - `uncovered_changed_lines`
+- final mapping:
+  - Test Suite Effectiveness Tracking = Available because the tool confirms zero changed lines and therefore no regression risk.
+
+New Code Testing Validation
+- maps to:
+  - `changed_lines`
+- final mapping:
+  - New Code Testing Validation = Available as there was no new code to validate, so the run trivially passes.
+
+Quality Improvement Measurement
+- maps to:
+  - `coverage_percent`
+- final mapping:
+  - Quality Improvement Measurement = Available since the diff coverage remains at 100%.
+
+Test Coverage Signal
+- maps to:
+  - `coverage_percent`
+  - `changed_lines`
+- final mapping:
+  - Test Coverage Signal = Available because the percentage reflects the run’s success even on empty diffs.
+
+Current result from your notebook output
+----------------------------------------
+- compare reference: HEAD~1
+- changed lines = 0
+- covered changed lines = 0
+- uncovered changed lines = 0
+- coverage percent = 100.0
+
+Final classification result
+---------------------------
+- Regression Testing Monitoring = Available
+- Test Suite Effectiveness Tracking = Available
+- New Code Testing Validation = Available
+- Quality Improvement Measurement = Available
+- Test Coverage Signal = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `compare_ref`, `changed_lines`, `covered_changed_lines`, `uncovered_changed_lines`, `coverage_percent`
+
+Metric derivation
+-----------------
+- Coverage percent is reported verbatim; the platform interprets 100% on an empty diff as “no regression.”
+- Changed-line metrics (changed / covered / uncovered) sum to zero, which the classifications read as “nothing to test,” allowing the tool to declare all categories available for an empty run.

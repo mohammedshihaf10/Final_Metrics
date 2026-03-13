@@ -1,0 +1,293 @@
+c-cyclomatic-parser notebook output to classification mapping
+=============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-cyclomatic-parser output
+```json
+{
+  "functions": [
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 94,
+      "complexity": 1
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 99,
+      "complexity": 2
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 109,
+      "complexity": 2
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 124,
+      "complexity": 1
+    },
+    {
+      "function_name": "case_insensitive_strcmp",
+      "line": 133,
+      "complexity": 6
+    },
+    {
+      "function_name": "internal_malloc",
+      "line": 165,
+      "complexity": 1
+    },
+    {
+      "function_name": "internal_free",
+      "line": 169,
+      "complexity": 1
+    },
+    {
+      "function_name": "internal_realloc",
+      "line": 173,
+      "complexity": 1
+    },
+    {
+      "function_name": "cJSON_strdup",
+      "line": 188,
+      "complexity": 3
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 209,
+      "complexity": 7
+    },
+    {
+      "function_name": "cJSON_New_Item",
+      "line": 241,
+      "complexity": 2
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 253,
+      "complexity": 8
+    },
+    {
+      "function_name": "get_decimal_point",
+      "line": 279,
+      "complexity": 1
+    },
+    {
+      "function_name": "buffer",
+      "line": 294,
+      "complexity": 1
+    },
+    {
+      "function_name": "buffer",
+      "line": 298,
+      "complexity": 1
+    },
+    {
+      "function_name": "index",
+      "line": 300,
+      "complexity": 1
+    },
+    {
+      "function_name": "parse_number",
+      "line": 307,
+      "complexity": 32
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 411,
+      "complexity": 3
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 430,
+      "complexity": 13
+    },
+    {
+      "function_name": "ensure",
+      "line": 478,
+      "complexity": 1
+    },
+    {
+      "function_name": "ensure",
+      "line": 485,
+      "complexity": 15
+    },
+    {
+      "function_name": "update_offset",
+      "line": 571,
+      "complexity": 3
+    },
+    {
+      "function_name": "compare_double",
+      "line": 584,
+      "complexity": 2
+    },
+    {
+      "function_name": "print_number",
+      "line": 591,
+      "complexity": 13
+    },
+    {
+      "function_name": "parse_hex4",
+      "line": 661,
+      "complexity": 10
+    },
+    {
+      "function_name": "utf16_literal_to_utf8",
+      "line": 698,
+      "complexity": 17
+    },
+    {
+      "function_name": "parse_string",
+      "line": 819,
+      "complexity": 25
+    },
+    {
+      "function_name": "print_string_ptr",
+      "line": 949,
+      "complexity": 28
+    },
+    {
+      "function_name": "print_string_ptr",
+      "line": 1070,
+      "complexity": 1
+    },
+    {
+      "function_name": "print_string",
+      "line": 1071,
+      "complexity": 1
+    },
+    {
+      "function_name": "buffer_skip_whitespace",
+      "line": 1085,
+      "complexity": 7
+    },
+    {
+      "function_name": "BOM",
+      "line": 1110,
+      "complexity": 1
+    },
+    {
+      "function_name": "skip_utf8_bom",
+      "line": 1111,
+      "complexity": 6
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1126,
+      "complexity": 2
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1142,
+      "complexity": 16
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1222,
+      "complexity": 1
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1227,
+      "complexity": 1
+    },
+    {
+      "function_name": "print",
+      "line": 1234,
+      "complexity": 9
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1302,
+      "complexity": 1
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1307,
+      "complexity": 1
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1312,
+      "complexity": 4
+    },
+    {
+      "function_name": "CJSON_PUBLIC",
+      "line": 1343,
+      "complexity": 3
+    },
+    {
+      "function_name": "parse_value",
+      "line": 1363,
+      "complexity": 79
+    },
+    {
+      "function_name": "print_object",
+      "line": 1775,
+      "complexity": 243
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+c_cyclomatic_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cyclomatic_report.json
+
+Final classification
+--------------------
+1. Control Flow Testing
+2. Decision Coverage
+3. Path Coverage
+4. Maintainability Analysis
+
+Mapping
+-------
+
+Control Flow Testing
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> functions
+- final mapping:
+  - Control Flow Testing = Available from c-cyclomatic-parser notebook output
+
+
+Decision Coverage
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> functions
+- final mapping:
+  - Decision Coverage = Available from c-cyclomatic-parser notebook output
+
+
+Path Coverage
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> functions
+- final mapping:
+  - Path Coverage = Available from c-cyclomatic-parser notebook output
+
+
+Maintainability Analysis
+- maps to these notebook output metrics:
+  - c-cyclomatic-parser output -> functions
+- final mapping:
+  - Maintainability Analysis = Available from c-cyclomatic-parser notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- functions count = 44
+
+Final classification result
+---------------------------
+- Control Flow Testing = Available
+- Decision Coverage = Available
+- Path Coverage = Available
+- Maintainability Analysis = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- c-cyclomatic-parser output -> functions

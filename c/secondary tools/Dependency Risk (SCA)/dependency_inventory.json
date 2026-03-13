@@ -1,0 +1,18 @@
+{
+  "direct_dependencies": [],
+  "embedded_components": [
+    "unity",
+    "json-patch-tests",
+    "fuzzing"
+  ],
+  "build_tools": [
+    "cmake",
+    "gcc",
+    "ctest",
+    "make"
+  ],
+  "risk_flags": [
+    "vendored test or support components present",
+    "no explicit external package declarations in CMakeLists.txt"
+  ]
+}

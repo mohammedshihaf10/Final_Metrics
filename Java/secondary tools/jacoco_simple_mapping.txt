@@ -1,0 +1,30 @@
+Technique: Statement Coverage and Branch Coverage
+
+Primary tool: JaCoCo
+
+Raw output fields:
+- Instruction counters
+- Line counters
+- Branch counters
+- Method counters
+- Class counters
+- XML report deltas across files and packages
+
+Classification mapping for statement coverage:
+- Code Execution verification
+- Unit testing support
+- Basic logic validation
+- Dead code detection
+- Test completeness evaluation
+
+Classification mapping for branch coverage:
+- Decision Outcome Verification
+- Conditional Logic Testing
+- Control flow validation
+- Loop condition testing
+- Edge case detection
+- Logic Error detection
+- Test case completeness
+
+Limits:
+- JaCoCo does not enumerate full paths.

@@ -1,0 +1,771 @@
+c-definition-analyzer notebook output to classification mapping
+===============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-definition-analyzer output
+```json
+{
+  "definitions_total": 59,
+  "definitions_covered": 42,
+  "definitions_with_covered_use": 56,
+  "definition_use_pairs_total": 571,
+  "definition_use_pairs": [
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 96
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 704
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 794
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 797
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1149
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1199
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1203
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1207
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1212
+    },
+    {
+      "name": "version",
+      "def_line": 126,
+      "use_line": 127
+    },
+    {
+      "name": "version",
+      "def_line": 126,
+      "use_line": 129
+    },
+    {
+      "name": "case_insensitive_strcmp",
+      "def_line": 133,
+      "use_line": 1965
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 198
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 199
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 204
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 314
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 343
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 347
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 357
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 363
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 364
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 368
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 495
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 508
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 542
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 564
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 595
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 609
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 613
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 618
+    }
+  ],
+  "definitions": [
+    {
+      "name": "position",
+      "def_line": 90,
+      "covered_definition": false,
+      "covered_use_lines": [
+        96,
+        704,
+        794,
+        797,
+        1149,
+        1199,
+        1203,
+        1207,
+        1212
+      ]
+    },
+    {
+      "name": "version",
+      "def_line": 126,
+      "covered_definition": false,
+      "covered_use_lines": [
+        127,
+        129
+      ]
+    },
+    {
+      "name": "case_insensitive_strcmp",
+      "def_line": 133,
+      "covered_definition": true,
+      "covered_use_lines": [
+        1965
+      ]
+    },
+    {
+      "name": "CJSON_CDECL",
+      "def_line": 165,
+      "covered_definition": false,
+      "covered_use_lines": []
+    },
+    {
+      "name": "CJSON_CDECL",
+      "def_line": 173,
+      "covered_definition": false,
+      "covered_use_lines": []
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "covered_definition": true,
+      "covered_use_lines": [
+        198,
+        199,
+        204,
+        314,
+        343,
+        347,
+        357,
+        363,
+        364,
+        368,
+        495,
+        508,
+        542,
+        564,
+        595,
+        609,
+        613,
+        618,
+        624,
+        629
+      ]
+    },
+    {
+      "name": "node",
+      "def_line": 243,
+      "covered_definition": true,
+      "covered_use_lines": [
+        244,
+        246,
+        249
+      ]
+    },
+    {
+      "name": "get_decimal_point",
+      "def_line": 279,
+      "covered_definition": true,
+      "covered_use_lines": [
+        312,
+        598
+      ]
+    },
+    {
+      "name": "length",
+      "def_line": 292,
+      "covered_definition": false,
+      "covered_use_lines": [
+        314,
+        343,
+        347,
+        357,
+        363,
+        364,
+        368,
+        495,
+        508,
+        542,
+        564,
+        595,
+        609,
+        613,
+        618,
+        624,
+        629,
+        635,
+        643,
+        655
+      ]
+    },
+    {
+      "name": "offset",
+      "def_line": 293,
+      "covered_definition": false,
+      "covered_use_lines": [
+        327,
+        363,
+        404,
+        495,
+        507,
+        510,
+        567,
+        571,
+        578,
+        580,
+        655,
+        821,
+        822,
+        827,
+        857,
+        928,
+        929,
+        942,
+        1097,
+        1099
+      ]
+    },
+    {
+      "name": "depth",
+      "def_line": 294,
+      "covered_definition": false,
+      "covered_use_lines": [
+        1497,
+        1501,
+        1567,
+        1601,
+        1616,
+        1651,
+        1662,
+        1666,
+        1753,
+        1786,
+        1800,
+        1812,
+        1817,
+        1821,
+        1873,
+        1881,
+        1888,
+        2784,
+        2831,
+        2834
+      ]
+    },
+    {
+      "name": "number",
+      "def_line": 309,
+      "covered_definition": true,
+      "covered_use_lines": [
+        314,
+        343,
+        347,
+        357,
+        358,
+        363,
+        364,
+        368,
+        370,
+        373,
+        378,
+        379,
+        386,
+        389,
+        393,
+        399,
+        404,
+        406,
+        411,
+        413
+      ]
+    },
+    {
+      "name": "decimal_point",
+      "def_line": 312,
+      "covered_definition": true,
+      "covered_use_lines": [
+        315,
+        348,
+        366,
+        373,
+        598,
+        645
+      ]
+    },
+    {
+      "name": "i",
+      "def_line": 313,
+      "covered_definition": true,
+      "covered_use_lines": [
+        314,
+        315,
+        317,
+        325,
+        327,
+        343,
+        347,
+        348,
+        357,
+        358,
+        363,
+        364,
+        366,
+        368,
+        370,
+        373,
+        378,
+        379,
+        386,
+        389
+      ]
+    },
+    {
+      "name": "number_string_length",
+      "def_line": 314,
+      "covered_definition": true,
+      "covered_use_lines": [
+        343,
+        347,
+        357,
+        363,
+        364,
+        368
+      ]
+    },
+    {
+      "name": "v1_len",
+      "def_line": 433,
+      "covered_definition": false,
+      "covered_use_lines": [
+        446,
+        449,
+        452
+      ]
+    },
+    {
+      "name": "v2_len",
+      "def_line": 434,
+      "covered_definition": false,
+      "covered_use_lines": [
+        447,
+        449,
+        452
+      ]
+    },
+    {
+      "name": "length",
+      "def_line": 476,
+      "covered_definition": false,
+      "covered_use_lines": [
+        495,
+        508,
+        542,
+        564,
+        595,
+        609,
+        613,
+        618,
+        624,
+        629,
+        635,
+        643,
+        655,
+        703,
+        705,
+        728,
+        757,
+        778,
+        784,
+        794
+      ]
+    },
+    {
+      "name": "offset",
+      "def_line": 477,
+      "covered_definition": false,
+      "covered_use_lines": [
+        495,
+        507,
+        510,
+        567,
+        571,
+        578,
+        580,
+        655,
+        821,
+        822,
+        827,
+        857,
+        928,
+        929,
+        942,
+        1097,
+        1099,
+        1102,
+        1104,
+        1113
+      ]
+    },
+    {
+      "name": "depth",
+      "def_line": 478,
+      "covered_definition": false,
+      "covered_use_lines": [
+        1497,
+        1501,
+        1567,
+        1601,
+        1616,
+        1651,
+        1662,
+        1666,
+        1753,
+        1786,
+        1800,
+        1812,
+        1817,
+        1821,
+        1873,
+        1881,
+        1888,
+        2784,
+        2831,
+        2834
+      ]
+    },
+    {
+      "name": "newsize",
+      "def_line": 488,
+      "covered_definition": true,
+      "covered_use_lines": [
+        532,
+        538,
+        564
+      ]
+    },
+    {
+      "name": "maxVal",
+      "def_line": 586,
+      "covered_definition": true,
+      "covered_use_lines": [
+        587
+      ]
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "covered_definition": true,
+      "covered_use_lines": [
+        597,
+        598,
+        599,
+        607,
+        611,
+        613,
+        618,
+        621,
+        624,
+        645,
+        661,
+        663,
+        671,
+        675,
+        679,
+        698,
+        700,
+        701,
+        702,
+        703
+      ]
+    },
+    {
+      "name": "length",
+      "def_line": 595,
+      "covered_definition": true,
+      "covered_use_lines": [
+        609,
+        613,
+        618,
+        624,
+        629,
+        635,
+        643,
+        655,
+        703,
+        705,
+        728,
+        757,
+        778,
+        784,
+        794,
+        801,
+        810,
+        812,
+        834,
+        836
+      ]
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "covered_definition": true,
+      "covered_use_lines": [
+        597,
+        598,
+        601,
+        607,
+        609,
+        611,
+        613,
+        618,
+        621,
+        624,
+        629,
+        635,
+        636,
+        643,
+        645,
+        647,
+        648,
+        651,
+        653,
+        655
+      ]
+    },
+    {
+      "name": "number_buffer",
+      "def_line": 597,
+      "covered_definition": true,
+      "covered_use_lines": [
+        609,
+        613,
+        618,
+        621,
+        624,
+        629,
+        645,
+        651
+      ]
+    },
+    {
+      "name": "decimal_point",
+      "def_line": 598,
+      "covered_definition": true,
+      "covered_use_lines": [
+        645
+      ]
+    },
+    {
+      "name": "test",
+      "def_line": 599,
+      "covered_definition": true,
+      "covered_use_lines": [
+        621
+      ]
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "covered_definition": true,
+      "covered_use_lines": [
+        671,
+        675,
+        679,
+        689,
+        693,
+        698,
+        702,
+        703,
+        704,
+        705,
+        706,
+        715,
+        726,
+        728,
+        743,
+        757,
+        778,
+        784,
+        794,
+        797
+      ]
+    },
+    {
+      "name": "i",
+      "def_line": 664,
+      "covered_definition": true,
+      "covered_use_lines": [
+        666,
+        669,
+        671,
+        673,
+        675,
+        677,
+        679,
+        686,
+        698,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        708,
+        715,
+        718,
+        724
+      ]
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+c_definition_analyzer_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_definition_report.json
+
+Final classification
+--------------------
+1. Variable Definition Detection
+2. Coverage Measurement
+3. Reporting Validation
+4. Definition-Use Mapping
+
+Mapping
+-------
+
+Variable Definition Detection
+- maps to these notebook output metrics:
+  - c-definition-analyzer output -> definitions_total, definitions_covered, definitions_with_covered_use
+- final mapping:
+  - Variable Definition Detection = Available from c-definition-analyzer notebook output
+
+
+Coverage Measurement
+- maps to these notebook output metrics:
+  - c-definition-analyzer output -> definitions_total, definitions_covered, definitions_with_covered_use
+- final mapping:
+  - Coverage Measurement = Available from c-definition-analyzer notebook output
+
+
+Reporting Validation
+- maps to these notebook output metrics:
+  - c-definition-analyzer output -> definitions_total, definitions_covered, definitions_with_covered_use
+- final mapping:
+  - Reporting Validation = Available from c-definition-analyzer notebook output
+
+
+Definition-Use Mapping
+- maps to these notebook output metrics:
+  - c-definition-analyzer output -> definitions_total, definitions_covered, definitions_with_covered_use
+- final mapping:
+  - Definition-Use Mapping = Available from c-definition-analyzer notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- definitions_total = 59
+- definitions_covered = 42
+- definitions_with_covered_use = 56
+- definition_use_pairs_total = 571
+- definition_use_pairs count = 30
+- definitions count = 30
+
+Final classification result
+---------------------------
+- Variable Definition Detection = Available
+- Coverage Measurement = Available
+- Reporting Validation = Available
+- Definition-Use Mapping = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- c-definition-analyzer output -> definitions_total, definitions_covered, definitions_with_covered_use, definition_use_pairs_total, definition_use_pairs, definitions

@@ -1,0 +1,1655 @@
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:43:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+   43 | #if defined(_MSC_VER)
+      |  ^~ ~~~~~~~~~~~~~~~~~
+      |  ifdef _MSC_VER
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:115:65: warning: parameter name 'va' is too short, expected at least 3 characters [readability-identifier-length]
+  115 |         static inline int TIXML_VSCPRINTF( const char* format, va_list va )
+      |                                                                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:117:11: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  117 |             if (!format) {
+      |                 ~^     
+      |                         == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:127:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+  127 | #if defined(_WIN64)
+      |  ^~ ~~~~~~~~~~~~~~~
+      |  ifdef _WIN64
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:143:19: warning: variable name 'LF' is too short, expected at least 3 characters [readability-identifier-length]
+  143 | static const char LF = LINE_FEED;
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:145:19: warning: variable name 'CR' is too short, expected at least 3 characters [readability-identifier-length]
+  145 | static const char CR = CARRIAGE_RETURN;
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:209:10: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  209 |     if ( _flags & NEEDS_DELETE ) {
+      |          ^
+      |          (                    ) != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:231:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  231 | char* StrPair::ParseText( char* p, const char* endTag, int strFlags, int* curLineNumPtr )
+      |                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:242:13: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  242 |     while ( *p ) {
+      |             ^
+      |                != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:246:11: warning: do not use 'else' after 'return' [readability-else-after-return]
+  246 |         } else if (*p == '\n') {
+      |           ^~~~~~~~~~~~~~~~~~~~~~
+  247 |             ++(*curLineNumPtr);
+      |             ~~~~~~~~~~~~~~~~~~~
+  248 |         }
+      |         ~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:256:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  256 | char* StrPair::ParseName( char* p )
+      |                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:258:11: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+  258 |     if ( !p || !(*p) ) {
+      |          ~^
+      |          (  == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:258:17: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  258 |     if ( !p || !(*p) ) {
+      |                ~^
+      |                (     == 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:267:13: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  267 |     while ( *p && XMLUtil::IsNameChar( static_cast<unsigned char>(*p) ) ) {
+      |             ^
+      |             (  != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:283:10: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  283 |     if ( *_start ) {
+      |          ^
+      |                  != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:284:21: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  284 |         const char* p = _start; // the read pointer
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:285:15: warning: variable name 'q' is too short, expected at least 3 characters [readability-identifier-length]
+  285 |         char* q = _start;       // the write pointer
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:287:16: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  287 |         while( *p ) {
+      |                ^
+      |                   != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:305:22: warning: function 'GetStr' has cognitive complexity of 80 (threshold 25) [readability-function-cognitive-complexity]
+  305 | const char* StrPair::GetStr()
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:307:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  307 |     TIXMLASSERT( _start );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:308:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  308 |     TIXMLASSERT( _end );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:309:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  309 |     if ( _flags & NEEDS_FLUSH ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:313:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  313 |         if ( _flags ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:317:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  317 |             while( p < _end ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:318:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+  318 |                 if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == CR ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:318:61: note: +1
+  318 |                 if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == CR ) {
+      |                                                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:322:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  322 |                     if ( *(p+1) == LF ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:325:21: note: +1, nesting level increased to 5
+  325 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:331:22: note: +1, nesting level increased to 4
+  331 |                 else if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == LF ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:331:66: note: +1
+  331 |                 else if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == LF ) {
+      |                                                                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:332:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  332 |                     if ( *(p+1) == CR ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:335:21: note: +1, nesting level increased to 5
+  335 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:341:22: note: +1, nesting level increased to 4
+  341 |                 else if ( (_flags & NEEDS_ENTITY_PROCESSING) && *p == '&' ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:341:62: note: +1
+  341 |                 else if ( (_flags & NEEDS_ENTITY_PROCESSING) && *p == '&' ) {
+      |                                                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:347:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+  347 |                     if ( *(p+1) == '#' ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:352:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  352 |                         if ( adjusted == 0 ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:357:25: note: +1, nesting level increased to 6
+  357 |                         else {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:358:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  358 |                             TIXMLASSERT( 0 <= len && len <= buflen );
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:359:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  359 |                             TIXMLASSERT( q + len <= adjusted );
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:365:21: note: +1, nesting level increased to 5
+  365 |                     else {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:367:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  367 |                         for( int i = 0; i < NUM_ENTITIES; ++i ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:369:29: note: +7, including nesting penalty of 6, nesting level increased to 7
+  369 |                             if ( strncmp( p + 1, entity.pattern, entity.length ) == 0
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:370:37: note: +1
+  370 |                                     && *( p + entity.length + 1 ) == ';' ) {
+      |                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:379:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+  379 |                         if ( !entityFound ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:386:17: note: +1, nesting level increased to 4
+  386 |                 else {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:396:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  396 |         if ( _flags & NEEDS_WHITESPACE_COLLAPSING ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:401:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  401 |     TIXMLASSERT( _start );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:309:10: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  309 |     if ( _flags & NEEDS_FLUSH ) {
+      |          ^
+      |          (                   ) != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:313:14: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  313 |         if ( _flags ) {
+      |              ^
+      |                     != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:314:25: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  314 |             const char* p = _start;     // the read pointer
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:315:19: warning: variable name 'q' is too short, expected at least 3 characters [readability-identifier-length]
+  315 |             char* q = _start;   // the write pointer
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:318:22: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  318 |                 if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == CR ) {
+      |                      ^
+      |                      (                                      != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:331:27: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  331 |                 else if ( (_flags & NEEDS_NEWLINE_NORMALIZATION) && *p == LF ) {
+      |                           ^
+      |                           (                                      != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:341:27: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  341 |                 else if ( (_flags & NEEDS_ENTITY_PROCESSING) && *p == '&' ) {
+      |                           ^
+      |                           (                                  != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:396:14: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  396 |         if ( _flags & NEEDS_WHITESPACE_COLLAPSING ) {
+      |              ^
+      |              (                                   ) != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:413:36: warning: 2 adjacent parameters of 'SetBoolSerialization' of similar type ('const char *') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  413 | void XMLUtil::SetBoolSerialization(const char* writeTrue, const char* writeFalse)
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:413:48: note: the first parameter in the range is 'writeTrue'
+  413 | void XMLUtil::SetBoolSerialization(const char* writeTrue, const char* writeFalse)
+      |                                                ^~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:413:71: note: the last parameter in the range is 'writeFalse'
+  413 | void XMLUtil::SetBoolSerialization(const char* writeTrue, const char* writeFalse)
+      |                                                                       ^~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:418:18: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  418 |         writeBoolTrue = (writeTrue) ? writeTrue : defTrue;
+      |                         ^
+      |                         (           != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:419:19: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  419 |         writeBoolFalse = (writeFalse) ? writeFalse : defFalse;
+      |                          ^
+      |                          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:423:43: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  423 | const char* XMLUtil::ReadBOM( const char* p, bool* bom )
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:428:26: warning: variable name 'pu' is too short, expected at least 3 characters [readability-identifier-length]
+  428 |     const unsigned char* pu = reinterpret_cast<const unsigned char*>(p);
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:447:17: warning: 0x80 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  447 |     if (input < 0x80) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:450:23: warning: 0x800 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  450 |     else if ( input < 0x800 ) {
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:453:23: warning: 0x10000 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  453 |     else if ( input < 0x10000 ) {
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:456:23: warning: 0x200000 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  456 |     else if ( input < 0x200000 ) {
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:472:23: warning: 6 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  472 |             input >>= 6;
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:477:23: warning: 6 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  477 |             input >>= 6;
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:482:23: warning: 6 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  482 |             input >>= 6;
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:494:22: warning: function 'GetCharacterRef' has cognitive complexity of 32 (threshold 25) [readability-function-cognitive-complexity]
+  494 | const char* XMLUtil::GetCharacterRef(const char* p, char* value, int* length)
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:501:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  501 |     if (*(p + 1) == '#' && *(p + 2)) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:501:25: note: +1
+  501 |     if (*(p + 1) == '#' && *(p + 2)) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:512:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  512 |         if (*(p + 2) == 'x') {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:520:9: note: +1, nesting level increased to 2
+  520 |         else {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:524:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  524 |         if (!(*q)) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:529:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  529 |         if (!q) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:532:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  532 |         TIXMLASSERT(*q == SEMICOLON);
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:537:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  537 |         while (*q != terminator) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:540:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  540 |             if (*q >= '0' && *q <= '9') {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:540:27: note: +1
+  540 |             if (*q >= '0' && *q <= '9') {
+      |                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:543:18: note: +1, nesting level increased to 3
+  543 |             else if (hex && (*q >= 'a' && *q <= 'f')) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:543:26: note: +1
+  543 |             else if (hex && (*q >= 'a' && *q <= 'f')) {
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:546:18: note: +1, nesting level increased to 3
+  546 |             else if (hex && (*q >= 'A' && *q <= 'F')) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:546:26: note: +1
+  546 |             else if (hex && (*q >= 'A' && *q <= 'F')) {
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:549:13: note: +1, nesting level increased to 3
+  549 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:552:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  552 |             TIXMLASSERT(digit < radix);
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:561:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  561 |             if (mult > MAX_CODE_POINT) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:567:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  567 |         if (ucs > MAX_CODE_POINT) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:572:3: note: +2, including nesting penalty of 1, nesting level increased to 2
+  572 |                 if (length == 0) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:494:50: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  494 | const char* XMLUtil::GetCharacterRef(const char* p, char* value, int* length)
+      |                                                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:501:28: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  501 |     if (*(p + 1) == '#' && *(p + 2)) {
+      |                            ^       
+      |                            (        != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:508:26: warning: 10 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  508 |         uint32_t radix = 10;
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:509:21: warning: variable name 'q' is too short, expected at least 3 characters [readability-identifier-length]
+  509 |         const char* q = 0;
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:515:21: warning: 16 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  515 |             radix = 16;
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:524:14: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  524 |         if (!(*q)) {
+      |             ~^   
+      |                   == 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:529:14: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  529 |         if (!q) {
+      |             ~^
+      |                == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:544:36: warning: 10 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  544 |                 digit = *q - 'a' + 10;
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:547:36: warning: 10 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  547 |                 digit = *q - 'A' + 10;
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:561:13: warning: use `std::min` instead of `>` [readability-use-std-min-max]
+   26 |             if (mult > MAX_CODE_POINT) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |             mult = std::min(mult, MAX_CODE_POINT);
+   27 |                 mult = MAX_CODE_POINT;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~
+   28 |             }
+      |             ~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:582:26: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  582 | void XMLUtil::ToStr( int v, char* buffer, int bufferSize )
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:588:31: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  588 | void XMLUtil::ToStr( unsigned v, char* buffer, int bufferSize )
+      |                               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:594:27: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  594 | void XMLUtil::ToStr( bool v, char* buffer, int bufferSize )
+      |                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:603:28: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  603 | void XMLUtil::ToStr( float v, char* buffer, int bufferSize )
+      |                            ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:609:29: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  609 | void XMLUtil::ToStr( double v, char* buffer, int bufferSize )
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:615:30: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  615 | void XMLUtil::ToStr( int64_t v, char* buffer, int bufferSize )
+      |                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:621:31: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  621 | void XMLUtil::ToStr( uint64_t v, char* buffer, int bufferSize )
+      |                               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:630:18: warning: variable name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  630 |         unsigned v;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:647:16: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+  646 |     if (TIXML_SSCANF(str, IsPrefixHex(str) ? "%x" : "%u", value) == 1) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |     return TIXML_SSCANF(str, IsPrefixHex(str) ? "%x" : "%u", value) == 1
+  647 |         return true;
+      |         ~~~~~~~^~~~~
+  648 |     }
+      |     ~
+  649 |     return false;
+      |     ~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:656:30: warning: redundant boolean literal in ternary expression result [readability-simplify-boolean-expr]
+  656 |         *value = (ival==0) ? false : true;
+      |                  ~~~~~~~~~~~~^~~~~~~~~~~~
+      |                  ival != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:662:21: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  662 |     for (int i = 0; TRUE_VALS[i]; ++i) {
+      |                     ^           
+      |                                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:668:21: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  668 |     for (int i = 0; FALSE_VALS[i]; ++i) {
+      |                     ^            
+      |                                   != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:681:16: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+  680 |     if ( TIXML_SSCANF( str, "%f", value ) == 1 ) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |     return TIXML_SSCANF( str, "%f", value ) == 1
+  681 |         return true;
+      |         ~~~~~~~^~~~~
+  682 |     }
+      |     ~
+  683 |     return false;
+      |     ~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:690:16: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+  689 |     if ( TIXML_SSCANF( str, "%lf", value ) == 1 ) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |     return TIXML_SSCANF( str, "%lf", value ) == 1
+  690 |         return true;
+      |         ~~~~~~~^~~~~
+  691 |     }
+      |     ~
+  692 |     return false;
+      |     ~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:699:28: warning: variable name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  699 |         unsigned long long v = 0;       // horrible syntax trick to make the compiler happy about %llx
+      |                            ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:706:19: warning: variable name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  706 |         long long v = 0;        // horrible syntax trick to make the compiler happy about %lld
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:717:24: warning: variable name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+  717 |     unsigned long long v = 0;   // horrible syntax trick to make the compiler happy about %llu
+      |                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:726:36: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  726 | char* XMLDocument::Identify( char* p, XMLNode** node, bool first )
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:733:10: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  733 |     if( !*p ) {
+      |         ~^
+      |             == 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:810:49: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  810 |         for ( const XMLNode* node=FirstChild(); node; node=node->NextSibling() ) {
+      |                                                 ^   
+      |                                                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:825:5: warning: initializer for member '_value' is redundant [readability-redundant-member-init]
+  825 |     _value(),
+      |     ^~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:838:10: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  838 |     if ( _parent ) {
+      |          ^
+      |                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:848:20: warning: variable name 'e' is too short, expected at least 3 characters [readability-identifier-length]
+  848 |         const XMLElement *e = FirstChildElement(value);
+      |                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:850:9: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+  850 |         while (e) {
+      |                ^
+      |                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:861:20: warning: variable name 'e' is too short, expected at least 3 characters [readability-identifier-length]
+  861 |         const XMLElement *e = FirstChildElement();
+      |                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:863:9: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+  863 |         while (e) {
+      |                ^
+      |                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:874:10: warning: implicit conversion 'const XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+  874 |     if ( this->ToDocument() )
+      |          ^
+      |                             != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:874:30: warning: statement should be inside braces [readability-braces-around-statements]
+  874 |     if ( this->ToDocument() )
+      |                              ^
+      |                               {
+  875 |         return 0;
+      |                  
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:892:7: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  892 |         if (!clone) return 0;
+      |             ~^    
+      |                    == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:892:13: warning: statement should be inside braces [readability-braces-around-statements]
+  892 |         if (!clone) return 0;
+      |                    ^         
+      |                     {
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:894:50: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  894 |         for (const XMLNode* child = this->FirstChild(); child; child = child->NextSibling()) {
+      |                                                         ^    
+      |                                                               != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:904:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  904 |     while( _firstChild ) {
+      |            ^
+      |                        != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:924:10: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  924 |     if ( child->_prev ) {
+      |          ^
+      |                       != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:927:10: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  927 |     if ( child->_next ) {
+      |          ^
+      |                       != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:958:10: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  958 |     if ( _lastChild ) {
+      |          ^
+      |                     != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:988:10: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+  988 |     if ( _firstChild ) {
+      |          ^
+      |                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1050:45: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1050 |     for( const XMLNode* node = _firstChild; node; node = node->_next ) {
+      |                                             ^   
+      |                                                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1052:14: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 1052 |         if ( element ) {
+      |              ^
+      |                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1062:44: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1062 |     for( const XMLNode* node = _lastChild; node; node = node->_prev ) {
+      |                                            ^   
+      |                                                 != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1064:14: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 1064 |         if ( element ) {
+      |              ^
+      |                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1074:39: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1074 |     for( const XMLNode* node = _next; node; node = node->_next ) {
+      |                                       ^   
+      |                                            != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1076:14: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 1076 |         if ( element ) {
+      |              ^
+      |                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1086:39: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1086 |     for( const XMLNode* node = _prev; node; node = node->_prev ) {
+      |                                       ^   
+      |                                            != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1088:14: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 1088 |         if ( element ) {
+      |              ^
+      |                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1096:16: warning: function 'ParseDeep' has cognitive complexity of 51 (threshold 25) [readability-function-cognitive-complexity]
+ 1096 | char* XMLNode::ParseDeep( char* p, StrPair* parentEndTag, int* curLineNumPtr )
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1116:2: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1116 |         if (_document->Error())
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:2: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1120 |         while( p && *p ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:11: note: +1
+ 1120 |         while( p && *p ) {
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1124:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1124 |         TIXMLASSERT( p );
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1125:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1125 |         if ( node == 0 ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1134:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1134 |         if ( !p ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1136:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1136 |             if ( !_document->Error() ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1143:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1143 |         if ( decl ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1154:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1154 |             if (ToDocument()) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1155:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1155 |                 if (FirstChild()) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1159:37: note: +1
+ 1159 |                         LastChild() &&
+      |                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1162:17: note: +1, nesting level increased to 4
+ 1162 |                 else {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1166:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1166 |             if ( !wellLocated ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1174:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1174 |         if ( ele ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1176:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1176 |             if ( ele->ClosingType() == XMLElement::CLOSING ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1177:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1177 |                 if ( parentEndTag ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1188:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1188 |             if ( endTag.Empty() ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1189:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1189 |                 if ( ele->ClosingType() == XMLElement::OPEN ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1193:13: note: +1, nesting level increased to 3
+ 1193 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1194:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 1194 |                 if ( ele->ClosingType() != XMLElement::OPEN ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1197:22: note: +1, nesting level increased to 4
+ 1197 |                 else if ( !XMLUtil::StringEqual( endTag.GetStr(), ele->Name() ) ) {
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1201:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1201 |             if ( mismatch ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1096:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1096 | char* XMLNode::ParseDeep( char* p, StrPair* parentEndTag, int* curLineNumPtr )
+      |                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1116:25: warning: statement should be inside braces [readability-braces-around-statements]
+ 1116 |         if (_document->Error())
+      |                                ^
+      |                                 {
+ 1117 |                 return 0;
+      |                          
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:9: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1120 |         while( p && *p ) {
+      |                ^
+      |                ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1120:14: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 1120 |         while( p && *p ) {
+      |                     ^
+      |                     (  != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1134:15: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1134 |         if ( !p ) {
+      |              ~^
+      |                 == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1143:14: warning: implicit conversion 'const XMLDeclaration *' -> 'bool' [readability-implicit-bool-conversion]
+ 1143 |         if ( decl ) {
+      |              ^
+      |                   != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1154:17: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1154 |             if (ToDocument()) {
+      |                 ^           
+      |                              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1155:21: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1155 |                 if (FirstChild()) {
+      |                     ^           
+      |                                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1157:25: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1157 |                         FirstChild() &&
+      |                         ^
+      |                         (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1158:25: warning: implicit conversion 'XMLDeclaration *' -> 'bool' [readability-implicit-bool-conversion]
+ 1158 |                         FirstChild()->ToDeclaration() &&
+      |                         ^
+      |                         (                             != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1159:25: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1159 |                         LastChild() &&
+      |                         ^
+      |                         (           != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1160:25: warning: implicit conversion 'XMLDeclaration *' -> 'bool' [readability-implicit-bool-conversion]
+ 1160 |                         LastChild()->ToDeclaration();
+      |                         ^                           
+      |                         (                            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1174:14: warning: implicit conversion 'XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 1174 |         if ( ele ) {
+      |              ^
+      |                  != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1177:22: warning: implicit conversion 'StrPair *' -> 'bool' [readability-implicit-bool-conversion]
+ 1177 |                 if ( parentEndTag ) {
+      |                      ^
+      |                                   != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1194:63: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+ 1194 |                 if ( ele->ClosingType() != XMLElement::OPEN ) {
+      |                                                               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1196:18: note: end of the original
+ 1196 |                 }
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1197:83: note: clone 1 starts here
+ 1197 |                 else if ( !XMLUtil::StringEqual( endTag.GetStr(), ele->Name() ) ) {
+      |                                                                                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1218:7: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1218 |         if (!node->ToDocument()) {
+      |             ~^                 
+      |                                 == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1227:15: warning: method 'InsertChildPreamble' can be made static [readability-convert-member-functions-to-static]
+ 1227 | void XMLNode::InsertChildPreamble( XMLNode* insertThis ) const
+      |               ^                                          ~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1232:6: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1232 |         if (insertThis->_parent) {
+      |             ^                  
+      |                                 != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1257:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1257 | char* XMLText::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1257:44: warning: all parameters should be named in a function [readability-named-parameter]
+ 1257 | char* XMLText::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                            ^
+      |                                             /*parentEndTag*/
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1261:15: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1261 |         if ( !p ) {
+      |              ~^
+      |                 == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1266:5: warning: do not use 'else' after 'return' [readability-else-after-return]
+ 1266 |     else {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1273:14: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1273 |         if ( p && *p ) {
+      |              ^
+      |              ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1273:19: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 1273 |         if ( p && *p ) {
+      |                   ^
+      |                   (  != 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1276:15: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1276 |         if ( !p ) {
+      |              ~^
+      |                 == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1286:11: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1286 |     if ( !doc ) {
+      |          ~^
+      |               == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1299:14: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1299 |     return ( text && XMLUtil::StringEqual( text->Value(), Value() ) );
+      |              ^
+      |              (    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1322:36: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1322 | char* XMLComment::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1322:47: warning: all parameters should be named in a function [readability-named-parameter]
+ 1322 | char* XMLComment::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                               ^
+      |                                                /*parentEndTag*/
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1335:11: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1335 |     if ( !doc ) {
+      |          ~^
+      |               == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1347:14: warning: implicit conversion 'const XMLComment *' -> 'bool' [readability-implicit-bool-conversion]
+ 1347 |     return ( comment && XMLUtil::StringEqual( comment->Value(), Value() ));
+      |              ^
+      |              (       != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1371:40: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1371 | char* XMLDeclaration::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1371:51: warning: all parameters should be named in a function [readability-named-parameter]
+ 1371 | char* XMLDeclaration::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                                   ^
+      |                                                    /*parentEndTag*/
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1384:11: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1384 |     if ( !doc ) {
+      |          ~^
+      |               == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1396:14: warning: implicit conversion 'const XMLDeclaration *' -> 'bool' [readability-implicit-bool-conversion]
+ 1396 |     return ( declaration && XMLUtil::StringEqual( declaration->Value(), Value() ));
+      |              ^
+      |              (           != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1419:36: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1419 | char* XMLUnknown::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1419:47: warning: all parameters should be named in a function [readability-named-parameter]
+ 1419 | char* XMLUnknown::ParseDeep( char* p, StrPair*, int* curLineNumPtr )
+      |                                               ^
+      |                                                /*parentEndTag*/
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1423:11: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1423 |     if ( !p ) {
+      |          ~^
+      |             == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1432:11: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 1432 |     if ( !doc ) {
+      |          ~^
+      |               == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1444:14: warning: implicit conversion 'const XMLUnknown *' -> 'bool' [readability-implicit-bool-conversion]
+ 1444 |     return ( unknown && XMLUtil::StringEqual( unknown->Value(), Value() ));
+      |              ^
+      |              (       != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1466:38: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1466 | char* XMLAttribute::ParseDeep( char* p, bool processEntities, int* curLineNumPtr )
+      |                                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1470:11: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1470 |     if ( !p || !*p ) {
+      |          ~^
+      |          (  == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1470:17: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 1470 |     if ( !p || !*p ) {
+      |                ~^
+      |                (   == 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1563:46: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1563 | void XMLAttribute::SetAttribute( const char* v )
+      |                                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1569:38: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1569 | void XMLAttribute::SetAttribute( int v )
+      |                                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1577:43: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1577 | void XMLAttribute::SetAttribute( unsigned v )
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1585:41: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1585 | void XMLAttribute::SetAttribute(int64_t v)
+      |                                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1592:42: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1592 | void XMLAttribute::SetAttribute(uint64_t v)
+      |                                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1600:39: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1600 | void XMLAttribute::SetAttribute( bool v )
+      |                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1607:41: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1607 | void XMLAttribute::SetAttribute( double v )
+      |                                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1614:40: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1614 | void XMLAttribute::SetAttribute( float v )
+      |                                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1632:12: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1632 |     while( _rootAttribute ) {
+      |            ^
+      |                           != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1642:24: warning: loop variable name 'a' is too short, expected at least 2 characters [readability-identifier-length]
+ 1642 |     for( XMLAttribute* a = _rootAttribute; a; a = a->_next ) {
+      |                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1642:44: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1642 |     for( XMLAttribute* a = _rootAttribute; a; a = a->_next ) {
+      |                                            ^
+      |                                              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1651:36: warning: 2 adjacent parameters of 'Attribute' of similar type ('const char *') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+ 1651 | const char* XMLElement::Attribute( const char* name, const char* value ) const
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1651:48: note: the first parameter in the range is 'name'
+ 1651 | const char* XMLElement::Attribute( const char* name, const char* value ) const
+      |                                                ^~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1651:66: note: the last parameter in the range is 'value'
+ 1651 | const char* XMLElement::Attribute( const char* name, const char* value ) const
+      |                                                                  ^~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1653:25: warning: variable name 'a' is too short, expected at least 3 characters [readability-identifier-length]
+ 1653 |     const XMLAttribute* a = FindAttribute( name );
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1654:11: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1654 |     if ( !a ) {
+      |          ~^
+      |             == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1657:11: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1657 |     if ( !value || XMLUtil::StringEqual( a->Value(), value )) {
+      |          ~^
+      |          (      == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1665:6: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1665 |         int i = defaultValue;
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1672:11: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1672 |         unsigned i = defaultValue;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1679:10: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1679 |         int64_t i = defaultValue;
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1686:11: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1686 |         uint64_t i = defaultValue;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1693:7: warning: variable name 'b' is too short, expected at least 3 characters [readability-identifier-length]
+ 1693 |         bool b = defaultValue;
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1700:9: warning: variable name 'd' is too short, expected at least 3 characters [readability-identifier-length]
+ 1700 |         double d = defaultValue;
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1707:8: warning: variable name 'f' is too short, expected at least 3 characters [readability-identifier-length]
+ 1707 |         float f = defaultValue;
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1716:12: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1716 |     while (node) {
+      |            ^   
+      |                 != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1717:13: warning: implicit conversion 'const XMLComment *' -> 'bool' [readability-implicit-bool-conversion]
+ 1717 |         if (node->ToComment()) {
+      |             ^                
+      |                               != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1724:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1724 |     if ( node && node->ToText() ) {
+      |          ^
+      |          (    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1724:18: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1724 |     if ( node && node->ToText() ) {
+      |                  ^
+      |                  (              != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1733:7: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1733 |         if ( FirstChild() && FirstChild()->ToText() )
+      |              ^
+      |              (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1733:23: warning: implicit conversion 'XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1733 |         if ( FirstChild() && FirstChild()->ToText() )
+      |                              ^
+      |                              (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1733:47: warning: statement should be inside braces [readability-braces-around-statements]
+ 1733 |         if ( FirstChild() && FirstChild()->ToText() )
+      |                                                      ^
+      |                                                       {
+ 1734 |                 FirstChild()->SetValue( inText );
+ 1735 |         else {
+      |         } 
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1742:31: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1742 | void XMLElement::SetText( int v )
+      |                               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1750:36: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1750 | void XMLElement::SetText( unsigned v )
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1758:34: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1758 | void XMLElement::SetText(int64_t v)
+      |                                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1765:35: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1765 | void XMLElement::SetText(uint64_t v) {
+      |                                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1772:32: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1772 | void XMLElement::SetText( bool v )
+      |                                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1780:33: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1780 | void XMLElement::SetText( float v )
+      |                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1788:34: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 1788 | void XMLElement::SetText( double v )
+      |                                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1798:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1798 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |          ^
+      |          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1798:26: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1798 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |                          ^
+      |                          (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1799:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1799 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1811:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1811 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |          ^
+      |          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1811:26: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1811 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |                          ^
+      |                          (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1812:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1812 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1824:6: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1824 |         if (FirstChild() && FirstChild()->ToText()) {
+      |             ^
+      |             (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1824:22: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1824 |         if (FirstChild() && FirstChild()->ToText()) {
+      |                             ^                     
+      |                             (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1825:15: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1825 |                 const char* t = FirstChild()->Value();
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1837:8: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1837 |     if(FirstChild() && FirstChild()->ToText()) {
+      |        ^
+      |        (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1837:24: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1837 |     if(FirstChild() && FirstChild()->ToText()) {
+      |                        ^                     
+      |                        (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1838:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1838 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1850:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1850 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |          ^
+      |          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1850:26: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1850 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |                          ^
+      |                          (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1851:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1851 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1863:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1863 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |          ^
+      |          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1863:26: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1863 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |                          ^
+      |                          (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1864:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1864 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1876:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 1876 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |          ^
+      |          (            != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1876:26: warning: implicit conversion 'const XMLText *' -> 'bool' [readability-implicit-bool-conversion]
+ 1876 |     if ( FirstChild() && FirstChild()->ToText() ) {
+      |                          ^
+      |                          (                      != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1877:21: warning: variable name 't' is too short, expected at least 3 characters [readability-identifier-length]
+ 1877 |         const char* t = FirstChild()->Value();
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1888:6: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1888 |         int i = defaultValue;
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1895:11: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1895 |         unsigned i = defaultValue;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1902:10: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1902 |         int64_t i = defaultValue;
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1909:11: warning: variable name 'i' is too short, expected at least 3 characters [readability-identifier-length]
+ 1909 |         uint64_t i = defaultValue;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1916:7: warning: variable name 'b' is too short, expected at least 3 characters [readability-identifier-length]
+ 1916 |         bool b = defaultValue;
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1923:9: warning: variable name 'd' is too short, expected at least 3 characters [readability-identifier-length]
+ 1923 |         double d = defaultValue;
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1930:8: warning: variable name 'f' is too short, expected at least 3 characters [readability-identifier-length]
+ 1930 |         float f = defaultValue;
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1941:13: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1941 |             attrib;
+      |             ^     
+      |                    != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1947:11: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1947 |     if ( !attrib ) {
+      |          ~^
+      |                  == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1950:14: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1950 |         if ( last ) {
+      |              ^
+      |                   != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1967:24: warning: loop variable name 'a' is too short, expected at least 2 characters [readability-identifier-length]
+ 1967 |     for( XMLAttribute* a=_rootAttribute; a; a=a->_next ) {
+      |                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1967:42: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1967 |     for( XMLAttribute* a=_rootAttribute; a; a=a->_next ) {
+      |                                          ^
+      |                                            != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1969:18: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 1969 |             if ( prev ) {
+      |                  ^
+      |                       != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1983:19: warning: function 'ParseAttributes' has cognitive complexity of 28 (threshold 25) [readability-function-cognitive-complexity]
+ 1983 | char* XMLElement::ParseAttributes( char* p, int* curLineNumPtr )
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1988:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 1988 |     while( p ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1990:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1990 |         if ( !(*p) ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1996:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 1996 |         if (XMLUtil::IsNameStartChar( static_cast<unsigned char>(*p) ) ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1998:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 1998 |             TIXMLASSERT( attrib );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:21: note: +1
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2014:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2014 |             if ( prevAttribute ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2015:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2015 |                 TIXMLASSERT( prevAttribute->_next == 0 );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2018:13: note: +1, nesting level increased to 3
+ 2018 |             else {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2019:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2019 |                 TIXMLASSERT( _rootAttribute == 0 );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2025:14: note: +1, nesting level increased to 2
+ 2025 |         else if ( *p == '>' ) {
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2030:14: note: +1, nesting level increased to 2
+ 2030 |         else if ( *p == '/' && *(p+1) == '>' ) {
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2030:29: note: +1
+ 2030 |         else if ( *p == '/' && *(p+1) == '>' ) {
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2034:9: note: +1, nesting level increased to 2
+ 2034 |         else {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1983:42: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 1983 | char* XMLElement::ParseAttributes( char* p, int* curLineNumPtr )
+      |                                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1988:12: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 1988 |     while( p ) {
+      |            ^
+      |              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1990:15: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 1990 |         if ( !(*p) ) {
+      |              ~^
+      |                    == 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:19: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |                  ~^
+      |                  (  == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2004:24: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2004 |             if ( !p || Attribute( attrib->Name() ) ) {
+      |                        ^
+      |                        (                           != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2014:18: warning: implicit conversion 'XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2014 |             if ( prevAttribute ) {
+      |                  ^
+      |                                != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2066:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2066 |     return InsertEndChild(node) ? node : 0;
+      |            ^
+      |            (                    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2072:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2072 |     return InsertEndChild(node) ? node : 0;
+      |            ^
+      |            (                    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2078:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2078 |     return InsertEndChild(node) ? node : 0;
+      |            ^
+      |            (                    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2084:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2084 |     return InsertEndChild(node) ? node : 0;
+      |            ^
+      |            (                    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2090:12: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2090 |     return InsertEndChild(node) ? node : 0;
+      |            ^
+      |            (                    != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2099:36: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2099 | char* XMLElement::ParseDeep( char* p, StrPair* parentEndTag, int* curLineNumPtr )
+      |                                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2118:11: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2118 |     if ( !p || !*p || _closingType != OPEN ) {
+      |          ~^
+      |          (  == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2118:17: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 2118 |     if ( !p || !*p || _closingType != OPEN ) {
+      |                ~^
+      |                (   == 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2130:11: warning: implicit conversion 'XMLDocument *' -> 'bool' [readability-implicit-bool-conversion]
+ 2130 |     if ( !doc ) {
+      |          ~^
+      |               == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2134:30: warning: loop variable name 'a' is too short, expected at least 2 characters [readability-identifier-length]
+ 2134 |     for( const XMLAttribute* a=FirstAttribute(); a; a=a->Next() ) {
+      |                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2134:50: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2134 |     for( const XMLAttribute* a=FirstAttribute(); a; a=a->Next() ) {
+      |                                                  ^
+      |                                                    != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2145:10: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 2145 |     if ( other && XMLUtil::StringEqual( other->Name(), Name() )) {
+      |          ^
+      |          (     != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2147:29: warning: variable name 'a' is too short, expected at least 3 characters [readability-identifier-length]
+ 2147 |         const XMLAttribute* a=FirstAttribute();
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2148:29: warning: variable name 'b' is too short, expected at least 3 characters [readability-identifier-length]
+ 2148 |         const XMLAttribute* b=other->FirstAttribute();
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2150:17: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2150 |         while ( a && b ) {
+      |                 ^
+      |                 ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2150:22: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2150 |         while ( a && b ) {
+      |                      ^
+      |                      ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2157:14: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2157 |         if ( a || b ) {
+      |              ^
+      |              ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2157:19: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 2157 |         if ( a || b ) {
+      |                   ^
+      |                   ( != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2159:20: warning: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr]
+ 2159 |             return false;
+      |                    ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2157:14: note: conditions that can be simplified
+ 2157 |         if ( a || b ) {
+      |              ^~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2161:9: note: return statement that can be simplified
+ 2161 |         return true;
+      |         ^~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2171:49: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2171 |         for ( const XMLNode* node=FirstChild(); node; node=node->NextSibling() ) {
+      |                                                 ^   
+      |                                                      != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2213:5: warning: initializer for member '_errorStr' is redundant [readability-redundant-member-init]
+ 2213 |     _errorStr(),
+      |     ^~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2218:5: warning: initializer for member '_unlinked' is redundant [readability-redundant-member-init]
+ 2218 |     _unlinked(),
+      |     ^~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2219:5: warning: initializer for member '_elementPool' is redundant [readability-redundant-member-init]
+ 2219 |     _elementPool(),
+      |     ^~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2220:5: warning: initializer for member '_attributePool' is redundant [readability-redundant-member-init]
+ 2220 |     _attributePool(),
+      |     ^~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2221:5: warning: initializer for member '_textPool' is redundant [readability-redundant-member-init]
+ 2221 |     _textPool(),
+      |     ^~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2222:5: warning: initializer for member '_commentPool' is redundant [readability-redundant-member-init]
+ 2222 |     _commentPool()
+      |     ^~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2251:9: warning: implicit conversion 'size_t' (aka 'unsigned long long') -> 'bool' [readability-implicit-bool-conversion]
+ 2251 |         while( _unlinked.Size()) {
+      |                ^               
+      |                                 != 0u
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2264:2: warning: preprocessor condition is always 'false', consider removing both the condition and its contents [readability-avoid-unconditional-preprocessor-if]
+ 2264 | #if 0
+      |  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2290:49: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2290 |         for (const XMLNode* node = this->FirstChild(); node; node = node->NextSibling()) {
+      |                                                        ^   
+      |                                                             != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2322:20: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2322 |     dec->SetValue( str ? str : "xml version=\"1.0\" encoding=\"UTF-8\"" );
+      |                    ^
+      |                    (   != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2345:11: warning: variable name 'fp' is too short, expected at least 3 characters [readability-identifier-length]
+ 2345 |     FILE* fp = fopen( filepath, mode );
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2350:19: warning: method 'DeleteNode' can be made static [readability-convert-member-functions-to-static]
+ 2350 | void XMLDocument::DeleteNode( XMLNode* node )   {   
+      |                   ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2355:9: warning: implicit conversion 'XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 2355 |     if (node->_parent) {
+      |         ^            
+      |                       != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2372:11: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2372 |     if ( !filename ) {
+      |          ~^
+      |                    == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2379:11: warning: variable name 'fp' is too short, expected at least 3 characters [readability-identifier-length]
+ 2379 |     FILE* fp = callfopen( filename, "rb" );
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2380:11: warning: implicit conversion 'FILE *' (aka '_iobuf *') -> 'bool' [readability-implicit-bool-conversion]
+ 2380 |     if ( !fp ) {
+      |          ~^
+      |              == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2389:39: warning: parameter name 'fp' is too short, expected at least 3 characters [readability-identifier-length]
+ 2389 | XMLError XMLDocument::LoadFile( FILE* fp )
+      |                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2430:25: warning: Read function called when stream is in EOF state. Function has no effect [clang-analyzer-unix.Stream]
+ 2430 |     const size_t read = fread( _charBuffer, 1, size, fp );
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2372:10: note: Assuming 'filename' is non-null
+ 2372 |     if ( !filename ) {
+      |          ^~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2372:5: note: Taking false branch
+ 2372 |     if ( !filename ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2380:11: note: 'fp' is non-null
+ 2380 |     if ( !fp ) {
+      |           ^~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2380:5: note: Taking false branch
+ 2380 |     if ( !fp ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2384:5: note: Calling 'XMLDocument::LoadFile'
+ 2384 |     LoadFile( fp );
+      |     ^~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2394:10: note: Assuming stream reaches end-of-file here
+ 2394 |     if ( fgetc( fp ) == EOF && ferror( fp ) != 0 ) {
+      |          ^~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2394:10: note: Left side of '&&' is true
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2394:5: note: Taking false branch
+ 2394 |     if ( fgetc( fp ) == EOF && ferror( fp ) != 0 ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2405:14: note: Assuming the condition is false
+ 2405 |         if ( fileLengthSigned == -1L ) {
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2405:9: note: Taking false branch
+ 2405 |         if ( fileLengthSigned == -1L ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2409:9: note: Loop condition is false.  Exiting loop
+ 2409 |         TIXMLASSERT( fileLengthSigned >= 0 );
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2416:10: note: 'filelength' is < 'maxSizeT'
+ 2416 |     if ( filelength >= static_cast<unsigned long long>(maxSizeT) ) {
+      |          ^~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2416:5: note: Taking false branch
+ 2416 |     if ( filelength >= static_cast<unsigned long long>(maxSizeT) ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2422:10: note: Assuming 'filelength' is not equal to 0
+ 2422 |     if ( filelength == 0 ) {
+      |          ^~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2422:5: note: Taking false branch
+ 2422 |     if ( filelength == 0 ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2428:5: note: Loop condition is false.  Exiting loop
+ 2428 |     TIXMLASSERT( _charBuffer == 0 );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2430:25: note: Read function called when stream is in EOF state. Function has no effect
+ 2430 |     const size_t read = fread( _charBuffer, 1, size, fp );
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2436:5: warning: Potential out of bound access to the heap area with tainted index [clang-analyzer-security.ArrayBound]
+ 2436 |     _charBuffer[size] = 0;
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2372:10: note: Assuming 'filename' is non-null
+ 2372 |     if ( !filename ) {
+      |          ^~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2372:5: note: Taking false branch
+ 2372 |     if ( !filename ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2379:16: note: Calling 'callfopen'
+ 2379 |     FILE* fp = callfopen( filename, "rb" );
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2336:5: note: Loop condition is false.  Exiting loop
+ 2336 |     TIXMLASSERT( filepath );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2337:5: note: Loop condition is false.  Exiting loop
+ 2337 |     TIXMLASSERT( mode );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2345:16: note: Taint originated here
+ 2345 |     FILE* fp = fopen( filepath, mode );
+      |                ^~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2345:16: note: Taint propagated to the return value
+ 2345 |     FILE* fp = fopen( filepath, mode );
+      |                ^~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2345:16: note: Assuming that 'fopen' is successful
+ 2345 |     FILE* fp = fopen( filepath, mode );
+      |                ^~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2379:16: note: Returning from 'callfopen'
+ 2379 |     FILE* fp = callfopen( filename, "rb" );
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2380:11: note: 'fp' is non-null
+ 2380 |     if ( !fp ) {
+      |           ^~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2380:5: note: Taking false branch
+ 2380 |     if ( !fp ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2384:5: note: Calling 'XMLDocument::LoadFile'
+ 2384 |     LoadFile( fp );
+      |     ^~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2394:29: note: Left side of '&&' is false
+ 2394 |     if ( fgetc( fp ) == EOF && ferror( fp ) != 0 ) {
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2405:14: note: Assuming the condition is false
+ 2405 |         if ( fileLengthSigned == -1L ) {
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2405:9: note: Taking false branch
+ 2405 |         if ( fileLengthSigned == -1L ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2409:9: note: Loop condition is false.  Exiting loop
+ 2409 |         TIXMLASSERT( fileLengthSigned >= 0 );
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2416:10: note: 'filelength' is < 'maxSizeT'
+ 2416 |     if ( filelength >= static_cast<unsigned long long>(maxSizeT) ) {
+      |          ^~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2416:5: note: Taking false branch
+ 2416 |     if ( filelength >= static_cast<unsigned long long>(maxSizeT) ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2422:10: note: Assuming 'filelength' is not equal to 0
+ 2422 |     if ( filelength == 0 ) {
+      |          ^~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2422:5: note: Taking false branch
+ 2422 |     if ( filelength == 0 ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2428:5: note: Loop condition is false.  Exiting loop
+ 2428 |     TIXMLASSERT( _charBuffer == 0 );
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2430:25: note: Taint propagated to the return value
+ 2430 |     const size_t read = fread( _charBuffer, 1, size, fp );
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2430:25: note: Assuming that 'fread' is successful
+ 2430 |     const size_t read = fread( _charBuffer, 1, size, fp );
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2431:10: note: 'read' is equal to 'size'
+ 2431 |     if ( read != size ) {
+      |          ^~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2431:5: note: Taking false branch
+ 2431 |     if ( read != size ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2436:5: note: Access of the heap area with a tainted index that may be too large
+ 2436 |     _charBuffer[size] = 0;
+      |     ^~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2445:11: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2445 |     if ( !filename ) {
+      |          ~^
+      |                    == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2451:11: warning: variable name 'fp' is too short, expected at least 3 characters [readability-identifier-length]
+ 2451 |     FILE* fp = callfopen( filename, "w" );
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2452:11: warning: implicit conversion 'FILE *' (aka '_iobuf *') -> 'bool' [readability-implicit-bool-conversion]
+ 2452 |     if ( !fp ) {
+      |          ~^
+      |              == nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2462:39: warning: parameter name 'fp' is too short, expected at least 3 characters [readability-identifier-length]
+ 2462 | XMLError XMLDocument::SaveFile( FILE* fp, bool compact )
+      |                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2477:26: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2477 |     if ( nBytes == 0 || !xml || !*xml ) {
+      |                         ~^
+      |                         (    == nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2477:34: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 2477 |     if ( nBytes == 0 || !xml || !*xml ) {
+      |                                 ~^
+      |                                 (     == 0)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2506:10: warning: implicit conversion 'XMLPrinter *' -> 'bool' [readability-implicit-bool-conversion]
+ 2506 |     if ( streamer ) {
+      |          ^
+      |                   != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2537:6: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+ 2537 |         if (format) {
+      |             ^     
+      |                    != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2542:11: warning: variable name 'va' is too short, expected at least 3 characters [readability-identifier-length]
+ 2542 |                 va_list va;
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2582:11: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2582 |     char* p = _charBuffer;
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2585:11: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 2585 |     if ( !*p ) {
+      |          ~^
+      |              == 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2608:5: warning: initializer for member '_stack' is redundant [readability-redundant-member-init]
+ 2608 |     _stack(),
+      |     ^~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2615:5: warning: initializer for member '_buffer' is redundant [readability-redundant-member-init]
+ 2615 |     _buffer()
+      |     ^~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2638:17: warning: variable name 'va' is too short, expected at least 3 characters [readability-identifier-length]
+ 2638 |     va_list     va;
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2641:10: warning: implicit conversion 'FILE *' (aka '_iobuf *') -> 'bool' [readability-implicit-bool-conversion]
+ 2641 |     if ( _fp ) {
+      |          ^
+      |              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2651:15: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2651 |         char* p = _buffer.PushArr( len ) - 1;   // back up over the null terminator.
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2660:10: warning: implicit conversion 'FILE *' (aka '_iobuf *') -> 'bool' [readability-implicit-bool-conversion]
+ 2660 |     if ( _fp ) {
+      |          ^
+      |              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2664:15: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2664 |         char* p = _buffer.PushArr( size ) - 1;   // back up over the null terminator.
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2671:29: warning: parameter name 'ch' is too short, expected at least 3 characters [readability-identifier-length]
+ 2671 | void XMLPrinter::Putc( char ch )
+      |                             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2673:10: warning: implicit conversion 'FILE *' (aka '_iobuf *') -> 'bool' [readability-implicit-bool-conversion]
+ 2673 |     if ( _fp ) {
+      |          ^
+      |              != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2677:15: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2677 |         char* p = _buffer.PushArr( sizeof(char) ) - 1;   // back up over the null terminator.
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2692:18: warning: function 'PrintString' has cognitive complexity of 58 (threshold 25) [readability-function-cognitive-complexity]
+ 2692 | void XMLPrinter::PrintString( const char* p, bool restricted )
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2697:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+ 2697 |     if ( _processEntities ) {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2698:39: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2698 |         const bool* flag = restricted ? _restrictedEntityFlag : _entityFlag;
+      |                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2699:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2699 |         while ( *q ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2700:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2700 |             TIXMLASSERT( p <= q );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2702:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2702 |             if ( *q > 0 && *q < ENTITY_RANGE ) {
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2702:25: note: +1
+ 2702 |             if ( *q > 0 && *q < ENTITY_RANGE ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2706:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+ 2706 |                 if ( flag[static_cast<unsigned char>(*q)] ) {
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2707:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2707 |                     while ( p < q ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2709:65: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2709 |                         const int toPrint = ( INT_MAX < delta ) ? INT_MAX : static_cast<int>(delta);
+      |                                                                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2714:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2714 |                     for( int i=0; i<NUM_ENTITIES; ++i ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2715:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2715 |                         if ( entities[i].value == *q ) {
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2723:21: note: +5, including nesting penalty of 4, nesting level increased to 5
+ 2723 |                     if ( !entityPatternPrinted ) {
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2725:25: note: +6, including nesting penalty of 5, nesting level increased to 6
+ 2725 |                         TIXMLASSERT( false );
+      |                         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2731:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2731 |             TIXMLASSERT( p <= q );
+      |             ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2735:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+ 2735 |         if ( p < q ) {
+      |         ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2737:53: note: +3, including nesting penalty of 2, nesting level increased to 3
+ 2737 |             const int toPrint = ( INT_MAX < delta ) ? INT_MAX : static_cast<int>(delta);
+      |                                                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2741:5: note: +1, nesting level increased to 1
+ 2741 |     else {
+      |     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2692:43: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+ 2692 | void XMLPrinter::PrintString( const char* p, bool restricted )
+      |                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2695:17: warning: variable name 'q' is too short, expected at least 3 characters [readability-identifier-length]
+ 2695 |     const char* q = p;
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2699:17: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+ 2699 |         while ( *q ) {
+      |                 ^
+      |                    != 0
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2789:33: warning: 2 adjacent parameters of 'PushAttribute' of similar type ('const char *') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+ 2789 | void XMLPrinter::PushAttribute( const char* name, const char* value )
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2789:45: note: the first parameter in the range is 'name'
+ 2789 | void XMLPrinter::PushAttribute( const char* name, const char* value )
+      |                                             ^~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2789:63: note: the last parameter in the range is 'value'
+ 2789 | void XMLPrinter::PushAttribute( const char* name, const char* value )
+      |                                                               ^~~~~
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2800:55: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2800 | void XMLPrinter::PushAttribute( const char* name, int v )
+      |                                                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2808:60: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2808 | void XMLPrinter::PushAttribute( const char* name, unsigned v )
+      |                                                            ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2816:58: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2816 | void XMLPrinter::PushAttribute(const char* name, int64_t v)
+      |                                                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2824:59: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2824 | void XMLPrinter::PushAttribute(const char* name, uint64_t v)
+      |                                                           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2832:56: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2832 | void XMLPrinter::PushAttribute( const char* name, bool v )
+      |                                                        ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2840:58: warning: parameter name 'v' is too short, expected at least 3 characters [readability-identifier-length]
+ 2840 | void XMLPrinter::PushAttribute( const char* name, double v )
+      |                                                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:3001:10: warning: implicit conversion 'const XMLNode *' -> 'bool' [readability-implicit-bool-conversion]
+ 3001 |     if ( element.Parent() ) {
+      |          ^
+      |                           != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:3004:30: warning: implicit conversion 'const XMLElement *' -> 'bool' [readability-implicit-bool-conversion]
+ 3004 |     const bool compactMode = parentElem ? CompactMode( *parentElem ) : _compactMode;
+      |                              ^
+      |                              (          != nullptr)
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:3006:13: warning: implicit conversion 'const XMLAttribute *' -> 'bool' [readability-implicit-bool-conversion]
+ 3006 |     while ( attribute ) {
+      |             ^
+      |                       != nullptr
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:174:11: warning: function 'tinyxml2::StrPair::ParseText' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+  174 |     char* ParseText( char* in, const char* endTag, int strFlags, int* curLineNumPtr );
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:231:16: note: the definition seen here
+  231 | char* StrPair::ParseText( char* p, const char* endTag, int strFlags, int* curLineNumPtr )
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:174:11: note: differing parameters are named here: ('in'), in definition: ('p')
+  174 |     char* ParseText( char* in, const char* endTag, int strFlags, int* curLineNumPtr );
+      |           ^                ~~
+      |                            p
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:175:11: warning: function 'tinyxml2::StrPair::ParseName' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+  175 |     char* ParseName( char* in );
+      |           ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:256:16: note: the definition seen here
+  256 | char* StrPair::ParseName( char* p )
+      |                ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:175:11: note: differing parameters are named here: ('in'), in definition: ('p')
+  175 |     char* ParseName( char* in );
+      |           ^                ~~
+      |                            p
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:750:10: warning: function 'tinyxml2::XMLNode::SetValue' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+  750 |     void SetValue( const char* val, bool staticMem=false );
+      |          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:879:15: note: the definition seen here
+  879 | void XMLNode::SetValue( const char* str, bool staticMem )
+      |               ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:750:10: note: differing parameters are named here: ('val'), in definition: ('str')
+  750 |     void SetValue( const char* val, bool staticMem=false );
+      |          ^                     ~~~
+      |                                str
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1631:11: warning: function 'tinyxml2::XMLElement::QueryInt64Text' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+ 1631 |         XMLError QueryInt64Text(int64_t* uval) const;
+      |                  ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:1822:22: note: the definition seen here
+ 1822 | XMLError XMLElement::QueryInt64Text(int64_t* ival) const
+      |                      ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1631:11: note: differing parameters are named here: ('uval'), in definition: ('ival')
+ 1631 |         XMLError QueryInt64Text(int64_t* uval) const;
+      |                  ^                       ~~~~
+      |                                          ival
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1847:17: warning: function 'tinyxml2::XMLDocument::NewComment' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+ 1847 |     XMLComment* NewComment( const char* comment );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2303:26: note: the definition seen here
+ 2303 | XMLComment* XMLDocument::NewComment( const char* str )
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1847:17: note: differing parameters are named here: ('comment'), in definition: ('str')
+ 1847 |     XMLComment* NewComment( const char* comment );
+      |                 ^                       ~~~~~~~
+      |                                         str
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1853:14: warning: function 'tinyxml2::XMLDocument::NewText' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+ 1853 |     XMLText* NewText( const char* text );
+      |              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2311:23: note: the definition seen here
+ 2311 | XMLText* XMLDocument::NewText( const char* str )
+      |                       ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1853:14: note: differing parameters are named here: ('text'), in definition: ('str')
+ 1853 |     XMLText* NewText( const char* text );
+      |              ^                    ~~~~
+      |                                   str
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1865:21: warning: function 'tinyxml2::XMLDocument::NewDeclaration' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+ 1865 |     XMLDeclaration* NewDeclaration( const char* text=0 );
+      |                     ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2319:30: note: the definition seen here
+ 2319 | XMLDeclaration* XMLDocument::NewDeclaration( const char* str )
+      |                              ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1865:21: note: differing parameters are named here: ('text'), in definition: ('str')
+ 1865 |     XMLDeclaration* NewDeclaration( const char* text=0 );
+      |                     ^                           ~~~~
+      |                                                 str
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1871:17: warning: function 'tinyxml2::XMLDocument::NewUnknown' has a definition with different parameter names [readability-inconsistent-declaration-parameter-name]
+ 1871 |     XMLUnknown* NewUnknown( const char* text );
+      |                 ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.cpp:2327:26: note: the definition seen here
+ 2327 | XMLUnknown* XMLDocument::NewUnknown( const char* str )
+      |                          ^
+D:/Projects/sample repo/C++/tinyxml2/tinyxml2.h:1871:17: note: differing parameters are named here: ('text'), in definition: ('str')
+ 1871 |     XMLUnknown* NewUnknown( const char* text );
+      |                 ^                       ~~~~
+      |                                         str
+4386 warnings generated.
+Suppressed 4089 warnings (4089 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

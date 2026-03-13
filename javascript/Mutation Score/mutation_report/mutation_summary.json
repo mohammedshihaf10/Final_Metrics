@@ -1,0 +1,70 @@
+{
+  "baseline_passed": true,
+  "source_file": "src/lib/isURL.js",
+  "tested_mutants": 10,
+  "killed_mutants": 10,
+  "survived_mutants": 0,
+  "mutation_score": 100,
+  "mutants": [
+    {
+      "line": 58,
+      "original": "||",
+      "replacement": "&&",
+      "status": "KILLED"
+    },
+    {
+      "line": 61,
+      "original": "===",
+      "replacement": "!==",
+      "status": "KILLED"
+    },
+    {
+      "line": 66,
+      "original": "&&",
+      "replacement": "||",
+      "status": "KILLED"
+    },
+    {
+      "line": 66,
+      "original": ">",
+      "replacement": "<=",
+      "status": "KILLED"
+    },
+    {
+      "line": 70,
+      "original": "&&",
+      "replacement": "||",
+      "status": "KILLED"
+    },
+    {
+      "line": 74,
+      "original": "&&",
+      "replacement": "||",
+      "status": "KILLED"
+    },
+    {
+      "line": 74,
+      "original": "||",
+      "replacement": "&&",
+      "status": "KILLED"
+    },
+    {
+      "line": 97,
+      "original": "&&",
+      "replacement": "||",
+      "status": "KILLED"
+    },
+    {
+      "line": 97,
+      "original": "===",
+      "replacement": "!==",
+      "status": "KILLED"
+    },
+    {
+      "line": 115,
+      "original": "===",
+      "replacement": "!==",
+      "status": "KILLED"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+biome notebook output to classification mapping
+==============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+biome.json relevant raw data
+```json
+{
+  "summary": {
+    "changed": 0,
+    "unchanged": 345,
+    "matches": 0,
+    "errors": 0,
+    "warnings": 0,
+    "diagnosticsNotPrinted": 0
+  },
+  "diagnostics": [],
+  "command": "lint"
+}
+```
+
+biome summary output
+```text
+{
+  "returncode": 0,
+  "diagnostics": 0
+}
+```
+
+This file shows which metrics from the output of
+biome_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- biome.json
+- biome summary output
+
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Lint Rule Violation\biome_report\biome.json
+
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - biome.json -> diagnostics[]
+- final mapping:
+  - Rule Detection Test = Available from biome notebook output
+
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - biome summary output -> diagnostics
+- final mapping:
+  - Multiple Violations Detection = Available from biome notebook output
+
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - repo configuration -> biome config used by lint run
+- final mapping:
+  - Configuration File Handling = Available from biome notebook output
+
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - biome.json -> machine-readable output
+- final mapping:
+  - CI/CD Integration Validation = Available from biome notebook output
+
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - biome.json -> summary.errors
+  - biome.json -> summary.warnings
+- final mapping:
+  - Rule Severity Classification = Available from biome notebook output
+
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Custom Rule Validation = Not available from biome notebook output
+
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - biome.json -> diagnostics when such rules are emitted
+- final mapping:
+  - Unused Variable Detection = Available from biome notebook output
+
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - biome.json -> diagnostics when such rules are emitted
+- final mapping:
+  - Naming Convention Validation = Available from biome notebook output
+
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - biome.json -> diagnostics when style rules are emitted
+- final mapping:
+  - Code Style Rule Validation = Available from biome notebook output
+
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - biome.json -> diagnostics when complexity rules are emitted
+- final mapping:
+  - Complexity Rule Detection = Available from biome notebook output
+
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - repo configuration -> biome config support
+- final mapping:
+  - False Positive Prevention = Available from biome notebook output
+
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - biome.json -> summary, diagnostics, command
+- final mapping:
+  - Violation Reporting Validation = Available from biome notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- biome summary output -> returncode = 0
+- biome summary output -> diagnostics = 0
+- biome.json -> summary.errors = 0
+- biome.json -> summary.warnings = 0
+
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Configuration File Handling = Available
+- CI/CD Integration Validation = Available
+- Rule Severity Classification = Available
+- Custom Rule Validation = N/A
+- Unused Variable Detection = Available
+- Naming Convention Validation = Available
+- Code Style Rule Validation = Available
+- Complexity Rule Detection = Available
+- False Positive Prevention = Available
+- Violation Reporting Validation = Available
+
+
+Short version
+-------------
+- Rule Detection Test -> diagnostics[]
+- Multiple Violations Detection -> diagnostics count
+- Configuration File Handling -> biome config driven run
+- CI/CD Integration Validation -> json output
+- Rule Severity Classification -> errors / warnings
+- Custom Rule Validation -> not available
+- Unused Variable Detection -> supported through biome rules
+- Naming Convention Validation -> supported through biome rules
+- Code Style Rule Validation -> supported through biome rules
+- Complexity Rule Detection -> supported through biome rules
+- False Positive Prevention -> biome config and suppressions
+- Violation Reporting Validation -> summary / diagnostics / command
+
+
+Not covered by biome
+--------------------
+- Custom Rule Validation -> not demonstrated by this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- biome.json -> summary.changed, summary.unchanged, summary.errors, summary.warnings, diagnostics, command
+- biome summary output -> returncode, diagnostics

@@ -1,0 +1,170 @@
+{
+  "definitions_total": 16,
+  "definition_use_pairs_total": 20,
+  "covered_definition_use_pairs": 20,
+  "c_use_pairs": 19,
+  "p_use_pairs": 1,
+  "definition_use_pairs": [
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "Empty",
+      "name": "exception",
+      "def_line": 28,
+      "use_line": 30,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "method": "WhiteSpace",
+      "name": "exception",
+      "def_line": 53,
+      "use_line": 55,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "use_line": 36,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 69,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "m",
+      "def_line": 28,
+      "use_line": 29,
+      "use_kind": "p-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "method": "InvalidFormat",
+      "name": "exception",
+      "def_line": 31,
+      "use_line": 33,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 139,
+      "use_line": 141,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 281,
+      "use_line": 283,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 31,
+      "use_line": 33,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 62,
+      "use_line": 65,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 36,
+      "use_line": 40,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 36,
+      "use_line": 42,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 71,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 67,
+      "use_line": 73,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 61,
+      "use_line": 64,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 61,
+      "use_line": 66,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 92,
+      "use_line": 95,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 92,
+      "use_line": 97,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 34,
+      "use_line": 36,
+      "use_kind": "c-use"
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstStringLengthExtensions.cs",
+      "method": "CallerArgumentExpression",
+      "name": "exception",
+      "def_line": 63,
+      "use_line": 65,
+      "use_kind": "c-use"
+    }
+  ],
+  "uncovered_definition_use_pairs": []
+}

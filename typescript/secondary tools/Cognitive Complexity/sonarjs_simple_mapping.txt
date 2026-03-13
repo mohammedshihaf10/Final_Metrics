@@ -1,0 +1,157 @@
+sonarjs notebook output to classification mapping
+================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cognitive_complexity.json relevant raw data
+```json
+{
+  "files": 355,
+  "diagnostics": 174,
+  "rule_counts": {
+    "sonarjs/cognitive-complexity": 166,
+    "ban/ban": 6,
+    "@typescript-eslint/no-this-alias": 2
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\tsc\\generate.ts",
+      "line": 49,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 48 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\locales\\en.ts",
+      "line": 4,
+      "column": 45,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 102 to the 5 allowed."
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+sonarjs_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cognitive_complexity.json
+
+
+Final classification
+--------------------
+1. Code Understandability Analysis
+2. Maintainability Evaluation
+3. Testability Analysis
+4. Risk Detection
+5. Refactoring Guidance
+6. Code Review Support
+7. Testing Effort Prioritization
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Cognitive Complexity\sonarjs_report\cognitive_complexity.json
+
+
+Mapping
+-------
+
+Code Understandability Analysis
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[].file
+  - cognitive_complexity.json -> top_diagnostics[].line
+  - cognitive_complexity.json -> top_diagnostics[].message
+- final mapping:
+  - Code Understandability Analysis = Available from sonarjs notebook output
+
+
+Maintainability Evaluation
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> diagnostics
+  - cognitive_complexity.json -> rule_counts["sonarjs/cognitive-complexity"]
+- final mapping:
+  - Maintainability Evaluation = Available from sonarjs notebook output
+
+
+Testability Analysis
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[].message
+- final mapping:
+  - Testability Analysis = Available from sonarjs notebook output
+
+
+Risk Detection
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[]
+- final mapping:
+  - Risk Detection = Available from sonarjs notebook output
+
+
+Refactoring Guidance
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[].file
+  - cognitive_complexity.json -> top_diagnostics[].line
+  - cognitive_complexity.json -> top_diagnostics[].message
+- final mapping:
+  - Refactoring Guidance = Available from sonarjs notebook output
+
+
+Code Review Support
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[].file
+  - cognitive_complexity.json -> top_diagnostics[].line
+  - cognitive_complexity.json -> top_diagnostics[].column
+  - cognitive_complexity.json -> top_diagnostics[].ruleId
+- final mapping:
+  - Code Review Support = Available from sonarjs notebook output
+
+
+Testing Effort Prioritization
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics[]
+- final mapping:
+  - Testing Effort Prioritization = Available from sonarjs notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- cognitive_complexity.json -> files = 355
+- cognitive_complexity.json -> diagnostics = 174
+- cognitive_complexity.json -> sonarjs/cognitive-complexity findings = 166
+- cognitive_complexity.json -> top hotspot message includes complexity 102 in packages\zod\src\v3\locales\en.ts
+
+
+Final classification result
+---------------------------
+- Code Understandability Analysis = Available
+- Maintainability Evaluation = Available
+- Testability Analysis = Available
+- Risk Detection = Available
+- Refactoring Guidance = Available
+- Code Review Support = Available
+- Testing Effort Prioritization = Available
+
+
+Short version
+-------------
+- Code Understandability Analysis -> file / line / message
+- Maintainability Evaluation -> diagnostics / sonarjs cognitive-complexity count
+- Testability Analysis -> cognitive complexity messages
+- Risk Detection -> hotspot diagnostics
+- Refactoring Guidance -> hotspot file / line / message
+- Code Review Support -> file / line / column / ruleId
+- Testing Effort Prioritization -> top diagnostics
+
+
+Not covered by sonarjs
+----------------------
+- none
+
+
+Parameters from output used for mapping
+---------------------------------------
+- cognitive_complexity.json -> files, diagnostics, rule_counts, top_diagnostics[].file, top_diagnostics[].line, top_diagnostics[].column, top_diagnostics[].ruleId, top_diagnostics[].message

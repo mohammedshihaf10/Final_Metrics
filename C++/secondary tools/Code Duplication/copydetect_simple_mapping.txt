@@ -1,0 +1,2093 @@
+dup-line-scan notebook output to classification mapping
+=======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dup-line-scan output
+```json
+{
+  "tool": "dup-line-scan",
+  "files_tested": 3,
+  "duplicate_blocks": 123,
+  "results": [
+    {
+      "block": "/*\nOriginal code by Lee Thomason (www.grinninglizard.com)\n\nThis software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1,
+          "end_line": 5
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 1,
+          "end_line": 5
+        }
+      ]
+    },
+    {
+      "block": "Original code by Lee Thomason (www.grinninglizard.com)\n\nThis software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any\ndamages arising from the use of this software.",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2,
+          "end_line": 6
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 2,
+          "end_line": 6
+        }
+      ]
+    },
+    {
+      "block": "\nThis software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any\ndamages arising from the use of this software.\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 3,
+          "end_line": 7
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 3,
+          "end_line": 7
+        }
+      ]
+    },
+    {
+      "block": "This software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any\ndamages arising from the use of this software.\n\nPermission is granted to anyone to use this software for any",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 4,
+          "end_line": 8
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 4,
+          "end_line": 8
+        }
+      ]
+    },
+    {
+      "block": "warranty. In no event will the authors be held liable for any\ndamages arising from the use of this software.\n\nPermission is granted to anyone to use this software for any\npurpose, including commercial applications, and to alter it and",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 5,
+          "end_line": 9
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 5,
+          "end_line": 9
+        }
+      ]
+    },
+    {
+      "block": "damages arising from the use of this software.\n\nPermission is granted to anyone to use this software for any\npurpose, including commercial applications, and to alter it and\nredistribute it freely, subject to the following restrictions:",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 6,
+          "end_line": 10
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 6,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "block": "\nPermission is granted to anyone to use this software for any\npurpose, including commercial applications, and to alter it and\nredistribute it freely, subject to the following restrictions:\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 7,
+          "end_line": 11
+        }
+      ]
+    },
+    {
+      "block": "Permission is granted to anyone to use this software for any\npurpose, including commercial applications, and to alter it and\nredistribute it freely, subject to the following restrictions:\n\n1. The origin of this software must not be misrepresented; you must",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 8,
+          "end_line": 12
+        }
+      ]
+    },
+    {
+      "block": "purpose, including commercial applications, and to alter it and\nredistribute it freely, subject to the following restrictions:\n\n1. The origin of this software must not be misrepresented; you must\nnot claim that you wrote the original software. If you use this",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 9,
+          "end_line": 13
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 9,
+          "end_line": 13
+        }
+      ]
+    },
+    {
+      "block": "redistribute it freely, subject to the following restrictions:\n\n1. The origin of this software must not be misrepresented; you must\nnot claim that you wrote the original software. If you use this\nsoftware in a product, an acknowledgment in the product documentation",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 10,
+          "end_line": 14
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 10,
+          "end_line": 14
+        }
+      ]
+    },
+    {
+      "block": "\n1. The origin of this software must not be misrepresented; you must\nnot claim that you wrote the original software. If you use this\nsoftware in a product, an acknowledgment in the product documentation\nwould be appreciated but is not required.",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 11,
+          "end_line": 15
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 11,
+          "end_line": 15
+        }
+      ]
+    },
+    {
+      "block": "1. The origin of this software must not be misrepresented; you must\nnot claim that you wrote the original software. If you use this\nsoftware in a product, an acknowledgment in the product documentation\nwould be appreciated but is not required.\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 12,
+          "end_line": 16
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 12,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "block": "not claim that you wrote the original software. If you use this\nsoftware in a product, an acknowledgment in the product documentation\nwould be appreciated but is not required.\n\n2. Altered source versions must be plainly marked as such, and",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 13,
+          "end_line": 17
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 13,
+          "end_line": 17
+        }
+      ]
+    },
+    {
+      "block": "software in a product, an acknowledgment in the product documentation\nwould be appreciated but is not required.\n\n2. Altered source versions must be plainly marked as such, and\nmust not be misrepresented as being the original software.",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 14,
+          "end_line": 18
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 14,
+          "end_line": 18
+        }
+      ]
+    },
+    {
+      "block": "would be appreciated but is not required.\n\n2. Altered source versions must be plainly marked as such, and\nmust not be misrepresented as being the original software.\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 15,
+          "end_line": 19
+        }
+      ]
+    },
+    {
+      "block": "\n2. Altered source versions must be plainly marked as such, and\nmust not be misrepresented as being the original software.\n\n3. This notice may not be removed or altered from any source",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 16,
+          "end_line": 20
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 16,
+          "end_line": 20
+        }
+      ]
+    },
+    {
+      "block": "2. Altered source versions must be plainly marked as such, and\nmust not be misrepresented as being the original software.\n\n3. This notice may not be removed or altered from any source\ndistribution.",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 17,
+          "end_line": 21
+        }
+      ]
+    },
+    {
+      "block": "must not be misrepresented as being the original software.\n\n3. This notice may not be removed or altered from any source\ndistribution.\n*/",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 18,
+          "end_line": 22
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 18,
+          "end_line": 22
+        }
+      ]
+    },
+    {
+      "block": "\n3. This notice may not be removed or altered from any source\ndistribution.\n*/\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 19,
+          "end_line": 23
+        },
+        {
+          "path": "tinyxml2.h",
+          "start_line": 19,
+          "end_line": 23
+        }
+      ]
+    },
+    {
+      "block": "_flags = 0;\n_start = 0;\n_end = 0;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 201,
+          "end_line": 205
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 212,
+          "end_line": 216
+        }
+      ]
+    },
+    {
+      "block": "_start = 0;\n_end = 0;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 202,
+          "end_line": 206
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 213,
+          "end_line": 217
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn 0;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 251,
+          "end_line": 255
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1055,
+          "end_line": 1059
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1067,
+          "end_line": 1071
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1079,
+          "end_line": 1083
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1091,
+          "end_line": 1095
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1279,
+          "end_line": 1283
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1646,
+          "end_line": 1650
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1726,
+          "end_line": 1730
+        }
+      ]
+    },
+    {
+      "block": "p += 2;\n}\nelse {\n++p;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 323,
+          "end_line": 327
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 333,
+          "end_line": 337
+        }
+      ]
+    },
+    {
+      "block": "}\nelse {\n++p;\n}\n*q = LF;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 324,
+          "end_line": 328
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 334,
+          "end_line": 338
+        }
+      ]
+    },
+    {
+      "block": "else {\n++p;\n}\n*q = LF;\n++q;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 325,
+          "end_line": 329
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 335,
+          "end_line": 339
+        }
+      ]
+    },
+    {
+      "block": "++p;\n}\n*q = LF;\n++q;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 326,
+          "end_line": 330
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 336,
+          "end_line": 340
+        }
+      ]
+    },
+    {
+      "block": "}\n\n\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 403,
+          "end_line": 407
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1043,
+          "end_line": 1047
+        }
+      ]
+    },
+    {
+      "block": "return true;\n}\n}\nreturn false;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 638,
+          "end_line": 642
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 671,
+          "end_line": 675
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 709,
+          "end_line": 713
+        }
+      ]
+    },
+    {
+      "block": "}\n}\nreturn false;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 639,
+          "end_line": 643
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 672,
+          "end_line": 676
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 710,
+          "end_line": 714
+        }
+      ]
+    },
+    {
+      "block": "return true;\n}\nreturn false;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 647,
+          "end_line": 651
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 681,
+          "end_line": 685
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 690,
+          "end_line": 694
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 720,
+          "end_line": 724
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2161,
+          "end_line": 2165
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn false;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 673,
+          "end_line": 677
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 682,
+          "end_line": 686
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 691,
+          "end_line": 695
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 711,
+          "end_line": 715
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 721,
+          "end_line": 725
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2162,
+          "end_line": 2166
+        }
+      ]
+    },
+    {
+      "block": "for ( const XMLNode* node=FirstChild(); node; node=node->NextSibling() ) {\nif ( !node->Accept( visitor ) ) {\nbreak;\n}\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 810,
+          "end_line": 814
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2171,
+          "end_line": 2175
+        }
+      ]
+    },
+    {
+      "block": "if ( !node->Accept( visitor ) ) {\nbreak;\n}\n}\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 811,
+          "end_line": 815
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2172,
+          "end_line": 2176
+        }
+      ]
+    },
+    {
+      "block": "break;\n}\n}\n}\nreturn visitor->VisitExit( *this );",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 812,
+          "end_line": 816
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2173,
+          "end_line": 2177
+        }
+      ]
+    },
+    {
+      "block": "}\n}\n}\nreturn visitor->VisitExit( *this );\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 813,
+          "end_line": 817
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2174,
+          "end_line": 2178
+        }
+      ]
+    },
+    {
+      "block": "}\n}\nreturn visitor->VisitExit( *this );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 814,
+          "end_line": 818
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2175,
+          "end_line": 2179
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn visitor->VisitExit( *this );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 815,
+          "end_line": 819
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2176,
+          "end_line": 2180
+        }
+      ]
+    },
+    {
+      "block": "count++;\n}\n\nreturn count;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 852,
+          "end_line": 856
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 865,
+          "end_line": 869
+        }
+      ]
+    },
+    {
+      "block": "}\n\nreturn count;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 853,
+          "end_line": 857
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 866,
+          "end_line": 870
+        }
+      ]
+    },
+    {
+      "block": "{\nTIXMLASSERT( addThis );\nif ( addThis->_document != _document ) {\nTIXMLASSERT( false );\nreturn 0;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 950,
+          "end_line": 954
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 980,
+          "end_line": 984
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1011,
+          "end_line": 1015
+        }
+      ]
+    },
+    {
+      "block": "TIXMLASSERT( addThis );\nif ( addThis->_document != _document ) {\nTIXMLASSERT( false );\nreturn 0;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 951,
+          "end_line": 955
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 981,
+          "end_line": 985
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1012,
+          "end_line": 1016
+        }
+      ]
+    },
+    {
+      "block": "if ( addThis->_document != _document ) {\nTIXMLASSERT( false );\nreturn 0;\n}\nInsertChildPreamble( addThis );",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 952,
+          "end_line": 956
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 982,
+          "end_line": 986
+        }
+      ]
+    },
+    {
+      "block": "TIXMLASSERT( false );\nreturn 0;\n}\nInsertChildPreamble( addThis );\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 953,
+          "end_line": 957
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 983,
+          "end_line": 987
+        }
+      ]
+    },
+    {
+      "block": "_firstChild = _lastChild = addThis;\n\naddThis->_prev = 0;\naddThis->_next = 0;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 969,
+          "end_line": 973
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1000,
+          "end_line": 1004
+        }
+      ]
+    },
+    {
+      "block": "\naddThis->_prev = 0;\naddThis->_next = 0;\n}\naddThis->_parent = this;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 970,
+          "end_line": 974
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1001,
+          "end_line": 1005
+        }
+      ]
+    },
+    {
+      "block": "addThis->_prev = 0;\naddThis->_next = 0;\n}\naddThis->_parent = this;\nreturn addThis;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 971,
+          "end_line": 975
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1002,
+          "end_line": 1006
+        }
+      ]
+    },
+    {
+      "block": "addThis->_next = 0;\n}\naddThis->_parent = this;\nreturn addThis;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 972,
+          "end_line": 976
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1003,
+          "end_line": 1007
+        }
+      ]
+    },
+    {
+      "block": "}\naddThis->_parent = this;\nreturn addThis;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 973,
+          "end_line": 977
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1004,
+          "end_line": 1008
+        }
+      ]
+    },
+    {
+      "block": "addThis->_parent = this;\nreturn addThis;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 974,
+          "end_line": 978
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1005,
+          "end_line": 1009
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1041,
+          "end_line": 1045
+        }
+      ]
+    },
+    {
+      "block": "const XMLElement* element = node->ToElementWithName( name );\nif ( element ) {\nreturn element;\n}\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1051,
+          "end_line": 1055
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1063,
+          "end_line": 1067
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1075,
+          "end_line": 1079
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1087,
+          "end_line": 1091
+        }
+      ]
+    },
+    {
+      "block": "if ( element ) {\nreturn element;\n}\n}\nreturn 0;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1052,
+          "end_line": 1056
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1064,
+          "end_line": 1068
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1076,
+          "end_line": 1080
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1088,
+          "end_line": 1092
+        }
+      ]
+    },
+    {
+      "block": "return element;\n}\n}\nreturn 0;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1053,
+          "end_line": 1057
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1065,
+          "end_line": 1069
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1077,
+          "end_line": 1081
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1089,
+          "end_line": 1093
+        }
+      ]
+    },
+    {
+      "block": "}\n}\nreturn 0;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1054,
+          "end_line": 1058
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1066,
+          "end_line": 1070
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1078,
+          "end_line": 1082
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1090,
+          "end_line": 1094
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1278,
+          "end_line": 1282
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1645,
+          "end_line": 1649
+        }
+      ]
+    },
+    {
+      "block": "{\nTIXMLASSERT( visitor );\nreturn visitor->Visit( *this );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1304,
+          "end_line": 1308
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1352,
+          "end_line": 1356
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1402,
+          "end_line": 1406
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1449,
+          "end_line": 1453
+        }
+      ]
+    },
+    {
+      "block": "TIXMLASSERT( visitor );\nreturn visitor->Visit( *this );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1305,
+          "end_line": 1309
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1353,
+          "end_line": 1357
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn p;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1328,
+          "end_line": 1332
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1377,
+          "end_line": 1381
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1425,
+          "end_line": 1429
+        }
+      ]
+    },
+    {
+      "block": "return XML_SUCCESS;\n}\nreturn XML_WRONG_ATTRIBUTE_TYPE;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1503,
+          "end_line": 1507
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1512,
+          "end_line": 1516
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1521,
+          "end_line": 1525
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1530,
+          "end_line": 1534
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1539,
+          "end_line": 1543
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1548,
+          "end_line": 1552
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1557,
+          "end_line": 1561
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn XML_WRONG_ATTRIBUTE_TYPE;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1504,
+          "end_line": 1508
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1513,
+          "end_line": 1517
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1522,
+          "end_line": 1526
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1531,
+          "end_line": 1535
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1540,
+          "end_line": 1544
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1549,
+          "end_line": 1553
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1558,
+          "end_line": 1562
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\n_value.SetStr( buf );\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1570,
+          "end_line": 1574
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1578,
+          "end_line": 1582
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1601,
+          "end_line": 1605
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1608,
+          "end_line": 1612
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1615,
+          "end_line": 1619
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\n_value.SetStr( buf );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1571,
+          "end_line": 1575
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1579,
+          "end_line": 1583
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1602,
+          "end_line": 1606
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1609,
+          "end_line": 1613
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1616,
+          "end_line": 1620
+        }
+      ]
+    },
+    {
+      "block": "XMLUtil::ToStr( v, buf, BUF_SIZE );\n_value.SetStr( buf );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1572,
+          "end_line": 1576
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1580,
+          "end_line": 1584
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1617,
+          "end_line": 1621
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr(v, buf, BUF_SIZE);\n_value.SetStr(buf);\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1586,
+          "end_line": 1590
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1593,
+          "end_line": 1597
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr(v, buf, BUF_SIZE);\n_value.SetStr(buf);\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1587,
+          "end_line": 1591
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1594,
+          "end_line": 1598
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\nSetText( buf );\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1743,
+          "end_line": 1747
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1751,
+          "end_line": 1755
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1773,
+          "end_line": 1777
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1781,
+          "end_line": 1785
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1789,
+          "end_line": 1793
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\nSetText( buf );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1744,
+          "end_line": 1748
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1752,
+          "end_line": 1756
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1774,
+          "end_line": 1778
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1782,
+          "end_line": 1786
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1790,
+          "end_line": 1794
+        }
+      ]
+    },
+    {
+      "block": "XMLUtil::ToStr( v, buf, BUF_SIZE );\nSetText( buf );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1745,
+          "end_line": 1749
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1753,
+          "end_line": 1757
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1775,
+          "end_line": 1779
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1783,
+          "end_line": 1787
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1791,
+          "end_line": 1795
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr(v, buf, BUF_SIZE);\nSetText(buf);\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1760,
+          "end_line": 1764
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1766,
+          "end_line": 1770
+        }
+      ]
+    },
+    {
+      "block": "return XML_SUCCESS;\n}\nreturn XML_CAN_NOT_CONVERT_TEXT;\n}\nreturn XML_NO_TEXT_NODE;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1801,
+          "end_line": 1805
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1814,
+          "end_line": 1818
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1827,
+          "end_line": 1831
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1840,
+          "end_line": 1844
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1853,
+          "end_line": 1857
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1866,
+          "end_line": 1870
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1879,
+          "end_line": 1883
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn XML_CAN_NOT_CONVERT_TEXT;\n}\nreturn XML_NO_TEXT_NODE;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1802,
+          "end_line": 1806
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1815,
+          "end_line": 1819
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1828,
+          "end_line": 1832
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1841,
+          "end_line": 1845
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1854,
+          "end_line": 1858
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1867,
+          "end_line": 1871
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1880,
+          "end_line": 1884
+        }
+      ]
+    },
+    {
+      "block": "return XML_CAN_NOT_CONVERT_TEXT;\n}\nreturn XML_NO_TEXT_NODE;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1803,
+          "end_line": 1807
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1816,
+          "end_line": 1820
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1829,
+          "end_line": 1833
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1842,
+          "end_line": 1846
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1855,
+          "end_line": 1859
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1868,
+          "end_line": 1872
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1881,
+          "end_line": 1885
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn XML_NO_TEXT_NODE;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1804,
+          "end_line": 1808
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1817,
+          "end_line": 1821
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1830,
+          "end_line": 1834
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1843,
+          "end_line": 1847
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1856,
+          "end_line": 1860
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1869,
+          "end_line": 1873
+        }
+      ]
+    },
+    {
+      "block": "}\nelse {\nTIXMLASSERT( _rootAttribute == 0 );\n_rootAttribute = attrib;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 1953,
+          "end_line": 1957
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2017,
+          "end_line": 2021
+        }
+      ]
+    },
+    {
+      "block": "{\nif ( !filename ) {\nTIXMLASSERT( false );\nSetError( XML_ERROR_FILE_COULD_NOT_BE_OPENED, 0, \"filename=<null>\" );\nreturn _errorID;",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2371,
+          "end_line": 2375
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2444,
+          "end_line": 2448
+        }
+      ]
+    },
+    {
+      "block": "if ( !filename ) {\nTIXMLASSERT( false );\nSetError( XML_ERROR_FILE_COULD_NOT_BE_OPENED, 0, \"filename=<null>\" );\nreturn _errorID;\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2372,
+          "end_line": 2376
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2445,
+          "end_line": 2449
+        }
+      ]
+    },
+    {
+      "block": "TIXMLASSERT( false );\nSetError( XML_ERROR_FILE_COULD_NOT_BE_OPENED, 0, \"filename=<null>\" );\nreturn _errorID;\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2373,
+          "end_line": 2377
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2446,
+          "end_line": 2450
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\nPushAttribute( name, buf );\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2801,
+          "end_line": 2805
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2809,
+          "end_line": 2813
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2833,
+          "end_line": 2837
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2841,
+          "end_line": 2845
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr( v, buf, BUF_SIZE );\nPushAttribute( name, buf );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2802,
+          "end_line": 2806
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2810,
+          "end_line": 2814
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2834,
+          "end_line": 2838
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2842,
+          "end_line": 2846
+        }
+      ]
+    },
+    {
+      "block": "XMLUtil::ToStr( v, buf, BUF_SIZE );\nPushAttribute( name, buf );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2803,
+          "end_line": 2807
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2811,
+          "end_line": 2815
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2835,
+          "end_line": 2839
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2843,
+          "end_line": 2847
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr(v, buf, BUF_SIZE);\nPushAttribute(name, buf);\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2817,
+          "end_line": 2821
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2825,
+          "end_line": 2829
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr(v, buf, BUF_SIZE);\nPushAttribute(name, buf);\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2818,
+          "end_line": 2822
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2826,
+          "end_line": 2830
+        }
+      ]
+    },
+    {
+      "block": "XMLUtil::ToStr(v, buf, BUF_SIZE);\nPushAttribute(name, buf);\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2819,
+          "end_line": 2823
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2827,
+          "end_line": 2831
+        }
+      ]
+    },
+    {
+      "block": "{\nchar buf[BUF_SIZE];\nXMLUtil::ToStr( value, buf, BUF_SIZE );\nPushText( buf, false );\n}",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2903,
+          "end_line": 2907
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2919,
+          "end_line": 2923
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2927,
+          "end_line": 2931
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2935,
+          "end_line": 2939
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2943,
+          "end_line": 2947
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2951,
+          "end_line": 2955
+        }
+      ]
+    },
+    {
+      "block": "char buf[BUF_SIZE];\nXMLUtil::ToStr( value, buf, BUF_SIZE );\nPushText( buf, false );\n}\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2904,
+          "end_line": 2908
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2920,
+          "end_line": 2924
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2928,
+          "end_line": 2932
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2936,
+          "end_line": 2940
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2944,
+          "end_line": 2948
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2952,
+          "end_line": 2956
+        }
+      ]
+    },
+    {
+      "block": "XMLUtil::ToStr( value, buf, BUF_SIZE );\nPushText( buf, false );\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2905,
+          "end_line": 2909
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2921,
+          "end_line": 2925
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2929,
+          "end_line": 2933
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2937,
+          "end_line": 2941
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2945,
+          "end_line": 2949
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2953,
+          "end_line": 2957
+        }
+      ]
+    },
+    {
+      "block": "}\nreturn true;\n}\n\n",
+      "occurrences": [
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 2993,
+          "end_line": 2997
+        },
+        {
+          "path": "tinyxml2.cpp",
+          "start_line": 3009,
+          "end_line": 3013
+        }
+      ]
+    },
+    {
+      "block": "if ( pass )\nprintf (\"[pass]\");\nelse\nprintf (\"[fail]\");\n",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 39,
+          "end_line": 43
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 78,
+          "end_line": 82
+        }
+      ]
+    },
+    {
+      "block": "}\n\nif ( pass )\n++gPass;\nelse",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 56,
+          "end_line": 60
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 93,
+          "end_line": 97
+        }
+      ]
+    },
+    {
+      "block": "\nif ( pass )\n++gPass;\nelse\n++gFail;",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 57,
+          "end_line": 61
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 94,
+          "end_line": 98
+        }
+      ]
+    },
+    {
+      "block": "if ( pass )\n++gPass;\nelse\n++gFail;\nreturn pass;",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 58,
+          "end_line": 62
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 95,
+          "end_line": 99
+        }
+      ]
+    },
+    {
+      "block": "++gPass;\nelse\n++gFail;\nreturn pass;\n}",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 59,
+          "end_line": 63
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 96,
+          "end_line": 100
+        }
+      ]
+    },
+    {
+      "block": "else\n++gFail;\nreturn pass;\n}\n",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 60,
+          "end_line": 64
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 97,
+          "end_line": 101
+        }
+      ]
+    },
+    {
+      "block": "XMLDocument doc;\nXMLElement* element1 = doc.NewElement(\"Element1\");\nXMLElement* element2 = doc.NewElement(\"Element2\");\ndoc.InsertEndChild(element1);\ndoc.InsertEndChild(element2);",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 399,
+          "end_line": 403
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 409,
+          "end_line": 413
+        }
+      ]
+    },
+    {
+      "block": "doc.InsertAfterChild(element2, element2);\ndoc.InsertAfterChild(element2, element2);\n}\n\n{",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 404,
+          "end_line": 408
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 419,
+          "end_line": 423
+        }
+      ]
+    },
+    {
+      "block": "\"...since I make symbolic puns\"\n\"]]>\"\n\"</xmlElement>\";\nXMLDocument doc;\ndoc.Parse( str );",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1109,
+          "end_line": 1113
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1127,
+          "end_line": 1131
+        }
+      ]
+    },
+    {
+      "block": "XMLDocument doc2;\nXMLPrinter printer1;\n{\n// Make sure doc1 is deleted before we test doc2\nconst char* xml =",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1447,
+          "end_line": 1451
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1473,
+          "end_line": 1477
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1503,
+          "end_line": 1507
+        }
+      ]
+    },
+    {
+      "block": "\"<root>\"\n\" <child1 foo='bar'/>\"\n\" <!-- comment thing -->\"\n\" <child2 val='1'>Text</child2>\"\n\"</root>\";",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1452,
+          "end_line": 1456
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1479,
+          "end_line": 1483
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1510,
+          "end_line": 1514
+        }
+      ]
+    },
+    {
+      "block": "\" <child1 foo='bar'/>\"\n\" <!-- comment thing -->\"\n\" <child2 val='1'>Text</child2>\"\n\"</root>\";\nXMLDocument doc;",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1453,
+          "end_line": 1457
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1480,
+          "end_line": 1484
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1511,
+          "end_line": 1515
+        }
+      ]
+    },
+    {
+      "block": "\" <!-- comment thing -->\"\n\" <child2 val='1'>Text</child2>\"\n\"</root>\";\nXMLDocument doc;\ndoc.Parse(xml);",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1454,
+          "end_line": 1458
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1481,
+          "end_line": 1485
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1512,
+          "end_line": 1516
+        }
+      ]
+    },
+    {
+      "block": "XMLPrinter printer1;\n{\n// Make sure doc1 is deleted before we test doc2\nconst char* xml =\n\"<?xml version ='1.0'?>\"",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1474,
+          "end_line": 1478
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1504,
+          "end_line": 1508
+        }
+      ]
+    },
+    {
+      "block": "XMLDocument doc;\ndoc.Parse(xml);\n\nconst XMLElement* pointElement = doc.RootElement();\nint test1 = pointElement->FirstChildElement(\"IntText\")->IntText();",
+      "occurrences": [
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1658,
+          "end_line": 1662
+        },
+        {
+          "path": "xmltest.cpp",
+          "start_line": 1685,
+          "end_line": 1689
+        }
+      ]
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+copydetect_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dup-line-scan output
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+5. Test Maintenance Reduction (partial)
+6. Refactoring Opportunity Detection
+7. Risk-based testing prioritization (partial)
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to these notebook output metrics:
+  - dup-line-scan output -> files_tested, duplicate_blocks, results[].occurrences
+- final mapping:
+  - Maintainability Testing = Available from dup-line-scan notebook output
+
+Defect Propagation Risk Detection
+- maps to these notebook output metrics:
+  - dup-line-scan output -> duplicate_blocks, results[].occurrences
+- final mapping:
+  - Defect Propagation Risk Detection = Available from dup-line-scan notebook output
+
+Refactoring Identification
+- maps to these notebook output metrics:
+  - dup-line-scan output -> results[].block, results[].occurrences[].path, results[].occurrences[].start_line, results[].occurrences[].end_line
+- final mapping:
+  - Refactoring Identification = Available from dup-line-scan notebook output
+
+Code Quality Assessment
+- maps to these notebook output metrics:
+  - dup-line-scan output -> files_tested, duplicate_blocks
+- final mapping:
+  - Code Quality Assessment = Available from dup-line-scan notebook output
+
+Test Maintenance Reduction (partial)
+- maps to these notebook output metrics:
+  - dup-line-scan output -> results[].occurrences
+- final mapping:
+  - Test Maintenance Reduction (partial) = Available from dup-line-scan notebook output
+
+Refactoring Opportunity Detection
+- maps to these notebook output metrics:
+  - dup-line-scan output -> duplicate_blocks, results[].occurrences
+- final mapping:
+  - Refactoring Opportunity Detection = Available from dup-line-scan notebook output
+
+Risk-based testing prioritization (partial)
+- maps to these notebook output metrics:
+  - dup-line-scan output -> duplicate_blocks, results[].occurrences
+- final mapping:
+  - Risk-based testing prioritization (partial) = Available from dup-line-scan notebook output
+Current result from your notebook output
+----------------------------------------
+- files_tested = 3
+- duplicate_blocks = 123
+- first_duplicate_occurrences = 2
+
+Final classification result
+---------------------------
+- Maintainability Testing = Available
+- Defect Propagation Risk Detection = Available
+- Refactoring Identification = Available
+- Code Quality Assessment = Available
+- Test Maintenance Reduction (partial) = Available
+- Refactoring Opportunity Detection = Available
+- Risk-based testing prioritization (partial) = Available
+
+Short version
+-------------
+- Maintainability Testing -> 123 duplicate blocks across 3 files
+- Refactoring Identification -> duplicate block locations available
+- Risk-based testing prioritization (partial) -> duplicated areas can be reviewed first
+
+Parameters from output used for mapping
+---------------------------------------
+- dup-line-scan output -> files_tested, duplicate_blocks, results[].block, results[].occurrences[].path, results[].occurrences[].start_line, results[].occurrences[].end_line

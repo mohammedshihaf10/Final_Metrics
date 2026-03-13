@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total_commits": 2,
+    "total_files_touched": 78,
+    "total_file_modifications": 79
+  },
+  "top_files": [
+    {
+      "path": "README.md",
+      "commit_count": 2,
+      "added_lines": 125,
+      "deleted_lines": 0,
+      "total_churn": 125,
+      "last_commit": "68ec17e4494a63e4f65519dad5fb9a6641636e20"
+    },
+    {
+      "path": "src\\GuardClauses\\ThirdParty\\JetBrains.Annotations.cs",
+      "commit_count": 1,
+      "added_lines": 1800,
+      "deleted_lines": 0,
+      "total_churn": 1800,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardAgainstNegativeOrZero.cs",
+      "commit_count": 1,
+      "added_lines": 354,
+      "deleted_lines": 0,
+      "total_churn": 354,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "commit_count": 1,
+      "added_lines": 301,
+      "deleted_lines": 0,
+      "total_churn": 301,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardAgainstZero.cs",
+      "commit_count": 1,
+      "added_lines": 300,
+      "deleted_lines": 0,
+      "total_churn": 300,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardAgainstNegative.cs",
+      "commit_count": 1,
+      "added_lines": 290,
+      "deleted_lines": 0,
+      "total_churn": 290,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": ".gitignore",
+      "commit_count": 1,
+      "added_lines": 288,
+      "deleted_lines": 0,
+      "total_churn": 288,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "commit_count": 1,
+      "added_lines": 288,
+      "deleted_lines": 0,
+      "total_churn": 288,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardAgainstNullOrEmpty.cs",
+      "commit_count": 1,
+      "added_lines": 258,
+      "deleted_lines": 0,
+      "total_churn": 258,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "commit_count": 1,
+      "added_lines": 253,
+      "deleted_lines": 0,
+      "total_churn": 253,
+      "last_commit": "53be6842d7679c3caed001d1b9529416c39f218b"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "definitions_total": 1686,
+  "definition_use_pairs_total": 6997,
+  "covered_definition_use_pairs": 6997,
+  "c_use_pairs": 5668,
+  "p_use_pairs": 1329,
+  "definition_use_pairs": [
+    {
+      "name": "BYTE_MARK",
+      "def_line": 444,
+      "use_line": 481,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "SEMICOLON",
+      "def_line": 505,
+      "use_line": 528,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 518,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 522,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 524,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 528,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 529,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 534,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 535,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 537,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 540,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 541,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 543,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 544,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 546,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 547,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "q",
+      "def_line": 509,
+      "use_line": 564,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "ival",
+      "def_line": 654,
+      "use_line": 655,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "v",
+      "def_line": 699,
+      "use_line": 700,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "v",
+      "def_line": 699,
+      "use_line": 701,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "doc",
+      "def_line": 1409,
+      "use_line": 2713,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "doc",
+      "def_line": 1409,
+      "use_line": 2719,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "doc",
+      "def_line": 1409,
+      "use_line": 2723,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "p",
+      "def_line": 1426,
+      "use_line": 1966,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "p",
+      "def_line": 1426,
+      "use_line": 1969,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "p",
+      "def_line": 1426,
+      "use_line": 1970,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "p",
+      "def_line": 1426,
+      "use_line": 1978,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "_value",
+      "def_line": 1422,
+      "use_line": 2112,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "_value",
+      "def_line": 1422,
+      "use_line": 2113,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "_value",
+      "def_line": 1422,
+      "use_line": 2222,
+      "use_kind": "c-use"
+    }
+  ],
+  "uncovered_definition_use_pairs": [
+    {
+      "name": "void",
+      "def_line": 219
+    },
+    {
+      "name": "unknown",
+      "def_line": 1444
+    },
+    {
+      "name": "char",
+      "def_line": 1257
+    },
+    {
+      "name": "if",
+      "def_line": 1268
+    },
+    {
+      "name": "XMLDocument",
+      "def_line": 1284
+    },
+    {
+      "name": "false",
+      "def_line": 299
+    },
+    {
+      "name": "const",
+      "def_line": 1241
+    },
+    {
+      "name": "XMLText",
+      "def_line": 1284
+    },
+    {
+      "name": "IsPrefixHex",
+      "def_line": 589
+    },
+    {
+      "name": "const",
+      "def_line": 258
+    },
+    {
+      "name": "DeleteAttribute",
+      "def_line": 1975
+    },
+    {
+      "name": "XMLNode",
+      "def_line": 253
+    },
+    {
+      "name": "int64_t",
+      "def_line": 1677
+    },
+    {
+      "name": "static",
+      "def_line": 549
+    },
+    {
+      "name": "buf",
+      "def_line": 1776
+    },
+    {
+      "name": "int",
+      "def_line": 1663
+    },
+    {
+      "name": "MemPool",
+      "def_line": 1222
+    },
+    {
+      "name": "const_cast",
+      "def_line": 169
+    },
+    {
+      "name": "if",
+      "def_line": 1837
+    },
+    {
+      "name": "FirstChild",
+      "def_line": 1851
+    }
+  ]
+}

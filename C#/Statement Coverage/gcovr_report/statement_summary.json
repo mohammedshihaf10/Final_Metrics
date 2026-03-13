@@ -1,0 +1,21 @@
+{
+  "test_dll": "D:\\Projects\\sample repo\\.csharp_exec\\secondary tools\\Statement Coverage\\altcover_src_only2\\GuardClauses.UnitTests.dll",
+  "opencover_report": "D:\\Projects\\sample repo\\C#\\Statement Coverage\\gcovr_report\\statement_coverage-opencover.xml",
+  "cobertura_report": "D:\\Projects\\sample repo\\C#\\Statement Coverage\\gcovr_report\\statement_coverage-cobertura.xml",
+  "runner_log": "D:\\Projects\\sample repo\\C#\\Statement Coverage\\gcovr_report\\statement_coverage-runner.log",
+  "num_sequence_points": 0,
+  "visited_sequence_points": 0,
+  "sequence_coverage": 0.0,
+  "num_branch_points": 0,
+  "visited_branch_points": 0,
+  "branch_coverage": 0.0,
+  "visited_classes": 0,
+  "num_classes": 0,
+  "visited_methods": 0,
+  "num_methods": 0,
+  "failed_tests": 0,
+  "passed_tests": 957,
+  "skipped_tests": 0,
+  "total_tests": 957,
+  "visits_recorded": 20798
+}

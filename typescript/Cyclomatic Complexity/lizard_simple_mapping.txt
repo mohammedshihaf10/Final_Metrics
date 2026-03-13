@@ -1,0 +1,140 @@
+lizard notebook output to classification mapping
+===============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+lizard output
+```text
+================================================
+  NLOC    CCN   token  PARAM  length  location
+------------------------------------------------
+       3      1     19      0       3 (anonymous)@16-18@packages/zod/src\v3\benchmarks\datetime.ts
+       3      1     10      0       3 (anonymous)@19-21@packages/zod/src\v3\benchmarks\datetime.ts
+       3      1     10      0       3 (anonymous)@22-24@packages/zod/src\v3\benchmarks\datetime.ts
+...
+===========================================================================================================
+!!!! Warnings (cyclomatic_complexity > 15 or length > 1000 or nloc > 1000000 or parameter_count > 100) !!!!
+================================================
+  NLOC    CCN   token  PARAM  length  location
+------------------------------------------------
+      41     24    210      0      50 getParsedType@175-224@packages/zod/src\v3\helpers\util.ts
+      80     37    363      0      81 (anonymous)@7-87@packages/zod/src\v3\tests\firstparty.test.ts
+      28     17    227      3      32 isValidJWT@698-729@packages/zod/src\v3\types.ts
+...
+Total nloc   Avg.NLOC  AvgCCN  Avg.token   Fun Cnt  Warning cnt   Fun Rt   nloc Rt
+------------------------------------------------------------------------------------------
+     52280       6.3     1.4       42.0     5708           15      0.00    0.03
+```
+
+This file shows which metrics from the output of
+lizard_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- lizard output
+
+
+Final classification
+--------------------
+1. Control Flow Testing
+2. Decision Coverage
+3. Condition Coverage
+4. Path Coverage
+5. Maintainability Analysis
+6. Test Prioritization
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Cyclomatic Complexity\lizard_report.txt
+
+
+Mapping
+-------
+
+Control Flow Testing
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Control Flow Testing = Not available from lizard notebook output
+
+
+Decision Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Decision Coverage = Not available from lizard notebook output
+
+
+Condition Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Condition Coverage = Not available from lizard notebook output
+
+
+Path Coverage
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Path Coverage = Not available from lizard notebook output
+
+
+Maintainability Analysis
+- maps to these notebook output metrics:
+  - lizard output -> NLOC, CCN, token, PARAM, length, location
+  - lizard output -> Avg.NLOC, AvgCCN, Avg.token, Fun Cnt, Warning cnt
+- final mapping:
+  - Maintainability Analysis = Available from lizard notebook output
+
+
+Test Prioritization
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Test Prioritization = Not available from lizard notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- lizard output -> highest observed CCN in warning section = 41
+- lizard output -> highest observed NLOC in warning section = 149
+- lizard output -> Total nloc = 52280
+- lizard output -> Fun Cnt = 5708
+- lizard output -> Warning cnt = 15
+
+
+Final classification result
+---------------------------
+- Control Flow Testing = N/A
+- Decision Coverage = N/A
+- Condition Coverage = N/A
+- Path Coverage = N/A
+- Maintainability Analysis = Available
+- Test Prioritization = N/A
+
+
+Short version
+-------------
+- Control Flow Testing -> not available
+- Decision Coverage -> not available
+- Condition Coverage -> not available
+- Path Coverage -> not available
+- Maintainability Analysis -> NLOC / CCN / token / PARAM / length / averages / warning count
+- Test Prioritization -> not available
+
+
+Not covered by lizard
+---------------------
+- Control Flow Testing -> not available from lizard notebook output
+- Decision Coverage -> not available from lizard notebook output
+- Condition Coverage -> not available from lizard notebook output
+- Path Coverage -> not available from lizard notebook output
+- Test Prioritization -> not available from lizard notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- lizard output -> NLOC, CCN, token, PARAM, length, location
+- lizard output -> Avg.NLOC, AvgCCN, Avg.token, Fun Cnt, Warning cnt, Fun Rt, nloc Rt

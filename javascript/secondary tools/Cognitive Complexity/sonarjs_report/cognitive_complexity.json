@@ -1,0 +1,149 @@
+{
+  "files": 114,
+  "diagnostics": 59,
+  "rule_counts": {
+    "sonarjs/cognitive-complexity": 59
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isAbaRouting.js",
+      "line": 8,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 6 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isAlpha.js",
+      "line": 4,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 6 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isAlphanumeric.js",
+      "line": 4,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 6 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isBase64.js",
+      "line": 9,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 11 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isCreditCard.js",
+      "line": 25,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 7 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isCurrency.js",
+      "line": 4,
+      "column": 10,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 19 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isDataURI.js",
+      "line": 9,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 12 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isDate.js",
+      "line": 24,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 32 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isEmail.js",
+      "line": 37,
+      "column": 10,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 6 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isEmail.js",
+      "line": 64,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 54 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isFQDN.js",
+      "line": 13,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 14 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isFQDN.js",
+      "line": 51,
+      "column": 29,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 7 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isFloat.js",
+      "line": 5,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 11 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isIBAN.js",
+      "line": 123,
+      "column": 10,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 9 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isIMEI.js",
+      "line": 8,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 10 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isIPRange.js",
+      "line": 8,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 9 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isISBN.js",
+      "line": 7,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 21 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isISIN.js",
+      "line": 12,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 29 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isISO6346.js",
+      "line": 9,
+      "column": 17,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 19 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isISO8601.js",
+      "line": 9,
+      "column": 27,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 12 to the 5 allowed."
+    }
+  ]
+}

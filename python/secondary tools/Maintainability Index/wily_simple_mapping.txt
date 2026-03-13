@@ -1,0 +1,91 @@
+wily notebook output to classification mapping
+=============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+wily runtime result
+```text
+Failed to setup archiver: 'Dirty repository, make sure you commit/stash files first'
+```
+
+Generated output used for this mapping
+--------------------------------------
+- runner stderr captured during `run_wily.py`
+
+Final classification
+--------------------
+1. Maintainability Assessment
+2. Code Quality Monitoring
+3. Code Review Assistance
+4. Refactoring Prioritization
+5. Risk Identification
+6. Technical Debt Detection
+7. Testability Evaluation
+
+Mapping
+-------
+
+Maintainability Assessment
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available; wily could not build target history due to dirty repository state.
+
+Code Quality Monitoring
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available; failure prevents metric generation.
+
+Code Review Assistance
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available.
+
+Refactoring Prioritization
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available.
+
+Risk Identification
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available.
+
+Technical Debt Detection
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available.
+
+Testability Evaluation
+- maps to:
+  - runtime error message
+- final mapping:
+  - Not available.
+
+Current result from your notebook output
+----------------------------------------
+- execution aborted before metrics could be produced because git reported a dirty workspace.
+
+Final classification result
+---------------------------
+- Maintainability Assessment = Not available
+- Code Quality Monitoring = Not available
+- Code Review Assistance = Not available
+- Refactoring Prioritization = Not available
+- Risk Identification = Not available
+- Technical Debt Detection = Not available
+- Testability Evaluation = Not available
+
+Parameters from output used for mapping
+---------------------------------------
+- stderr line from wily complaining about dirty repository
+
+Metric derivation
+-----------------
+- Because the tool never completed, we simply record the error message to explain why none of the classifications have data.

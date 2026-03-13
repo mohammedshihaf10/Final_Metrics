@@ -1,0 +1,1338 @@
+{
+  "covered_functions": 203,
+  "estimated_total_paths": 516,
+  "functions": [
+    {
+      "name": "TIXML_SNPRINTF",
+      "lineno": 2,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "TIXML_SNPRINTF",
+      "lineno": 58,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "TIXML_SNPRINTF",
+      "lineno": 65,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "TIXML_VSNPRINTF",
+      "lineno": 74,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "TIXML_VSCPRINTF",
+      "lineno": 92,
+      "estimated_paths": 3,
+      "covered": false
+    },
+    {
+      "name": "warning",
+      "lineno": 112,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "TIXML_VSCPRINTF",
+      "lineno": 115,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "StrPair",
+      "lineno": 176,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "TransferTo",
+      "lineno": 182,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "Reset",
+      "lineno": 207,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "SetStr",
+      "lineno": 218,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseText",
+      "lineno": 231,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "ParseName",
+      "lineno": 256,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "CollapseWhitespace",
+      "lineno": 276,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "GetStr",
+      "lineno": 305,
+      "estimated_paths": 21,
+      "covered": true
+    },
+    {
+      "name": "SetBoolSerialization",
+      "lineno": 413,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "ReadBOM",
+      "lineno": 423,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "ConvertUTF32ToUTF8",
+      "lineno": 441,
+      "estimated_paths": 9,
+      "covered": true
+    },
+    {
+      "name": "GetCharacterRef",
+      "lineno": 494,
+      "estimated_paths": 22,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 582,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 588,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 594,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 600,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "ToStr",
+      "lineno": 603,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 609,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 615,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToStr",
+      "lineno": 621,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ToInt",
+      "lineno": 627,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "ToUnsigned",
+      "lineno": 644,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "ToBool",
+      "lineno": 652,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "ToFloat",
+      "lineno": 678,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "ToDouble",
+      "lineno": 687,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "ToInt64",
+      "lineno": 696,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "ToUnsigned64",
+      "lineno": 716,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "Identify",
+      "lineno": 726,
+      "estimated_paths": 13,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 809,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "XMLNode",
+      "lineno": 822,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_document",
+      "lineno": 823,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_parent",
+      "lineno": 824,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_value",
+      "lineno": 825,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_parseLineNum",
+      "lineno": 826,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_firstChild",
+      "lineno": 827,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_prev",
+      "lineno": 828,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_userData",
+      "lineno": 829,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_memPool",
+      "lineno": 830,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLNode",
+      "lineno": 835,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "while",
+      "lineno": 850,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "while",
+      "lineno": 863,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "SetValue",
+      "lineno": 874,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetValue",
+      "lineno": 879,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "NextSibling",
+      "lineno": 894,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "DeleteChildren",
+      "lineno": 902,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "Unlink",
+      "lineno": 912,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "DeleteChild",
+      "lineno": 936,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "InsertEndChild",
+      "lineno": 949,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "InsertFirstChild",
+      "lineno": 979,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "InsertAfterChild",
+      "lineno": 1010,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1052,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1064,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1076,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1088,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1096,
+      "estimated_paths": 26,
+      "covered": true
+    },
+    {
+      "name": "DeleteNode",
+      "lineno": 1212,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1232,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1244,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1247,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1250,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1257,
+      "estimated_paths": 8,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1286,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLComment",
+      "lineno": 1312,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLComment",
+      "lineno": 1317,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1322,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1335,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLDeclaration",
+      "lineno": 1360,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLDeclaration",
+      "lineno": 1365,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1371,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1384,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLUnknown",
+      "lineno": 1409,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLUnknown",
+      "lineno": 1414,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1419,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1432,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 1466,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "SetName",
+      "lineno": 1494,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1502,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1511,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1520,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1529,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1538,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1547,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1556,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1563,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1569,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1577,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1585,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1592,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1600,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1607,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetAttribute",
+      "lineno": 1614,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLElement",
+      "lineno": 1623,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_closingType",
+      "lineno": 1624,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_rootAttribute",
+      "lineno": 1625,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLElement",
+      "lineno": 1630,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1643,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1654,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1657,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "while",
+      "lineno": 1716,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1724,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1731,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1742,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1750,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1758,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1765,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1772,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1780,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetText",
+      "lineno": 1788,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1798,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1811,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1824,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1837,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1850,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1863,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 1876,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "FindOrCreateAttribute",
+      "lineno": 1936,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "DeleteAttribute",
+      "lineno": 1964,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "ParseAttributes",
+      "lineno": 1983,
+      "estimated_paths": 12,
+      "covered": true
+    },
+    {
+      "name": "DeleteAttribute",
+      "lineno": 2042,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "CreateAttribute",
+      "lineno": 2052,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "InsertNewChildElement",
+      "lineno": 2063,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "InsertNewComment",
+      "lineno": 2069,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "InsertNewText",
+      "lineno": 2075,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "InsertNewDeclaration",
+      "lineno": 2081,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "InsertNewUnknown",
+      "lineno": 2087,
+      "estimated_paths": 2,
+      "covered": false
+    },
+    {
+      "name": "ParseDeep",
+      "lineno": 2099,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 2130,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "Next",
+      "lineno": 2133,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 2145,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 2170,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "XMLDocument",
+      "lineno": 2207,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLNode",
+      "lineno": 2208,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "_writeBOM",
+      "lineno": 2209,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_processEntities",
+      "lineno": 2210,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_errorID",
+      "lineno": 2211,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_whitespaceMode",
+      "lineno": 2212,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_errorStr",
+      "lineno": 2213,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_errorLineNum",
+      "lineno": 2214,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_charBuffer",
+      "lineno": 2215,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_parseCurLineNum",
+      "lineno": 2216,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_parsingDepth",
+      "lineno": 2217,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_unlinked",
+      "lineno": 2218,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_elementPool",
+      "lineno": 2219,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_attributePool",
+      "lineno": 2220,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_textPool",
+      "lineno": 2221,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_commentPool",
+      "lineno": 2222,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLDocument",
+      "lineno": 2229,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "MarkInUse",
+      "lineno": 2235,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "Clear",
+      "lineno": 2248,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 2285,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "NextSibling",
+      "lineno": 2290,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "NewElement",
+      "lineno": 2295,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "NewComment",
+      "lineno": 2303,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "NewText",
+      "lineno": 2311,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "NewDeclaration",
+      "lineno": 2319,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "NewUnknown",
+      "lineno": 2327,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "callfopen",
+      "lineno": 2334,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "DeleteNode",
+      "lineno": 2350,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "LoadFile",
+      "lineno": 2370,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "LoadFile",
+      "lineno": 2389,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "SaveFile",
+      "lineno": 2443,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "SaveFile",
+      "lineno": 2462,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "Parse",
+      "lineno": 2473,
+      "estimated_paths": 6,
+      "covered": true
+    },
+    {
+      "name": "if",
+      "lineno": 2506,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "ClearError",
+      "lineno": 2516,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "SetError",
+      "lineno": 2523,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "ErrorIDToName",
+      "lineno": 2552,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "Parse",
+      "lineno": 2576,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PushDepth",
+      "lineno": 2592,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PopDepth",
+      "lineno": 2600,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "XMLPrinter",
+      "lineno": 2606,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_elementJustOpened",
+      "lineno": 2607,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_stack",
+      "lineno": 2608,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_firstElement",
+      "lineno": 2609,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_fp",
+      "lineno": 2610,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_depth",
+      "lineno": 2611,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_textDepth",
+      "lineno": 2612,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_processEntities",
+      "lineno": 2613,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_compactMode",
+      "lineno": 2614,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "_buffer",
+      "lineno": 2615,
+      "estimated_paths": 5,
+      "covered": true
+    },
+    {
+      "name": "Print",
+      "lineno": 2636,
+      "estimated_paths": 3,
+      "covered": false
+    },
+    {
+      "name": "Write",
+      "lineno": 2658,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "Putc",
+      "lineno": 2671,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PrintSpace",
+      "lineno": 2684,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PrintString",
+      "lineno": 2692,
+      "estimated_paths": 18,
+      "covered": true
+    },
+    {
+      "name": "PushHeader",
+      "lineno": 2747,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "PrepareForNewNode",
+      "lineno": 2758,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "OpenElement",
+      "lineno": 2776,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2789,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2800,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2808,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2816,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2824,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2832,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushAttribute",
+      "lineno": 2840,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "CloseElement",
+      "lineno": 2848,
+      "estimated_paths": 7,
+      "covered": true
+    },
+    {
+      "name": "SealElementIfJustOpened",
+      "lineno": 2876,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2886,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2902,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2910,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2918,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2926,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2934,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushText",
+      "lineno": 2942,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "PushText",
+      "lineno": 2950,
+      "estimated_paths": 1,
+      "covered": false
+    },
+    {
+      "name": "PushComment",
+      "lineno": 2958,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "PushDeclaration",
+      "lineno": 2968,
+      "estimated_paths": 3,
+      "covered": true
+    },
+    {
+      "name": "PushUnknown",
+      "lineno": 2978,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "VisitEnter",
+      "lineno": 2988,
+      "estimated_paths": 2,
+      "covered": true
+    },
+    {
+      "name": "VisitEnter",
+      "lineno": 2998,
+      "estimated_paths": 4,
+      "covered": true
+    },
+    {
+      "name": "VisitExit",
+      "lineno": 3014,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "Visit",
+      "lineno": 3021,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "Visit",
+      "lineno": 3028,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "Visit",
+      "lineno": 3034,
+      "estimated_paths": 1,
+      "covered": true
+    },
+    {
+      "name": "Visit",
+      "lineno": 3041,
+      "estimated_paths": 1,
+      "covered": true
+    }
+  ]
+}

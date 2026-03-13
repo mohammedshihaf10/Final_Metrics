@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total_commits": 326,
+    "total_files_touched": 144,
+    "total_file_modifications": 872
+  },
+  "top_files": [
+    {
+      "path": "src\\GuardClauses\\GuardClauses.csproj",
+      "commit_count": 66,
+      "added_lines": 215,
+      "deleted_lines": 171,
+      "total_churn": 386,
+      "last_commit": "d62a880efdeceb9b4de7f54235c824febf1b4536"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardClauses.UnitTests.csproj",
+      "commit_count": 63,
+      "added_lines": 104,
+      "deleted_lines": 95,
+      "total_churn": 199,
+      "last_commit": "9ee058e0f54478d48b326397805c0fb49131a03c"
+    },
+    {
+      "path": "README.md",
+      "commit_count": 45,
+      "added_lines": 232,
+      "deleted_lines": 105,
+      "total_churn": 337,
+      "last_commit": "5d36b1b120aee120c882fcc6ceead23aab48cedb"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardClauseExtensions.cs",
+      "commit_count": 38,
+      "added_lines": 1274,
+      "deleted_lines": 1268,
+      "total_churn": 2542,
+      "last_commit": "54b8c2e37e99efaaead0304477fe3484537d5f2d"
+    },
+    {
+      "path": ".github\\workflows\\build.yml",
+      "commit_count": 29,
+      "added_lines": 104,
+      "deleted_lines": 39,
+      "total_churn": 143,
+      "last_commit": "d337cbef84b89281faa83828c91088e7780eda7f"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "commit_count": 17,
+      "added_lines": 597,
+      "deleted_lines": 296,
+      "total_churn": 893,
+      "last_commit": "08d3340051d63b76f6de0e4d4c7f3fb69645e009"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "commit_count": 14,
+      "added_lines": 636,
+      "deleted_lines": 383,
+      "total_churn": 1019,
+      "last_commit": "08d3340051d63b76f6de0e4d4c7f3fb69645e009"
+    },
+    {
+      "path": "src\\GuardClauses\\Guard.cs",
+      "commit_count": 14,
+      "added_lines": 146,
+      "deleted_lines": 124,
+      "total_churn": 270,
+      "last_commit": "6afb7d84c4e0fb82817d44360646d4771c94a7f2"
+    },
+    {
+      "path": "test\\GuardClauses.UnitTests\\GuardAgainstOutOfRangeForInvalidInput.cs",
+      "commit_count": 12,
+      "added_lines": 413,
+      "deleted_lines": 227,
+      "total_churn": 640,
+      "last_commit": "08d3340051d63b76f6de0e4d4c7f3fb69645e009"
+    },
+    {
+      "path": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "commit_count": 12,
+      "added_lines": 195,
+      "deleted_lines": 121,
+      "total_churn": 316,
+      "last_commit": "08d3340051d63b76f6de0e4d4c7f3fb69645e009"
+    }
+  ]
+}

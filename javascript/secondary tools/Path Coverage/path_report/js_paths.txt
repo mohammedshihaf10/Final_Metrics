@@ -1,0 +1,22 @@
+node:fs:1583
+  const result = binding.readdir(
+                         ^
+
+Error: ENOENT: no such file or directory, scandir 'D:\Projects\sample repo\javascript\secondary tools\validator.js\src'
+[90m    at Object.readdirSync (node:fs:1583:26)[39m
+    at walkFiles [90m(D:\Projects\sample repo\javascript\secondary tools\Path Coverage\[39mtools\js_paths\analyze_paths.js:11:26[90m)[39m
+    at Object.<anonymous> [90m(D:\Projects\sample repo\javascript\secondary tools\Path Coverage\[39mtools\js_paths\analyze_paths.js:22:15[90m)[39m
+[90m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m
+[90m    at Object..js (node:internal/modules/cjs/loader:1839:10)[39m
+[90m    at Module.load (node:internal/modules/cjs/loader:1441:32)[39m
+[90m    at Function._load (node:internal/modules/cjs/loader:1263:12)[39m
+[90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+[90m    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)[39m
+[90m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)[39m {
+  errno: [33m-4058[39m,
+  code: [32m'ENOENT'[39m,
+  syscall: [32m'scandir'[39m,
+  path: [32m'D:\\Projects\\sample repo\\javascript\\secondary tools\\validator.js\\src'[39m
+}
+
+Node.js v22.21.0

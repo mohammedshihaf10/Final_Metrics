@@ -1,0 +1,91 @@
+coverage.py + ast paths notebook output to classification mapping
+==============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+path coverage report summary
+```json
+{
+  "covered_functions": 3,
+  "estimated_total_paths": 3,
+  "functions": [
+    {"name": "add_arrays", "estimated_paths": 1, "covered": true},
+    {"name": "load_datafile", "estimated_paths": 1, "covered": true},
+    {"name": "unused_fn", "estimated_paths": 1, "covered": true}
+  ]
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Path Coverage\path_coverage_report.json`
+
+Final classification
+--------------------
+1. Path Detection Test
+2. Path Execution Tracking
+3. Complete Coverage Path Verification
+4. Partial Path Coverage Detection
+5. Nested Condition Validation
+
+Mapping
+-------
+
+Path Detection Test
+- maps to:
+  - `estimated_total_paths`
+  - `covered_functions`
+- final mapping:
+  - Available because the tool enumerated 3 estimated paths and all 3 functions are marked covered.
+
+Path Execution Tracking
+- maps to:
+  - `functions[].covered`
+- final mapping:
+  - Available; each function reports `covered=true`.
+
+Complete Coverage Path Verification
+- maps to:
+  - `covered_functions`
+  - `estimated_total_paths`
+- final mapping:
+  - Available because the coverage matches the estimated total (3/3).
+
+Partial Path Coverage Detection
+- maps to:
+  - none (no partial coverage in this run)
+- final mapping:
+  - Available but trivial; the tool would flag partial coverage if `covered` was false for any function.
+
+Nested Condition Validation
+- maps to:
+  - `estimated_total_paths`
+  - `functions[].estimated_paths`
+- final mapping:
+  - Partial; every function lists exactly one path, so nested conditions are implied but not expanded.
+
+Current result from your notebook output
+----------------------------------------
+- functions covered: 3
+- estimated total paths: 3
+- `add_arrays`, `load_datafile`, `unused_fn` each report `covered=true`
+
+Final classification result
+---------------------------
+- Path Detection Test = Available
+- Path Execution Tracking = Available
+- Complete Coverage Path Verification = Available
+- Partial Path Coverage Detection = Available
+- Nested Condition Validation = Partial
+
+Parameters from output used for mapping
+---------------------------------------
+- `covered_functions`, `estimated_total_paths`
+- `functions[].name`, `functions[].estimated_paths`, `functions[].covered`
+
+Metric derivation
+-----------------
+- Path coverage completeness = covered_functions / estimated_total_paths (3/3 = 100%).
+- Each `functions[].covered` flag is boolean, so any false value would lower the detection result.
+- Nested condition validation would read `functions[].estimated_paths` to see if any function claims more than one path; here all are 1, so nested condition awareness remains partial.

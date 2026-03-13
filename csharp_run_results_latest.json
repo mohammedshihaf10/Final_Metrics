@@ -1,0 +1,182 @@
+[
+  {
+    "notebook": "C#\\All Definition Coverage\\all_definition_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.17,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\All Definition Coverage\\all_definition_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1895 bytes to C#\\All Definition Coverage\\all_definition_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\All Uses Coverage\\all_uses_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.1,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\All Uses Coverage\\all_uses_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1877 bytes to C#\\All Uses Coverage\\all_uses_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Branch Coverage\\coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 10.96,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Branch Coverage\\coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 3829 bytes to C#\\Branch Coverage\\coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Code Churn\\pydriller_notebook.ipynb",
+    "code": 0,
+    "seconds": 9.45,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Code Churn\\pydriller_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 6340 bytes to C#\\Code Churn\\pydriller_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Code Duplication\\jscpd_notebook.ipynb",
+    "code": 0,
+    "seconds": 9.42,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Code Duplication\\jscpd_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1943 bytes to C#\\Code Duplication\\jscpd_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Cognitive Complexity\\clang_tidy_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.09,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Cognitive Complexity\\clang_tidy_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1572 bytes to C#\\Cognitive Complexity\\clang_tidy_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Coverage Delta\\coverage_delta_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.16,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Coverage Delta\\coverage_delta_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2920 bytes to C#\\Coverage Delta\\coverage_delta_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Cyclomatic Complexity\\lizard_notebook.ipynb",
+    "code": 0,
+    "seconds": 6.42,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Cyclomatic Complexity\\lizard_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 4322 bytes to C#\\Cyclomatic Complexity\\lizard_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Dependency Risk (SCA)\\cvebin_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.72,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Dependency Risk (SCA)\\cvebin_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2348 bytes to C#\\Dependency Risk (SCA)\\cvebin_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Lint Rule Violation\\cppcheck_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.37,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Lint Rule Violation\\cppcheck_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2065 bytes to C#\\Lint Rule Violation\\cppcheck_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Maintainability Index\\lizard_notebook.ipynb",
+    "code": 0,
+    "seconds": 6.93,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Maintainability Index\\lizard_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 4416 bytes to C#\\Maintainability Index\\lizard_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Mutation Score\\universalmutator_notebook.ipynb",
+    "code": 0,
+    "seconds": 9.33,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Mutation Score\\universalmutator_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1827 bytes to C#\\Mutation Score\\universalmutator_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Path Coverage\\path_coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 8.46,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Path Coverage\\path_coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\nAssertion failed: Connection reset by peer [10054] (C:\\Users\\runneradmin\\AppData\\Local\\Temp\\tmpm74nglni\\build\\_deps\\bundled_libzmq-src\\src\\signaler.cpp:345)\n[NbConvertApp] Writing 1876 bytes to C#\\Path Coverage\\path_coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\All Definition Coverage\\all_definition_notebook.ipynb",
+    "code": 0,
+    "seconds": 8.38,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\All Definition Coverage\\all_definition_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 14094 bytes to C#\\secondary tools\\All Definition Coverage\\all_definition_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\All Uses Coverage\\all_uses_notebook.ipynb",
+    "code": 0,
+    "seconds": 8.39,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\All Uses Coverage\\all_uses_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 8594 bytes to C#\\secondary tools\\All Uses Coverage\\all_uses_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Branch Coverage\\coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 6.2,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Branch Coverage\\coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 4040 bytes to C#\\secondary tools\\Branch Coverage\\coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Code Churn\\pydriller_notebook.ipynb",
+    "code": 0,
+    "seconds": 7.16,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Code Churn\\pydriller_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 8426 bytes to C#\\secondary tools\\Code Churn\\pydriller_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Code Duplication\\jscpd_notebook.ipynb",
+    "code": 0,
+    "seconds": 7.84,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Code Duplication\\jscpd_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 61919 bytes to C#\\secondary tools\\Code Duplication\\jscpd_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Cognitive Complexity\\clang_tidy_notebook.ipynb",
+    "code": 0,
+    "seconds": 8.39,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Cognitive Complexity\\clang_tidy_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 7316 bytes to C#\\secondary tools\\Cognitive Complexity\\clang_tidy_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Coverage Delta\\coverage_delta_notebook.ipynb",
+    "code": 0,
+    "seconds": 6.22,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Coverage Delta\\coverage_delta_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 5640 bytes to C#\\secondary tools\\Coverage Delta\\coverage_delta_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Cyclomatic Complexity\\lizard_notebook.ipynb",
+    "code": 0,
+    "seconds": 7.03,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Cyclomatic Complexity\\lizard_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 118117 bytes to C#\\secondary tools\\Cyclomatic Complexity\\lizard_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Dependency Risk (SCA)\\cvebin_notebook.ipynb",
+    "code": 0,
+    "seconds": 10.36,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Dependency Risk (SCA)\\cvebin_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 11021 bytes to C#\\secondary tools\\Dependency Risk (SCA)\\cvebin_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Lint Rule Violation\\cppcheck_notebook.ipynb",
+    "code": 0,
+    "seconds": 11.69,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Lint Rule Violation\\cppcheck_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2080 bytes to C#\\secondary tools\\Lint Rule Violation\\cppcheck_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Maintainability Index\\lizard_notebook.ipynb",
+    "code": 0,
+    "seconds": 7.43,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Maintainability Index\\lizard_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 116941 bytes to C#\\secondary tools\\Maintainability Index\\lizard_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Mutation Score\\universalmutator_notebook.ipynb",
+    "code": 0,
+    "seconds": 56.81,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Mutation Score\\universalmutator_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 1838 bytes to C#\\secondary tools\\Mutation Score\\universalmutator_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Path Coverage\\path_coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.19,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Path Coverage\\path_coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 3006 bytes to C#\\secondary tools\\Path Coverage\\path_coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Statement Coverage\\coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 9.41,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Statement Coverage\\coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 4181 bytes to C#\\secondary tools\\Statement Coverage\\coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\secondary tools\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb",
+    "code": 0,
+    "seconds": 13.43,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\secondary tools\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2775 bytes to C#\\secondary tools\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Statement Coverage\\coverage_notebook.ipynb",
+    "code": 0,
+    "seconds": 10.59,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Statement Coverage\\coverage_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 3868 bytes to C#\\Statement Coverage\\coverage_notebook.ipynb\n"
+  },
+  {
+    "notebook": "C#\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb",
+    "code": 0,
+    "seconds": 5.27,
+    "tail": "WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\n[NbConvertApp] Converting notebook C#\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb to notebook\nWARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nProactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n[NbConvertApp] Writing 2730 bytes to C#\\Static Vulnerabilities (SAST)\\cppcheck_notebook.ipynb\n"
+  }
+]

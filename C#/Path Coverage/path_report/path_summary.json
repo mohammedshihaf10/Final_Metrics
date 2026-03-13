@@ -1,0 +1,10 @@
+{
+  "top_level_functions": 0,
+  "method_count": 0,
+  "sample_call_paths": [],
+  "branch_summary": {
+    "branch_coverage": 0.0,
+    "num_branch_points": 0,
+    "visited_branch_points": 0
+  }
+}

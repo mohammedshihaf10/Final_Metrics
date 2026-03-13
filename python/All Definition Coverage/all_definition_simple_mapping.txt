@@ -1,0 +1,153 @@
+﻿coverage.py + beniget notebook output to classification mapping
+===============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all_definition_report.json relevant raw data
+```json
+{
+  "file": "D:\\Projects\\sample repo\\Cyclomatic Complexity\\github-actions-cicd-example\\actionscicd\\somecode.py",
+  "covered_lines": [4, 5, 6, 9, 12, 15, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 32],
+  "missing_lines": [35],
+  "definitions_total": 9,
+  "definitions_covered": 9,
+  "definitions_with_covered_use": 9,
+  "definition_use_pairs": [
+    {"name": "arr1", "def_line": 9, "use_line": 12, "use_kind": "c-use", "covered_pair": true},
+    {"name": "arr2", "def_line": 9, "use_line": 12, "use_kind": "c-use", "covered_pair": true},
+    {"name": "filename", "def_line": 15, "use_line": 21, "use_kind": "c-use", "covered_pair": true},
+    {"name": "file", "def_line": 21, "use_line": 22, "use_kind": "p-use", "covered_pair": true},
+    {"name": "idx", "def_line": 22, "use_line": 23, "use_kind": "p-use", "covered_pair": true},
+    {"name": "line", "def_line": 22, "use_line": 25, "use_kind": "c-use", "covered_pair": true}
+  ],
+  "uncovered_definitions": []
+}
+```
+
+This file shows which metrics from the output of
+all_definition_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_definition_report.json
+
+
+Final classification
+--------------------
+1. Variable Definition Detection
+2. Coverage Measurement
+3. Reporting Validation
+4. Definition-Use Mapping
+5. Uncovered Definition Detection
+6. Edge Case Handling
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\python\All Definition Coverage\all_definition_report.json
+
+
+Mapping
+-------
+
+Variable Definition Detection
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definitions_total
+  - all_definition_report.json -> definitions[].name
+  - all_definition_report.json -> definitions[].lineno
+- final mapping:
+  - Variable Definition Detection = Available from coverage.py + beniget notebook output
+
+
+Coverage Measurement
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definitions_covered
+  - all_definition_report.json -> definitions_with_covered_use
+  - all_definition_report.json -> covered_lines
+- final mapping:
+  - Coverage Measurement = Available from coverage.py + beniget notebook output
+
+
+Reporting Validation
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definition_use_pairs
+  - all_definition_report.json -> uncovered_definitions
+- final mapping:
+  - Reporting Validation = Available from coverage.py + beniget notebook output
+
+
+Definition-Use Mapping
+- maps to these notebook output metrics:
+  - all_definition_report.json -> definition_use_pairs[].def_line
+  - all_definition_report.json -> definition_use_pairs[].use_line
+  - all_definition_report.json -> definition_use_pairs[].use_kind
+- final mapping:
+  - Definition-Use Mapping = Available from coverage.py + beniget notebook output
+
+
+Uncovered Definition Detection
+- maps to these notebook output metrics:
+  - all_definition_report.json -> uncovered_definitions
+  - all_definition_report.json -> missing_lines
+- final mapping:
+  - Uncovered Definition Detection = Available from coverage.py + beniget notebook output
+
+
+Edge Case Handling
+- maps to these notebook output metrics:
+  - all_definition_report.json -> missing_lines
+  - all_definition_report.json -> uncovered_definitions
+- final mapping:
+  - Edge Case Handling = Available from coverage.py + beniget notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- all_definition_report.json -> definitions_total = 9
+- all_definition_report.json -> definitions_covered = 9
+- all_definition_report.json -> definitions_with_covered_use = 9
+- all_definition_report.json -> uncovered_definitions = []
+- all_definition_report.json -> missing_lines = [35]
+
+
+Final classification result
+---------------------------
+- Variable Definition Detection = Available
+- Coverage Measurement = Available
+- Reporting Validation = Available
+- Definition-Use Mapping = Available
+- Uncovered Definition Detection = Available
+- Edge Case Handling = Available
+
+
+Short version
+-------------
+- Variable Definition Detection -> definitions_total / definitions list
+- Coverage Measurement -> definitions_covered / definitions_with_covered_use
+- Reporting Validation -> definition_use_pairs / uncovered_definitions
+- Definition-Use Mapping -> def_line / use_line / use_kind
+- Uncovered Definition Detection -> uncovered_definitions / missing_lines
+- Edge Case Handling -> missing_lines / uncovered_definitions
+
+
+Not covered by coverage.py + beniget
+------------------------------------
+- Cross-function definition-use mapping -> not observed in this sample output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- all_definition_report.json -> covered_lines, missing_lines
+- all_definition_report.json -> definitions_total, definitions_covered, definitions_with_covered_use
+- all_definition_report.json -> definitions[].name, definitions[].lineno, definitions[].scope, definitions[].covered
+- all_definition_report.json -> definition_use_pairs[].def_line, definition_use_pairs[].use_line, definition_use_pairs[].use_kind, definition_use_pairs[].covered_pair
+- all_definition_report.json -> uncovered_definitions
+
+Metric derivation
+-----------------
+- definition coverage percent = (definitions_covered / definitions_total) × 100.
+- definition-with-use coverage ratio = (definitions_with_covered_use / definitions_total) × 100 and shows how many definitions are followed by an executed use.
+- uncovered definitions count is the length of `uncovered_definitions`, and missing or uncovered lines (e.g., `[35]`) highlight where the definitions lack runtime coverage.
+
+

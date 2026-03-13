@@ -1,0 +1,22 @@
+{
+  "passed_tests": 3575,
+  "test_files": 323,
+  "branches": {
+    "total": 5433,
+    "covered": 2802,
+    "skipped": 0,
+    "pct": 51.57
+  },
+  "lines": {
+    "total": 7715,
+    "covered": 5652,
+    "skipped": 0,
+    "pct": 73.25
+  },
+  "statements": {
+    "total": 8536,
+    "covered": 6173,
+    "skipped": 0,
+    "pct": 72.31
+  }
+}

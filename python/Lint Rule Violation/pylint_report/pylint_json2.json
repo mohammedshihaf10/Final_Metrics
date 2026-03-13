@@ -1,0 +1,46 @@
+{
+    "messages": [
+        {
+            "type": "fatal",
+            "symbol": "fatal",
+            "message": "No module named actionscicd",
+            "messageId": "F0001",
+            "confidence": "UNDEFINED",
+            "module": "actionscicd",
+            "obj": "",
+            "line": 1,
+            "column": 0,
+            "endLine": null,
+            "endColumn": null,
+            "path": "actionscicd",
+            "absolutePath": "actionscicd"
+        },
+        {
+            "type": "fatal",
+            "symbol": "fatal",
+            "message": "No module named tests",
+            "messageId": "F0001",
+            "confidence": "UNDEFINED",
+            "module": "tests",
+            "obj": "",
+            "line": 1,
+            "column": 0,
+            "endLine": null,
+            "endColumn": null,
+            "path": "tests",
+            "absolutePath": "tests"
+        }
+    ],
+    "statistics": {
+        "messageTypeCount": {
+            "fatal": 2,
+            "error": 0,
+            "warning": 0,
+            "refactor": 0,
+            "convention": 0,
+            "info": 0
+        },
+        "modulesLinted": 4,
+        "score": 0
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "secondary-jscpd",
+  "entrypoint": [
+    "node_modules/.bin/jscpd"
+  ],
+  "kind": "secondary",
+  "language": "csharp"
+}

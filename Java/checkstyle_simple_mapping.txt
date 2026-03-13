@@ -1,0 +1,134 @@
+checkstyle notebook output to classification mapping
+===================================================
+
+Representative raw data from notebook output
+--------------------------------------------
+
+checkstyle text output
+```text
+[ERROR] src/main/java/com/example/Calculator.java:3:5: Missing a Javadoc comment. [MissingJavadocMethod]
+[WARN] src/main/java/com/example/Calculator.java:26: Line is longer than 100 characters. [LineLength]
+```
+
+This file shows which metrics from the output of
+checkstyle_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- Checkstyle text report output
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+Notebook output files used
+--------------------------
+- D:\Projects\Java\raw_outputs\checkstyle_raw.txt
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - Checkstyle text output -> rule name
+  - Checkstyle text output -> file and line
+- final mapping:
+  - Rule Detection Test = Presence of any Checkstyle violation
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - Checkstyle text output -> repeated rule entries
+- final mapping:
+  - Multiple Violations Detection = Count of violations across files and rules
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - Checkstyle text output -> rules triggered by configured checks
+- final mapping:
+  - Configuration File Handling = Validation depends on the active Checkstyle configuration
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - Checkstyle text output -> full rule report
+- final mapping:
+  - CI/CD Integration Validation = Notebook output can be consumed as a CI lint report
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - Checkstyle text output -> severity label
+- final mapping:
+  - Rule Severity Classification = Severity is taken directly from Checkstyle output
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - Checkstyle text output -> custom rule name, if configured
+- final mapping:
+  - Custom Rule Validation = Available when custom Checkstyle rules are enabled
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Unused Variable Detection = Not directly available from the current notebook configuration
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - Checkstyle text output -> naming rule violations
+- final mapping:
+  - Naming Convention Validation = Rule-based naming violations from notebook output
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - Checkstyle text output -> style rule violations
+- final mapping:
+  - Code Style Rule Validation = Style findings from notebook output
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - Checkstyle text output -> complexity rule findings, if enabled
+- final mapping:
+  - Complexity Rule Detection = Available only when complexity checks are enabled
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - False Positive Prevention = Not directly measurable from raw Checkstyle output alone
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - Checkstyle text output -> file, line, message, severity
+- final mapping:
+  - Violation Reporting Validation = Complete violation record from notebook output
+
+Current result from your notebook output
+----------------------------------------
+- Available after running `checkstyle_notebook.ipynb`
+
+Final classification result
+---------------------------
+- All classifications above = Pending notebook execution
+
+Short version
+-------------
+- Checkstyle -> rule names, severity, file, line, message
+
+Not covered by Checkstyle
+-------------------------
+- Branch Coverage -> not available from Checkstyle notebook output
+- Mutation Score -> not available from Checkstyle notebook output
+
+Parameters from output used for mapping
+---------------------------------------
+- Checkstyle text output -> severity, rule name, file, line, message

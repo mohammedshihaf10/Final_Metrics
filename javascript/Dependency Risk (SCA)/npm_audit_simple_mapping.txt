@@ -1,0 +1,160 @@
+npm audit output to classification mapping
+=========================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dependency risk summary output
+```json
+{
+  "audit_returncode": 1,
+  "tree_returncode": 1,
+  "top_level_dependencies": 17,
+  "transitive_dependencies": 1170,
+  "vulnerability_summary": {
+    "info": 0,
+    "low": 5,
+    "moderate": 5,
+    "high": 8,
+    "critical": 0,
+    "total": 18
+  }
+}
+```
+
+This file shows which metrics from the output of
+npm audit runner map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- npm_audit.json
+- npm_ls.json
+- dependency_risk.json
+
+
+Final classification
+--------------------
+1. Vulnerability dependency detection
+2. Outdated dependency detection
+3. Transitive dependency analysis
+4. License compliance testing
+5. Supply chain security analysis
+6. Dependency health monitoring
+7. Risk Prioritization
+8. Continuous dependency monitoring
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\Dependency Risk (SCA)\npm_audit_report\npm_audit.json
+- D:\Projects\sample repo\javascript\Dependency Risk (SCA)\npm_audit_report\npm_ls.json
+- D:\Projects\sample repo\javascript\Dependency Risk (SCA)\npm_audit_report\dependency_risk.json
+
+
+Mapping
+-------
+
+Vulnerability dependency detection
+- maps to these notebook output metrics:
+  - dependency_risk.json -> vulnerability_summary
+  - npm_audit.json -> vulnerabilities and metadata
+- final mapping:
+  - Vulnerability dependency detection = Available from npm audit output
+
+
+Outdated dependency detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Outdated dependency detection = Not available from npm audit output
+
+
+Transitive dependency analysis
+- maps to these notebook output metrics:
+  - dependency_risk.json -> transitive_dependencies
+  - npm_ls.json -> nested dependency graph
+- final mapping:
+  - Transitive dependency analysis = Available from npm audit output
+
+
+License compliance testing
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - License compliance testing = Not available from npm audit output
+
+
+Supply chain security analysis
+- maps to these notebook output metrics:
+  - dependency_risk.json -> top_level_dependencies, transitive_dependencies, vulnerability_summary
+- final mapping:
+  - Supply chain security analysis = Available from npm audit output
+
+
+Dependency health monitoring
+- maps to these notebook output metrics:
+  - dependency_risk.json -> top_level_dependencies, transitive_dependencies, vulnerability_summary
+- final mapping:
+  - Dependency health monitoring = Available from npm audit output
+
+
+Risk Prioritization
+- maps to these notebook output metrics:
+  - dependency_risk.json -> vulnerability_summary.low, vulnerability_summary.moderate, vulnerability_summary.high
+- final mapping:
+  - Risk Prioritization = Available from npm audit output
+
+
+Continuous dependency monitoring
+- maps to these notebook output metrics:
+  - npm_audit.json -> machine-readable audit output
+  - npm_ls.json -> machine-readable dependency tree
+- final mapping:
+  - Continuous dependency monitoring = Available from npm audit output
+
+
+Current result from your notebook output
+----------------------------------------
+- dependency_risk.json -> top_level_dependencies = 17
+- dependency_risk.json -> transitive_dependencies = 1170
+- dependency_risk.json -> vulnerability_summary.total = 18
+- dependency_risk.json -> vulnerability_summary.high = 8
+- dependency_risk.json -> vulnerability_summary.moderate = 5
+- dependency_risk.json -> vulnerability_summary.low = 5
+
+
+Final classification result
+---------------------------
+- Vulnerability dependency detection = Available
+- Outdated dependency detection = N/A
+- Transitive dependency analysis = Available
+- License compliance testing = N/A
+- Supply chain security analysis = Available
+- Dependency health monitoring = Available
+- Risk Prioritization = Available
+- Continuous dependency monitoring = Available
+
+
+Short version
+-------------
+- Vulnerability dependency detection -> vulnerability summary
+- Outdated dependency detection -> not available
+- Transitive dependency analysis -> dependency tree and transitive count
+- License compliance testing -> not available
+- Supply chain security analysis -> dependency counts and vulnerabilities
+- Dependency health monitoring -> repeatable audit and tree output
+- Risk Prioritization -> low / moderate / high counts
+- Continuous dependency monitoring -> JSON audit and tree output
+
+
+Not covered by npm audit
+------------------------
+- Outdated dependency detection -> not available from current output
+- License compliance testing -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- dependency_risk.json -> audit_returncode, tree_returncode, top_level_dependencies, transitive_dependencies, vulnerability_summary
+- npm_audit.json -> vulnerabilities, metadata
+- npm_ls.json -> dependencies, nested dependency graph

@@ -1,0 +1,5 @@
+{
+  "name": "custom-js-path-analyzer",
+  "language": "javascript",
+  "purpose": "path and call graph analysis"
+}

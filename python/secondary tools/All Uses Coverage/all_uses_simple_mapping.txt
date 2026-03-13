@@ -1,0 +1,81 @@
+coverage.py + symtable notebook output to classification mapping
+==============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all uses report summary
+```json
+{
+  "definition_use_pairs_total": 9,
+  "covered_definition_use_pairs": 9,
+  "c_use_pairs": 9,
+  "p_use_pairs": 0,
+  "uncovered_definition_use_pairs": []
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\All Uses Coverage\all_uses_report.json`
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Computational use detection (c-use)
+3. Predicate use detection (p-use)
+4. Multiple definitions handling
+
+Mapping
+-------
+
+Variable definition detection
+- maps to these notebook output metrics:
+  - `definition_use_pairs_total`
+- final mapping:
+  - Variable definition detection = Available because every definition was enumerated and counted.
+
+Computational use detection (c-use)
+- maps to these metrics:
+  - `c_use_pairs`
+- final mapping:
+  - Computational use detection = Available because the workspace executed 9 c-use pairs.
+
+Predicate use detection (p-use)
+- maps to these metrics:
+  - `p_use_pairs`
+- final mapping:
+  - Predicate use detection = Not observed because `p_use_pairs` is zero.
+
+Multiple definitions handling
+- maps to these metrics:
+  - `definition_use_pairs_total`
+  - `uncovered_definition_use_pairs`
+- final mapping:
+  - Multiple definitions handling = Partial; the report lists exactly one use per definition so there is no evidence of multiple distinct use sites.
+
+Current result from your notebook output
+----------------------------------------
+- covered definition-use pairs = 9
+- covered percentage = 100%
+- c-use pairs = 9
+- predicate uses = 0
+- uncovered definition-use pairs list is empty
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Computational use detection (c-use) = Available
+- Predicate use detection (p-use) = Not observed
+- Multiple definitions handling = Partial
+
+Parameters from output used for mapping
+---------------------------------------
+- `definition_use_pairs_total`, `covered_definition_use_pairs`
+- `c_use_pairs`, `p_use_pairs`, `uncovered_definition_use_pairs`
+
+Metric derivation
+-----------------
+- Definition-use coverage percent = (covered_definition_use_pairs / definition_use_pairs_total) × 100 (100% here), which grounds the coverage validation classifications.
+- c-use share = c_use_pairs / definition_use_pairs_total (100%) and predicate share = p_use_pairs / definition_use_pairs_total (0%), so predicate coverage is explicitly missing.
+- Multiple definitions handling uses the fact that each definition is paired with a single covered use (1:1 ratio), hence the classification is only partial rather than fully available.

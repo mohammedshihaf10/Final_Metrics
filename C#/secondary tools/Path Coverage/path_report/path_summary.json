@@ -1,0 +1,36 @@
+{
+  "top_level_functions": 46,
+  "method_count": 97,
+  "sample_call_paths": [
+    "CallerArgumentExpressionAttribute",
+    "Empty",
+    "WhiteSpace",
+    "CallerArgumentExpression",
+    "Obsolete",
+    "InvalidFormat",
+    "StringFormatMethodAttribute",
+    "ValueProviderAttribute",
+    "ValueRangeAttribute",
+    "NotifyPropertyChangedInvocatorAttribute",
+    "ContractAnnotationAttribute",
+    "LocalizationRequiredAttribute",
+    "BaseTypeRequiredAttribute",
+    "UsedImplicitlyAttribute",
+    "MeansImplicitUseAttribute",
+    "PublicAPIAttribute",
+    "MustUseReturnValueAttribute",
+    "PathReferenceAttribute",
+    "CollectionAccessAttribute",
+    "AssertionConditionAttribute",
+    "LanguageInjectionAttribute",
+    "CodeTemplateAttribute",
+    "AspChildControlTypeAttribute",
+    "AspRequiredAttributeAttribute",
+    "AspTypePropertyAttribute"
+  ],
+  "branch_summary": {
+    "branch_coverage": null,
+    "num_branch_points": null,
+    "visited_branch_points": null
+  }
+}

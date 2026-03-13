@@ -1,0 +1,166 @@
+path coverage notebook output to classification mapping
+=======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+path summary json output
+```json
+{
+  "covered_branches": 3161,
+  "total_branches": 19820,
+  "branch_coverage_percent": 15.95,
+  "sample_call_paths": [
+    "add_item_to_object() -> cJSON_strdup() -> strlen()",
+    "add_item_to_object() -> cJSON_strdup() -> memcpy()",
+    "print() -> print_value() -> print_number()",
+    "print() -> print_value() -> print_number() -> compare_double() -> fabs()"
+  ],
+  "top_level_functions": 12
+}
+```
+
+This file shows which metrics from the output of
+path_coverage_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- path summary json output
+
+
+Final classification
+--------------------
+1. Path detection test
+2. Path execution tracking
+3. Complete coverage path verification
+4. Partial path coverage detection
+5. Nested condition path testing
+6. Loop path detection
+7. Unreachable path detection
+8. Exception path handling
+9. Multi function path tracking
+10. CI/CD Integration test
+
+
+Mapping
+-------
+
+Path detection test
+- maps to these notebook output metrics:
+  - path summary json output -> sample_call_paths
+- final mapping:
+  - Path detection test = Available from path coverage notebook output
+
+
+Path execution tracking
+- maps to these notebook output metrics:
+  - path summary json output -> sample_call_paths
+- final mapping:
+  - Path execution tracking = Available from path coverage notebook output
+
+
+Complete coverage path verification
+- maps to these notebook output metrics:
+  - path summary json output -> covered_branches, total_branches, branch_coverage_percent
+- final mapping:
+  - Complete coverage path verification = Available from path coverage notebook output
+
+
+Partial path coverage detection
+- maps to these notebook output metrics:
+  - path summary json output -> branch_coverage_percent
+- final mapping:
+  - Partial path coverage detection = Available from path coverage notebook output
+
+
+Nested condition path testing
+- maps to these notebook output metrics:
+  - path summary json output -> deeper sample_call_paths with nested calls
+- final mapping:
+  - Nested condition path testing = Available from path coverage notebook output
+
+
+Loop path detection
+- maps to these notebook output metrics:
+  - path summary json output -> sample_call_paths together with branch coverage
+- final mapping:
+  - Loop path detection = Available from path coverage notebook output
+
+
+Unreachable path detection
+- maps to these notebook output metrics:
+  - path summary json output -> partial branch coverage indicates remaining untraversed paths
+- final mapping:
+  - Unreachable path detection = Available from path coverage notebook output
+
+
+Exception path handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Exception path handling = Not available from path coverage notebook output
+
+
+Multi function path tracking
+- maps to these notebook output metrics:
+  - path summary json output -> sample_call_paths spanning multiple functions
+- final mapping:
+  - Multi function path tracking = Available from path coverage notebook output
+
+
+CI/CD Integration test
+- maps to these notebook output metrics:
+  - path summary json output -> structured json report
+- final mapping:
+  - CI/CD Integration test = Available from path coverage notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- covered_branches = 3161
+- total_branches = 19820
+- branch_coverage_percent = 15.95
+- top_level_functions = 12
+- sample call paths include add_item_to_object -> cJSON_strdup -> strlen and print -> print_value -> print_number -> compare_double -> fabs
+
+
+Final classification result
+---------------------------
+- Path detection test = Available
+- Path execution tracking = Available
+- Complete coverage path verification = Available
+- Partial path coverage detection = Available
+- Nested condition path testing = Available
+- Loop path detection = Available
+- Unreachable path detection = Available
+- Exception path handling = N/A
+- Multi function path tracking = Available
+- CI/CD Integration test = Available
+
+
+Short version
+-------------
+- Path detection test -> sample_call_paths
+- Path execution tracking -> sample_call_paths from the report
+- Complete coverage path verification -> branch counts and branch coverage percent
+- Partial path coverage detection -> branch_coverage_percent shows only part of paths are covered
+- Nested condition path testing -> deeper multi-step call paths are visible
+- Loop path detection -> indirect evidence through branch and call-path report
+- Unreachable path detection -> uncovered portion implied by partial branch coverage
+- Exception path handling -> not available
+- Multi function path tracking -> multi-function call chains are present
+- CI/CD Integration test -> structured json path report
+
+
+Not covered by path coverage
+----------------------------
+- Exception path handling -> not available from path coverage notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- path summary json output -> covered_branches
+- path summary json output -> total_branches
+- path summary json output -> branch_coverage_percent
+- path summary json output -> sample_call_paths
+- path summary json output -> top_level_functions

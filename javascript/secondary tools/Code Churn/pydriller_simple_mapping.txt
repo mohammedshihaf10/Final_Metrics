@@ -1,0 +1,129 @@
+pydriller output to classification mapping
+==========================================
+
+Actual raw data from notebook output
+------------------------------------
+
+code churn summary output
+```json
+{
+  "summary": {
+    "total_commits": 2342,
+    "total_files_touched": 393,
+    "total_file_modifications": 6006
+  },
+  "top_files": [
+    {
+      "path": "validator.js",
+      "commit_count": 676,
+      "added_lines": 23714,
+      "deleted_lines": 23565,
+      "total_churn": 47279
+    },
+    {
+      "path": "test\\validators.js",
+      "commit_count": 609,
+      "added_lines": 19251,
+      "deleted_lines": 5256,
+      "total_churn": 24507
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+pydriller runner map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- code_churn.json
+
+
+Final classification
+--------------------
+1. Risk-based testing prioritization
+2. Regression testing focus
+3. Defect prediction
+4. Test case maintenance identification
+5. Change Impact analysis
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\Code Churn\pydriller_report\code_churn.json
+
+
+Mapping
+-------
+
+Risk-based testing prioritization
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files, commit_count, total_churn
+- final mapping:
+  - Risk-based testing prioritization = Available from pydriller output
+
+
+Regression testing focus
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files with high commit_count
+- final mapping:
+  - Regression testing focus = Available from pydriller output
+
+
+Defect prediction
+- maps to these notebook output metrics:
+  - code_churn.json -> added_lines, deleted_lines, total_churn
+- final mapping:
+  - Defect prediction = Available from pydriller output
+
+
+Test case maintenance identification
+- maps to these notebook output metrics:
+  - code_churn.json -> top_files entries for test files
+- final mapping:
+  - Test case maintenance identification = Available from pydriller output
+
+
+Change Impact analysis
+- maps to these notebook output metrics:
+  - code_churn.json -> total_commits, total_files_touched, total_file_modifications, top_files
+- final mapping:
+  - Change Impact analysis = Available from pydriller output
+
+
+Current result from your notebook output
+----------------------------------------
+- code_churn.json -> total_commits = 2342
+- code_churn.json -> total_files_touched = 393
+- code_churn.json -> total_file_modifications = 6006
+- top churn file = validator.js with commit_count 676 and total_churn 47279
+- top test churn file = test\validators.js with commit_count 609 and total_churn 24507
+
+
+Final classification result
+---------------------------
+- Risk-based testing prioritization = Available
+- Regression testing focus = Available
+- Defect prediction = Available
+- Test case maintenance identification = Available
+- Change Impact analysis = Available
+
+
+Short version
+-------------
+- Risk-based testing prioritization -> top churn files
+- Regression testing focus -> high commit-count files
+- Defect prediction -> added / deleted / total churn
+- Test case maintenance identification -> churn in test files
+- Change Impact analysis -> commits / files touched / file modifications
+
+
+Not covered by pydriller
+------------------------
+- Exact defect probability score -> not available from pydriller output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- code_churn.json -> total_commits, total_files_touched, total_file_modifications
+- code_churn.json -> path, commit_count, added_lines, deleted_lines, total_churn, last_commit

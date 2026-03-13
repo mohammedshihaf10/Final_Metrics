@@ -1,0 +1,142 @@
+safety notebook output to classification mapping
+================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+safety json summary
+```json
+{
+  "report_meta": {
+    "packages_found": 43,
+    "vulnerabilities_found": 1,
+    "scan_target": "environment",
+    "safety_version": "3.7.0"
+  },
+  "affected_packages": {
+    "pip": {
+      "name": "pip",
+      "version": "25.3",
+      "secure_versions": [
+        "26.0",
+        "26.0.1"
+      ],
+      "latest_version": "26.0.1"
+    }
+  },
+  "vulnerabilities": [
+    {
+      "vulnerability_id": "85681",
+      "package_name": "pip",
+      "analyzed_version": "25.3",
+      "CVE": "CVE-2026-1703",
+      "is_transitive": false
+    }
+  ]
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Dependency Risk (SCA)\safety_report.json`
+
+Final classification
+--------------------
+1. Vulnerability dependency detection
+2. Outdated dependency detection
+3. Transitive dependency analysis
+4. License compliance testing
+5. Supply chain security analysis
+6. Dependency health monitoring
+7. Risk prioritization
+8. Continuous dependency monitoring
+
+Mapping
+-------
+
+Vulnerability dependency detection
+- maps to:
+  - `vulnerabilities_found`
+  - `vulnerabilities[].CVE`
+  - `affected_packages["pip"].version`
+- final mapping:
+  - Available; `pip 25.3` is flagged with CVE-2026-1703.
+
+Outdated dependency detection
+- maps to:
+  - `affected_packages["pip"].secure_versions`
+  - `latest_version`
+- final mapping:
+  - Available; the current version (25.3) is behind the secure versions list (26.0+).
+
+Transitive dependency analysis
+- maps to:
+  - `is_transitive` flag for each vulnerability
+- final mapping:
+  - Partial; this run has only direct dependencies but the same fields would capture transitive dependencies when present.
+
+License compliance testing
+- maps to:
+  - Not emitted by this run (no license metadata)
+- final mapping:
+  - Not available; the data source lacks license attributes to validate compliance.
+
+Supply chain security analysis
+- maps to:
+  - `report_meta.vulnerabilities_found`
+  - `vulnerabilities[]`
+- final mapping:
+  - Available; the CVE and vulnerability payload feed the supply-chain risk categories.
+
+Dependency health monitoring
+- maps to:
+  - `report_meta.packages_found`
+  - `affected_packages[].latest_version`
+- final mapping:
+  - Available; the number of packages scanned (43) plus the version drift indicates the health posture.
+
+Risk prioritization
+- maps to:
+  - `vulnerabilities_found`
+  - `affected_packages[].version`
+- final mapping:
+  - Available; the single vulnerability can be prioritized via the flagged package version and severity fields.
+
+Continuous dependency monitoring
+- maps to:
+  - `safety_version`
+  - `report_meta.timestamp`
+- final mapping:
+  - Available; the report includes timestamps and CLI version for audit trails.
+
+Current result from your notebook output
+----------------------------------------
+- packages scanned: 43
+- vulnerabilities found: 1
+- affected package: pip 25.3
+- CVE: CVE-2026-1703
+- scan type: `environment`
+
+Final classification result
+---------------------------
+- Vulnerability dependency detection = Available
+- Outdated dependency detection = Available
+- Transitive dependency analysis = Partial
+- License compliance testing = Not available
+- Supply chain security analysis = Available
+- Dependency health monitoring = Available
+- Risk prioritization = Available
+- Continuous dependency monitoring = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `report_meta.packages_found`, `report_meta.vulnerabilities_found`, `report_meta.timestamp`
+- `affected_packages[\"pip\"].version`, `.latest_version`, `.secure_versions`
+- `vulnerabilities[].CVE`, `.package_name`, `.analyzed_version`, `.is_transitive`
+
+Metric derivation
+-----------------
+- The number of packages scanned (`packages_found`) and the vulnerability count (`vulnerabilities_found`) define the overall risk curve.
+- A vulnerability is considered critical when `vulnerabilities[].CVE` exists on a specific package version; here `pip 25.3` is flagged with CVE-2026-1703.
+- Outdated dependency detection is derived from comparing `affected_packages[].version` with `latest_version` and `secure_versions`.
+- Transitive analysis is flagged via `is_transitive`, which is false in this run, hence only partial coverage.

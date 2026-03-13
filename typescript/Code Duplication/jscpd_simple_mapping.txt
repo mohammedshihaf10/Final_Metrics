@@ -1,0 +1,127 @@
+jscpd notebook output to classification mapping
+==============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+jscpd console output
+```text
+Detection time: 0.266ms
+```
+
+This file shows which metrics from the output of
+jscpd_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- jscpd console output
+
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+5. Test Maintenance Reduction (partial)
+6. Refactoring Opportunity Detection
+7. Risk-based testing prioritization(partial)
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Code Duplication\jscpd_console.txt
+
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to these notebook output metrics:
+  - jscpd console output -> detection execution completed
+- final mapping:
+  - Maintainability Testing = Available from jscpd notebook output
+
+
+Defect Propagation Risk Detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Defect Propagation Risk Detection = Not available from jscpd notebook output
+
+
+Refactoring Identification
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Refactoring Identification = Not available from jscpd notebook output
+
+
+Code Quality Assessment
+- maps to these notebook output metrics:
+  - jscpd console output -> detection execution completed
+- final mapping:
+  - Code Quality Assessment = Available from jscpd notebook output
+
+
+Test Maintenance Reduction (partial)
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Test Maintenance Reduction (partial) = Not available from jscpd notebook output
+
+
+Refactoring Opportunity Detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Refactoring Opportunity Detection = Not available from jscpd notebook output
+
+
+Risk-based testing prioritization(partial)
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Risk-based testing prioritization(partial) = Not available from jscpd notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- jscpd console output -> Detection time = 0.266ms
+- jscpd console output -> no duplicate block summary was emitted in this run
+
+
+Final classification result
+---------------------------
+- Maintainability Testing = Available
+- Defect Propagation Risk Detection = N/A
+- Refactoring Identification = N/A
+- Code Quality Assessment = Available
+- Test Maintenance Reduction (partial) = N/A
+- Refactoring Opportunity Detection = N/A
+- Risk-based testing prioritization(partial) = N/A
+
+
+Short version
+-------------
+- Maintainability Testing -> execution completed
+- Defect Propagation Risk Detection -> not available
+- Refactoring Identification -> not available
+- Code Quality Assessment -> execution completed
+- Test Maintenance Reduction (partial) -> not available
+- Refactoring Opportunity Detection -> not available
+- Risk-based testing prioritization(partial) -> not available
+
+
+Not covered by jscpd
+--------------------
+- Defect Propagation Risk Detection -> not available from jscpd notebook output
+- Refactoring Identification -> not available from jscpd notebook output
+- Test Maintenance Reduction (partial) -> not available from jscpd notebook output
+- Refactoring Opportunity Detection -> not available from jscpd notebook output
+- Risk-based testing prioritization(partial) -> not available from jscpd notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- jscpd console output -> Detection time

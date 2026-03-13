@@ -1,0 +1,149 @@
+typescript mutation output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+mutation summary output
+```json
+{
+  "baseline_passed": true,
+  "source_file": "packages/zod/src/v4/core/parse.ts",
+  "tested_mutants": 4,
+  "killed_mutants": 2,
+  "survived_mutants": 2,
+  "mutation_score": 50,
+  "mutants": [
+    {
+      "line": 23,
+      "original": "??",
+      "replacement": "||",
+      "status": "SURVIVED"
+    },
+    {
+      "line": 19,
+      "original": "instanceof Promise",
+      "replacement": "!== Promise.resolve(result)",
+      "status": "KILLED"
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+run_ts_mutation.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- mutation_summary.json
+
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Test Case Improvement Identification
+5. Edge Case Detection
+6. Regression Testing Validation
+7. Code Logic Validation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Mutation Score\mutation_report\mutation_summary.json
+
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to these notebook output metrics:
+  - mutation_summary.json -> tested_mutants, killed_mutants, survived_mutants, mutation_score
+- final mapping:
+  - Test Suite Effectiveness Evaluation = Available from typescript mutation output
+
+
+Fault Detection Capability
+- maps to these notebook output metrics:
+  - mutation_summary.json -> killed_mutants
+  - mutation_summary.json -> mutants
+- final mapping:
+  - Fault Detection Capability = Available from typescript mutation output
+
+
+Test Coverage Quality Validation
+- maps to these notebook output metrics:
+  - mutation_summary.json -> mutation_score, killed_mutants, survived_mutants
+- final mapping:
+  - Test Coverage Quality Validation = Available from typescript mutation output
+
+
+Test Case Improvement Identification
+- maps to these notebook output metrics:
+  - mutation_summary.json -> survived_mutants, mutants
+- final mapping:
+  - Test Case Improvement Identification = Available from typescript mutation output
+
+
+Edge Case Detection
+- maps to these notebook output metrics:
+  - mutation_summary.json -> mutants with logical and comparison operator changes
+- final mapping:
+  - Edge Case Detection = Available from typescript mutation output
+
+
+Regression Testing Validation
+- maps to these notebook output metrics:
+  - mutation_summary.json -> baseline_passed, killed_mutants
+- final mapping:
+  - Regression Testing Validation = Available from typescript mutation output
+
+
+Code Logic Validation
+- maps to these notebook output metrics:
+  - mutation_summary.json -> mutants, mutation_score
+- final mapping:
+  - Code Logic Validation = Available from typescript mutation output
+
+
+Current result from your notebook output
+----------------------------------------
+- mutation_summary.json -> baseline_passed = true
+- mutation_summary.json -> tested_mutants = 4
+- mutation_summary.json -> killed_mutants = 2
+- mutation_summary.json -> survived_mutants = 2
+- mutation_summary.json -> mutation_score = 50
+
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Available
+- Fault Detection Capability = Available
+- Test Coverage Quality Validation = Available
+- Test Case Improvement Identification = Available
+- Edge Case Detection = Available
+- Regression Testing Validation = Available
+- Code Logic Validation = Available
+
+
+Short version
+-------------
+- Test Suite Effectiveness Evaluation -> killed / survived / mutation score
+- Fault Detection Capability -> killed mutants
+- Test Coverage Quality Validation -> mutation score
+- Test Case Improvement Identification -> surviving mutants
+- Edge Case Detection -> logical and comparison operator mutants
+- Regression Testing Validation -> baseline plus killed mutants
+- Code Logic Validation -> mutant outcomes
+
+
+Not covered by typescript mutation harness
+------------------------------------------
+- Equivalent mutant detection -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- mutation_summary.json -> baseline_passed, source_file, tested_mutants, killed_mutants, survived_mutants, mutation_score
+- mutation_summary.json -> mutants.line, mutants.original, mutants.replacement, mutants.status

@@ -1,0 +1,146 @@
+[
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "e422b802-ff95-4872-90a1-cb9872c03b8d"
+      },
+      "Id": "2fa53f83-12ca-422a-99ec-98057e9e7925"
+    },
+    "FileName": "JetBrains.Annotations.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\src\\GuardClauses\\ThirdParty\\JetBrains.Annotations.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 544,
+        "CharNumber": 5,
+        "DiagnosticId": "CA1069",
+        "FormatDescription": "info CA1069: The enum member \u0027Itself\u0027 has the same constant value \u00271\u0027 as member \u0027Default\u0027"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "89dfe364-a6c7-46e2-9df1-c3517849deaf"
+    },
+    "FileName": "GuardAgainstNullOrEmpty.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstNullOrEmpty.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 31,
+        "CharNumber": 35,
+        "DiagnosticId": "CA1861",
+        "FormatDescription": "info CA1861: Prefer \u0027static readonly\u0027 fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "e2c49414-4a92-4dcd-8208-ac227790f5bb"
+    },
+    "FileName": "GuardAgainstExpression.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstExpression.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 72,
+        "CharNumber": 6,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "e2c49414-4a92-4dcd-8208-ac227790f5bb"
+    },
+    "FileName": "GuardAgainstExpression.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstExpression.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 79,
+        "CharNumber": 6,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "e2c49414-4a92-4dcd-8208-ac227790f5bb"
+    },
+    "FileName": "GuardAgainstExpression.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstExpression.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 88,
+        "CharNumber": 6,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "46f36c42-0d4e-467a-8455-5c99ff0661f1"
+    },
+    "FileName": "GuardAgainstDefault.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstDefault.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 46,
+        "CharNumber": 6,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "9421b212-60db-4a93-a74d-227ed65285a9"
+    },
+    "FileName": "GuardAgainstNullOrOutOfSQLDateRange.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstNullOrOutOfSQLDateRange.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 80,
+        "CharNumber": 10,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "cd19d6db-49ee-4e7e-aeab-107556922166"
+      },
+      "Id": "6460464a-e0ed-45cf-a5aa-16595edc551e"
+    },
+    "FileName": "GuardAgainstOutOfSQLDateRange.cs",
+    "FilePath": "D:\\Projects\\sample repo\\C#\\GuardClauses\\test\\GuardClauses.UnitTests\\GuardAgainstOutOfSQLDateRange.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 79,
+        "CharNumber": 6,
+        "DiagnosticId": "xUnit1042",
+        "FormatDescription": "info xUnit1042: The member referenced by the MemberData attribute returns untyped data rows, such as object[]. Consider using TheoryData\u003C\u003E as the return type to provide better type safety."
+      }
+    ]
+  }
+]

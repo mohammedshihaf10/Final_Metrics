@@ -1,0 +1,90 @@
+clang-tidy notebook output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+clang-tidy output
+```text
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:34:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+   34 | #if defined(_MSC_VER)
+      |  ^~ ~~~~~~~~~~~~~~~~~
+      |  ifdef _MSC_VER
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:52:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+   52 | #if defined(_MSC_VER)
+      |  ^~ ~~~~~~~~~~~~~~~~~
+      |  ifdef _MSC_VER
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:126:25: warning: 15 is a magic number; consider replacing it with a named constant [readability-magic-numbers]
+  126 |     static char version[15];
+      |                         ^
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:127:5: warning: Call to function 'sprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  127 |     sprintf(version, "%i.%i.%i", CJSON_VERSION_MAJOR, CJSON_VERSION_MINOR, CJSON_VERSION_PATCH);
+      |     ^~~~~~~
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:127:5: note: Call to function 'sprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sprintf_s' in case of C11
+  127 |     sprintf(version, "%i.%i.%i", CJSON_VERSION_MAJOR, CJSON_VERSION_MINOR, CJSON_VERSION_PATCH);
+      |     ^~~~~~~
+D:/Projects/Metrics_derived/c/cJSON/cJSON.c:163:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+  163 | #if defined(_MSC_VER)
+      |  ^~ ~~~~~~~~~~~~~~~~~
+```
+
+This file shows which metrics from the output of
+clang_tidy_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- clang_tidy_report.txt
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Code Style Rule Validation
+4. Violation Reporting Validation
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - clang-tidy output -> warning_count, warning lines, check ids/messages
+- final mapping:
+  - Rule Detection Test = Available from clang-tidy notebook output
+
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - clang-tidy output -> warning_count, warning lines, check ids/messages
+- final mapping:
+  - Multiple Violations Detection = Available from clang-tidy notebook output
+
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - clang-tidy output -> warning_count, warning lines, check ids/messages
+- final mapping:
+  - Code Style Rule Validation = Available from clang-tidy notebook output
+
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - clang-tidy output -> warning_count, warning lines, check ids/messages
+- final mapping:
+  - Violation Reporting Validation = Available from clang-tidy notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- warning_count = 138
+- first_finding = D:/Projects/Metrics_derived/c/cJSON/cJSON.c:34:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Code Style Rule Validation = Available
+- Violation Reporting Validation = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- clang-tidy output -> warning_count, warning lines, check ids/messages

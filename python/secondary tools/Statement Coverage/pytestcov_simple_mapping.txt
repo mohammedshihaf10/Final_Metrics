@@ -1,0 +1,89 @@
+pytest-cov notebook output to classification mapping
+=================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+pytest-cov json totals
+```json
+{
+  "covered_lines": 20,
+  "num_statements": 21,
+  "percent_covered": 95.23809523809524,
+  "missing_lines": 1,
+  "excluded_lines": 0
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\github-actions-cicd-example\coverage_statement_secondary.json`
+
+Final classification
+--------------------
+1. Code Execution Verification
+2. Unit Testing Support
+3. Basic Logic Validation
+4. Dead Code Detection
+5. Test Completeness Evaluation
+
+Mapping
+-------
+
+Code Execution Verification
+- maps to:
+  - `covered_lines`
+  - `num_statements`
+- final mapping:
+  - Available; 20 of 21 statements executed.
+
+Unit Testing Support
+- maps to:
+  - `percent_covered`
+  - extractable pytest pass/fail output
+- final mapping:
+  - Available; the coverage percent (95.24%) verifies the test harness exercised the code.
+
+Basic Logic Validation
+- maps to:
+  - per-function coverage details (not shown here but implied by `missing_lines`)
+- final mapping:
+  - Available since only line 35 is missing, which would be flagged for review.
+
+Dead Code Detection
+- maps to:
+  - `missing_lines`
+- final mapping:
+  - Available because the missing line identifies a dead or untested path.
+
+Test Completeness Evaluation
+- maps to:
+  - `percent_covered`
+  - `missing_lines`
+- final mapping:
+  - Available; the single missing line also informs the leftover coverage gap.
+
+Current result from your notebook output
+----------------------------------------
+- statements covered: 20
+- total statements: 21
+- coverage percent: 95.23809523809524
+- missing lines: [35]
+
+Final classification result
+---------------------------
+- Code Execution Verification = Available
+- Unit Testing Support = Available
+- Basic Logic Validation = Available
+- Dead Code Detection = Available
+- Test Completeness Evaluation = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `covered_lines`, `num_statements`, `percent_covered`, `missing_lines`, `excluded_lines`
+
+Metric derivation
+-----------------
+- Statement coverage percent = (covered_lines / num_statements) × 100 = 95.24%.
+- Missing lines list is read directly to mark unexecuted statements for dead-code detection.
+- Excluded lines (0) confirm there was no filter interfering with the reported coverage.

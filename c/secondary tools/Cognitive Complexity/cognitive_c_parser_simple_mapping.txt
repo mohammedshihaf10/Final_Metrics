@@ -1,0 +1,298 @@
+cognitive-c-parser notebook output to classification mapping
+============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cognitive-c-parser output
+```json
+{
+  "files": [
+    {
+      "file": "cJSON.c",
+      "functions": [
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 94,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 99,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 109,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 124,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "case_insensitive_strcmp",
+          "lineno": 133,
+          "cognitive_complexity": 10
+        },
+        {
+          "name": "internal_malloc",
+          "lineno": 165,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "internal_free",
+          "lineno": 169,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "internal_realloc",
+          "lineno": 173,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "cJSON_strdup",
+          "lineno": 188,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 209,
+          "cognitive_complexity": 11
+        },
+        {
+          "name": "cJSON_New_Item",
+          "lineno": 241,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 253,
+          "cognitive_complexity": 14
+        },
+        {
+          "name": "get_decimal_point",
+          "lineno": 279,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "buffer",
+          "lineno": 294,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "buffer",
+          "lineno": 298,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "index",
+          "lineno": 300,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "parse_number",
+          "lineno": 307,
+          "cognitive_complexity": 95
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 411,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 430,
+          "cognitive_complexity": 21
+        },
+        {
+          "name": "ensure",
+          "lineno": 478,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ensure",
+          "lineno": 485,
+          "cognitive_complexity": 31
+        },
+        {
+          "name": "update_offset",
+          "lineno": 571,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "compare_double",
+          "lineno": 584,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "print_number",
+          "lineno": 591,
+          "cognitive_complexity": 23
+        },
+        {
+          "name": "parse_hex4",
+          "lineno": 661,
+          "cognitive_complexity": 21
+        },
+        {
+          "name": "utf16_literal_to_utf8",
+          "lineno": 698,
+          "cognitive_complexity": 31
+        },
+        {
+          "name": "parse_string",
+          "lineno": 819,
+          "cognitive_complexity": 88
+        },
+        {
+          "name": "print_string_ptr",
+          "lineno": 949,
+          "cognitive_complexity": 91
+        },
+        {
+          "name": "print_string_ptr",
+          "lineno": 1070,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "print_string",
+          "lineno": 1071,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "buffer_skip_whitespace",
+          "lineno": 1085,
+          "cognitive_complexity": 10
+        },
+        {
+          "name": "BOM",
+          "lineno": 1110,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "skip_utf8_bom",
+          "lineno": 1111,
+          "cognitive_complexity": 7
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1126,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1142,
+          "cognitive_complexity": 31
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1222,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1227,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "print",
+          "lineno": 1234,
+          "cognitive_complexity": 18
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1302,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1307,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1312,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "CJSON_PUBLIC",
+          "lineno": 1343,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "parse_value",
+          "lineno": 1363,
+          "cognitive_complexity": 219
+        },
+        {
+          "name": "print_object",
+          "lineno": 1775,
+          "cognitive_complexity": 742
+        }
+      ]
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+cognitive_c_parser_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cognitive_complexity_report.json
+
+Final classification
+--------------------
+1. Code Understandability Analysis
+2. Maintainability Evaluation
+3. Testability Analysis
+4. Testing Effort Prioritization
+
+Mapping
+-------
+
+Code Understandability Analysis
+- maps to these notebook output metrics:
+  - cognitive-c-parser output -> files
+- final mapping:
+  - Code Understandability Analysis = Available from cognitive-c-parser notebook output
+
+
+Maintainability Evaluation
+- maps to these notebook output metrics:
+  - cognitive-c-parser output -> files
+- final mapping:
+  - Maintainability Evaluation = Available from cognitive-c-parser notebook output
+
+
+Testability Analysis
+- maps to these notebook output metrics:
+  - cognitive-c-parser output -> files
+- final mapping:
+  - Testability Analysis = Available from cognitive-c-parser notebook output
+
+
+Testing Effort Prioritization
+- maps to these notebook output metrics:
+  - cognitive-c-parser output -> files
+- final mapping:
+  - Testing Effort Prioritization = Available from cognitive-c-parser notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- files count = 1
+
+Final classification result
+---------------------------
+- Code Understandability Analysis = Available
+- Maintainability Evaluation = Available
+- Testability Analysis = Available
+- Testing Effort Prioritization = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- cognitive-c-parser output -> files

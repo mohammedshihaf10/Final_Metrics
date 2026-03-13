@@ -1,0 +1,6 @@
+{
+  "name": "secondary-cflow + lcov",
+  "kind": "secondary",
+  "language": "csharp",
+  "purpose": "path and call-path analysis"
+}

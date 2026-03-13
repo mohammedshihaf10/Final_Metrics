@@ -1,0 +1,1119 @@
+{
+  "files": [
+    {
+      "file": "tinyxml2.cpp",
+      "functions": [
+        {
+          "name": "TIXML_SNPRINTF",
+          "lineno": 2,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TIXML_SNPRINTF",
+          "lineno": 58,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TIXML_SNPRINTF",
+          "lineno": 65,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TIXML_VSNPRINTF",
+          "lineno": 74,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TIXML_VSCPRINTF",
+          "lineno": 92,
+          "cognitive_complexity": 5
+        },
+        {
+          "name": "warning",
+          "lineno": 112,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TIXML_VSCPRINTF",
+          "lineno": 115,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "StrPair",
+          "lineno": 176,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "TransferTo",
+          "lineno": 182,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Reset",
+          "lineno": 207,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "SetStr",
+          "lineno": 218,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseText",
+          "lineno": 231,
+          "cognitive_complexity": 11
+        },
+        {
+          "name": "ParseName",
+          "lineno": 256,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "CollapseWhitespace",
+          "lineno": 276,
+          "cognitive_complexity": 14
+        },
+        {
+          "name": "GetStr",
+          "lineno": 305,
+          "cognitive_complexity": 79
+        },
+        {
+          "name": "SetBoolSerialization",
+          "lineno": 413,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "ReadBOM",
+          "lineno": 423,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "ConvertUTF32ToUTF8",
+          "lineno": 441,
+          "cognitive_complexity": 20
+        },
+        {
+          "name": "GetCharacterRef",
+          "lineno": 494,
+          "cognitive_complexity": 50
+        },
+        {
+          "name": "ToStr",
+          "lineno": 582,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 588,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 594,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "ToStr",
+          "lineno": 600,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 603,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 609,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 615,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToStr",
+          "lineno": 621,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ToInt",
+          "lineno": 627,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "ToUnsigned",
+          "lineno": 644,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "ToBool",
+          "lineno": 652,
+          "cognitive_complexity": 15
+        },
+        {
+          "name": "ToFloat",
+          "lineno": 678,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "ToDouble",
+          "lineno": 687,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "ToInt64",
+          "lineno": 696,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "ToUnsigned64",
+          "lineno": 716,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Identify",
+          "lineno": 726,
+          "cognitive_complexity": 22
+        },
+        {
+          "name": "if",
+          "lineno": 809,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "XMLNode",
+          "lineno": 822,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_document",
+          "lineno": 823,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_parent",
+          "lineno": 824,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_value",
+          "lineno": 825,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_parseLineNum",
+          "lineno": 826,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_firstChild",
+          "lineno": 827,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_prev",
+          "lineno": 828,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_userData",
+          "lineno": 829,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_memPool",
+          "lineno": 830,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLNode",
+          "lineno": 835,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "while",
+          "lineno": 850,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "while",
+          "lineno": 863,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetValue",
+          "lineno": 874,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetValue",
+          "lineno": 879,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "NextSibling",
+          "lineno": 894,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "DeleteChildren",
+          "lineno": 902,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Unlink",
+          "lineno": 912,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "DeleteChild",
+          "lineno": 936,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "InsertEndChild",
+          "lineno": 949,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "InsertFirstChild",
+          "lineno": 979,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "InsertAfterChild",
+          "lineno": 1010,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "if",
+          "lineno": 1052,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1064,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1076,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1088,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1096,
+          "cognitive_complexity": 79
+        },
+        {
+          "name": "DeleteNode",
+          "lineno": 1212,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "if",
+          "lineno": 1232,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1244,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1247,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1250,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1257,
+          "cognitive_complexity": 18
+        },
+        {
+          "name": "if",
+          "lineno": 1286,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLComment",
+          "lineno": 1312,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLComment",
+          "lineno": 1317,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1322,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "if",
+          "lineno": 1335,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLDeclaration",
+          "lineno": 1360,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLDeclaration",
+          "lineno": 1365,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1371,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "if",
+          "lineno": 1384,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLUnknown",
+          "lineno": 1409,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLUnknown",
+          "lineno": 1414,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1419,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "if",
+          "lineno": 1432,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 1466,
+          "cognitive_complexity": 10
+        },
+        {
+          "name": "SetName",
+          "lineno": 1494,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1502,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1511,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1520,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1529,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1538,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1547,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1556,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1563,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1569,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1577,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1585,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1592,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1600,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1607,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetAttribute",
+          "lineno": 1614,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLElement",
+          "lineno": 1623,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_closingType",
+          "lineno": 1624,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_rootAttribute",
+          "lineno": 1625,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLElement",
+          "lineno": 1630,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "if",
+          "lineno": 1643,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1654,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1657,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "while",
+          "lineno": 1716,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1724,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1731,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "SetText",
+          "lineno": 1742,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1750,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1758,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1765,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1772,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1780,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetText",
+          "lineno": 1788,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "if",
+          "lineno": 1798,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1811,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1824,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1837,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1850,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1863,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 1876,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "FindOrCreateAttribute",
+          "lineno": 1936,
+          "cognitive_complexity": 10
+        },
+        {
+          "name": "DeleteAttribute",
+          "lineno": 1964,
+          "cognitive_complexity": 9
+        },
+        {
+          "name": "ParseAttributes",
+          "lineno": 1983,
+          "cognitive_complexity": 32
+        },
+        {
+          "name": "DeleteAttribute",
+          "lineno": 2042,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "CreateAttribute",
+          "lineno": 2052,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "InsertNewChildElement",
+          "lineno": 2063,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "InsertNewComment",
+          "lineno": 2069,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "InsertNewText",
+          "lineno": 2075,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "InsertNewDeclaration",
+          "lineno": 2081,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "InsertNewUnknown",
+          "lineno": 2087,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "ParseDeep",
+          "lineno": 2099,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "if",
+          "lineno": 2130,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "Next",
+          "lineno": 2133,
+          "cognitive_complexity": 1
+        },
+        {
+          "name": "if",
+          "lineno": 2145,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "if",
+          "lineno": 2170,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "XMLDocument",
+          "lineno": 2207,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLNode",
+          "lineno": 2208,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_writeBOM",
+          "lineno": 2209,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_processEntities",
+          "lineno": 2210,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_errorID",
+          "lineno": 2211,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_whitespaceMode",
+          "lineno": 2212,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_errorStr",
+          "lineno": 2213,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_errorLineNum",
+          "lineno": 2214,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_charBuffer",
+          "lineno": 2215,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_parseCurLineNum",
+          "lineno": 2216,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_parsingDepth",
+          "lineno": 2217,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_unlinked",
+          "lineno": 2218,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_elementPool",
+          "lineno": 2219,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_attributePool",
+          "lineno": 2220,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_textPool",
+          "lineno": 2221,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_commentPool",
+          "lineno": 2222,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLDocument",
+          "lineno": 2229,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "MarkInUse",
+          "lineno": 2235,
+          "cognitive_complexity": 5
+        },
+        {
+          "name": "Clear",
+          "lineno": 2248,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "if",
+          "lineno": 2285,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "NextSibling",
+          "lineno": 2290,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "NewElement",
+          "lineno": 2295,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "NewComment",
+          "lineno": 2303,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "NewText",
+          "lineno": 2311,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "NewDeclaration",
+          "lineno": 2319,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "NewUnknown",
+          "lineno": 2327,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "callfopen",
+          "lineno": 2334,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "DeleteNode",
+          "lineno": 2350,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "LoadFile",
+          "lineno": 2370,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "LoadFile",
+          "lineno": 2389,
+          "cognitive_complexity": 12
+        },
+        {
+          "name": "SaveFile",
+          "lineno": 2443,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "SaveFile",
+          "lineno": 2462,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Parse",
+          "lineno": 2473,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "if",
+          "lineno": 2506,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "ClearError",
+          "lineno": 2516,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "SetError",
+          "lineno": 2523,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "ErrorIDToName",
+          "lineno": 2552,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Parse",
+          "lineno": 2576,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PushDepth",
+          "lineno": 2592,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PopDepth",
+          "lineno": 2600,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "XMLPrinter",
+          "lineno": 2606,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_elementJustOpened",
+          "lineno": 2607,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_stack",
+          "lineno": 2608,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_firstElement",
+          "lineno": 2609,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_fp",
+          "lineno": 2610,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_depth",
+          "lineno": 2611,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_textDepth",
+          "lineno": 2612,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_processEntities",
+          "lineno": 2613,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_compactMode",
+          "lineno": 2614,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "_buffer",
+          "lineno": 2615,
+          "cognitive_complexity": 8
+        },
+        {
+          "name": "Print",
+          "lineno": 2636,
+          "cognitive_complexity": 3
+        },
+        {
+          "name": "Write",
+          "lineno": 2658,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "Putc",
+          "lineno": 2671,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PrintSpace",
+          "lineno": 2684,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PrintString",
+          "lineno": 2692,
+          "cognitive_complexity": 71
+        },
+        {
+          "name": "PushHeader",
+          "lineno": 2747,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "PrepareForNewNode",
+          "lineno": 2758,
+          "cognitive_complexity": 7
+        },
+        {
+          "name": "OpenElement",
+          "lineno": 2776,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2789,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2800,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2808,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2816,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2824,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2832,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushAttribute",
+          "lineno": 2840,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "CloseElement",
+          "lineno": 2848,
+          "cognitive_complexity": 11
+        },
+        {
+          "name": "SealElementIfJustOpened",
+          "lineno": 2876,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PushText",
+          "lineno": 2886,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "PushText",
+          "lineno": 2902,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2910,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2918,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2926,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2934,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2942,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushText",
+          "lineno": 2950,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushComment",
+          "lineno": 2958,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "PushDeclaration",
+          "lineno": 2968,
+          "cognitive_complexity": 4
+        },
+        {
+          "name": "PushUnknown",
+          "lineno": 2978,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "VisitEnter",
+          "lineno": 2988,
+          "cognitive_complexity": 2
+        },
+        {
+          "name": "VisitEnter",
+          "lineno": 2998,
+          "cognitive_complexity": 6
+        },
+        {
+          "name": "VisitExit",
+          "lineno": 3014,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "Visit",
+          "lineno": 3021,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "Visit",
+          "lineno": 3028,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "Visit",
+          "lineno": 3034,
+          "cognitive_complexity": 0
+        },
+        {
+          "name": "Visit",
+          "lineno": 3041,
+          "cognitive_complexity": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+add_item_to_object() <cJSON_bool add_item_to_object (cJSON *const object, const char *const string, cJSON *const item, const internal_hooks *const hooks, const cJSON_bool constant_key) at cJSON.c:2077>:
+    cast_away_const() <void *cast_away_const (const void *string) at cJSON.c:2068>
+    cJSON_strdup() <unsigned char *cJSON_strdup (const unsigned char *string, const internal_hooks *const hooks) at cJSON.c:188>:
+        strlen()
+        memcpy()
+    add_item_to_array() <cJSON_bool add_item_to_array (cJSON *array, cJSON *item) at cJSON.c:2022>:
+        suffix_object() <void suffix_object (cJSON *prev, cJSON *item) at cJSON.c:1994>
+create_reference() <cJSON *create_reference (const cJSON *item, const internal_hooks *const hooks) at cJSON.c:2001>:
+    cJSON_New_Item() <cJSON *cJSON_New_Item (const internal_hooks *const hooks) at cJSON.c:241>:
+        memset()
+    memcpy()
+get_array_item() <cJSON *get_array_item (const cJSON *array, size_t index) at cJSON.c:1917>:
+internal_free() <void CJSON_CDECL internal_free (void *pointer) at cJSON.c:169>:
+    free()
+internal_malloc() <void *CJSON_CDECL internal_malloc (size_t size) at cJSON.c:165>:
+    malloc()
+internal_realloc() <void *CJSON_CDECL internal_realloc (void *pointer, size_t size) at cJSON.c:173>:
+    realloc()
+minify_string() <void minify_string (char **input, char **output) at cJSON.c:2897>:
+    static_strlen()
+print() <unsigned char *print (const cJSON *const item, cJSON_bool format, const internal_hooks *const hooks) at cJSON.c:1234>:
+    memset()
+    print_value() <cJSON_bool print_value (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:1418> (R):
+        ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+            memcpy()
+        strcpy()
+        print_number() <cJSON_bool print_number (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:591>:
+            get_decimal_point() <unsigned char get_decimal_point (void) at cJSON.c:279>:
+                localeconv()
+            isnan()
+            isinf()
+            sprintf()
+            sscanf()
+            compare_double() <cJSON_bool compare_double (double a, double b) at cJSON.c:584>:
+                fabs()
+            ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+                memcpy()
+        strlen()
+        memcpy()
+        print_string() <cJSON_bool print_string (const cJSON *const item, printbuffer *const p) at cJSON.c:1071>:
+            print_string_ptr() <cJSON_bool print_string_ptr (const unsigned char *const input, printbuffer *const output_buffer) at cJSON.c:949>:
+                ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+                    memcpy()
+                strcpy()
+                memcpy()
+                sprintf()
+        print_array() <cJSON_bool print_array (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:1590> (R):
+            ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+                memcpy()
+            print_value() <cJSON_bool print_value (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:1418> (recursive: see 23)
+            update_offset() <void update_offset (printbuffer *const buffer) at cJSON.c:571>:
+                strlen()
+        print_object() <cJSON_bool print_object (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:1775> (R):
+            ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+                memcpy()
+            print_string_ptr() <cJSON_bool print_string_ptr (const unsigned char *const input, printbuffer *const output_buffer) at cJSON.c:949>:
+                ensure() <unsigned char *ensure (printbuffer *const p, size_t needed) at cJSON.c:485>:
+                    memcpy()
+                strcpy()
+                memcpy()
+                sprintf()
+            update_offset() <void update_offset (printbuffer *const buffer) at cJSON.c:571>:
+                strlen()
+            print_value() <cJSON_bool print_value (const cJSON *const item, printbuffer *const output_buffer) at cJSON.c:1418> (recursive: see 23)
+    update_offset() <void update_offset (printbuffer *const buffer) at cJSON.c:571>:
+        strlen()
+    memcpy()
+    cjson_min()
+replace_item_in_object() <cJSON_bool replace_item_in_object (cJSON *object, const char *string, cJSON *replacement, cJSON_bool case_sensitive) at cJSON.c:2422>:
+    cJSON_free()
+    cJSON_strdup() <unsigned char *cJSON_strdup (const unsigned char *string, const internal_hooks *const hooks) at cJSON.c:188>:
+        strlen()
+        memcpy()
+    cJSON_ReplaceItemViaPointer()
+    get_object_item() <cJSON *get_object_item (const cJSON *const object, const char *const name, const cJSON_bool case_sensitive) at cJSON.c:1946>:
+        strcmp()
+        case_insensitive_strcmp() <int case_insensitive_strcmp (const unsigned char *string1, const unsigned char *string2) at cJSON.c:133>:
+            tolower()
+skip_multiline_comment() <void skip_multiline_comment (char **input) at cJSON.c:2883>:
+    static_strlen()
+skip_oneline_comment() <void skip_oneline_comment (char **input) at cJSON.c:2870>:
+    static_strlen()
+skip_utf8_bom() <parse_buffer *skip_utf8_bom (parse_buffer *const buffer) at cJSON.c:1111>:
+    can_access_at_index()
+    strncmp()
+    buffer_at_offset()

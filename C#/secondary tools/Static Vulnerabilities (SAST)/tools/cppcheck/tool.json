@@ -1,0 +1,6 @@
+{
+  "name": "secondary-cppcheck",
+  "language": "csharp",
+  "technique": "Static Vulnerabilities (SAST)",
+  "kind": "secondary"
+}

@@ -1,0 +1,78 @@
+gcov-branch-parser notebook output to classification mapping
+============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+gcov-branch-parser output
+```json
+{
+  "num_branches": 17898,
+  "covered_branches": 2559,
+  "missing_branches": 15339,
+  "percent_branches_covered": 14.3
+}
+```
+
+This file shows which metrics from the output of
+gcov_branch_parser_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- branch_coverage_secondary.json
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control flow validation
+4. Loop condition testing
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> num_branches, covered_branches, missing_branches
+- final mapping:
+  - Decision Outcome Verification = Available from gcov-branch-parser notebook output
+
+
+Conditional Logic Testing
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> num_branches, covered_branches, missing_branches
+- final mapping:
+  - Conditional Logic Testing = Available from gcov-branch-parser notebook output
+
+
+Control flow validation
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> num_branches, covered_branches, missing_branches
+- final mapping:
+  - Control flow validation = Available from gcov-branch-parser notebook output
+
+
+Loop condition testing
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> num_branches, covered_branches, missing_branches
+- final mapping:
+  - Loop condition testing = Available from gcov-branch-parser notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- num_branches = 17898
+- covered_branches = 2559
+- missing_branches = 15339
+- percent_branches_covered = 14.3
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control flow validation = Available
+- Loop condition testing = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- gcov-branch-parser output -> num_branches, covered_branches, missing_branches, percent_branches_covered

@@ -1,0 +1,8 @@
+{
+  "name": "javascript-security-eslint-tool",
+  "private": true,
+  "dependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-security": "^3.0.1"
+  }
+}

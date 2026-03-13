@@ -1,0 +1,194 @@
+eslint notebook output to classification mapping
+===============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+eslint.json relevant raw data
+```json
+[
+  {
+    "filePath": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\index.js",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  }
+]
+```
+
+eslint summary output
+```text
+{
+  "files": 129,
+  "messages": 0
+}
+```
+
+This file shows which metrics from the output of
+eslint_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- eslint.json
+- eslint summary output
+
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\Lint Rule Violation\eslint_report\eslint.json
+
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - eslint.json -> messages[]
+- final mapping:
+  - Rule Detection Test = Available from eslint notebook output
+
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - eslint summary output -> files
+  - eslint summary output -> messages
+- final mapping:
+  - Multiple Violations Detection = Available from eslint notebook output
+
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - repo configuration -> .eslintrc.json used by eslint run
+- final mapping:
+  - Configuration File Handling = Available from eslint notebook output
+
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - eslint.json -> machine-readable output
+- final mapping:
+  - CI/CD Integration Validation = Available from eslint notebook output
+
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - eslint.json -> errorCount
+  - eslint.json -> warningCount
+- final mapping:
+  - Rule Severity Classification = Available from eslint notebook output
+
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Custom Rule Validation = Not available from eslint notebook output
+
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - eslint.json -> messages when such rules are emitted
+- final mapping:
+  - Unused Variable Detection = Available from eslint notebook output
+
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - eslint.json -> messages when such rules are emitted
+- final mapping:
+  - Naming Convention Validation = Available from eslint notebook output
+
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - eslint.json -> messages when style rules are emitted
+- final mapping:
+  - Code Style Rule Validation = Available from eslint notebook output
+
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - eslint.json -> messages when complexity rules are emitted
+- final mapping:
+  - Complexity Rule Detection = Available from eslint notebook output
+
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - repo configuration -> eslint config support
+- final mapping:
+  - False Positive Prevention = Available from eslint notebook output
+
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - eslint.json -> filePath, messages, errorCount, warningCount
+- final mapping:
+  - Violation Reporting Validation = Available from eslint notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- eslint summary output -> files = 129
+- eslint summary output -> messages = 0
+- eslint.json -> errorCount = 0
+- eslint.json -> warningCount = 0
+
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Configuration File Handling = Available
+- CI/CD Integration Validation = Available
+- Rule Severity Classification = Available
+- Custom Rule Validation = N/A
+- Unused Variable Detection = Available
+- Naming Convention Validation = Available
+- Code Style Rule Validation = Available
+- Complexity Rule Detection = Available
+- False Positive Prevention = Available
+- Violation Reporting Validation = Available
+
+
+Short version
+-------------
+- Rule Detection Test -> eslint messages
+- Multiple Violations Detection -> files / message count
+- Configuration File Handling -> .eslintrc.json driven run
+- CI/CD Integration Validation -> json output
+- Rule Severity Classification -> errorCount / warningCount
+- Custom Rule Validation -> not available
+- Unused Variable Detection -> supported through eslint rules
+- Naming Convention Validation -> supported through eslint rules
+- Code Style Rule Validation -> supported through eslint rules
+- Complexity Rule Detection -> supported through eslint rules
+- False Positive Prevention -> eslint config and suppressions
+- Violation Reporting Validation -> filePath / messages / counts
+
+
+Not covered by eslint
+---------------------
+- Custom Rule Validation -> not demonstrated by this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- eslint.json -> filePath, messages, errorCount, warningCount, fixableErrorCount, fixableWarningCount
+- eslint summary output -> files, messages

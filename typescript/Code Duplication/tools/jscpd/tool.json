@@ -1,0 +1,5 @@
+{
+  "name": "jscpd",
+  "language": "typescript",
+  "purpose": "code duplication analysis"
+}

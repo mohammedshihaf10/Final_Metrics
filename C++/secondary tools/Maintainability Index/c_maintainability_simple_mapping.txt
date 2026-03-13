@@ -1,0 +1,105 @@
+c-maintainability-parser notebook output to classification mapping
+==================================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-maintainability-parser output
+```json
+{
+  "maintainability_index": 0.0,
+  "loc": 2550,
+  "comment_lines": 173,
+  "cyclomatic_total": 516,
+  "halstead_volume": 104170
+}
+```
+
+This file shows which metrics from the output of
+c_maintainability_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- c-maintainability-parser output
+
+Final classification
+--------------------
+1. Maintainability Assessment
+2. Code Quality Monitoring
+3. Code Review Assistance
+4. Refactoring Prioritization
+5. Risk Identification
+6. Technical Debt Detection
+7. Testability Evaluation
+
+Mapping
+-------
+
+Maintainability Assessment
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, cyclomatic_total, halstead_volume
+- final mapping:
+  - Maintainability Assessment = Available from c-maintainability-parser notebook output
+
+Code Quality Monitoring
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, comment_lines, cyclomatic_total, halstead_volume
+- final mapping:
+  - Code Quality Monitoring = Available from c-maintainability-parser notebook output
+
+Code Review Assistance
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, cyclomatic_total, halstead_volume
+- final mapping:
+  - Code Review Assistance = Available from c-maintainability-parser notebook output
+
+Refactoring Prioritization
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, cyclomatic_total, halstead_volume
+- final mapping:
+  - Refactoring Prioritization = Available from c-maintainability-parser notebook output
+
+Risk Identification
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, cyclomatic_total, halstead_volume
+- final mapping:
+  - Risk Identification = Available from c-maintainability-parser notebook output
+
+Technical Debt Detection
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, cyclomatic_total, halstead_volume
+- final mapping:
+  - Technical Debt Detection = Available from c-maintainability-parser notebook output
+
+Testability Evaluation
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, cyclomatic_total
+- final mapping:
+  - Testability Evaluation = Available from c-maintainability-parser notebook output
+Current result from your notebook output
+----------------------------------------
+- maintainability_index = 0.0
+- loc = 2550
+- comment_lines = 173
+- cyclomatic_total = 516
+- halstead_volume = 104170
+
+Final classification result
+---------------------------
+- Maintainability Assessment = Available
+- Code Quality Monitoring = Available
+- Code Review Assistance = Available
+- Refactoring Prioritization = Available
+- Risk Identification = Available
+- Technical Debt Detection = Available
+- Testability Evaluation = Available
+
+Short version
+-------------
+- Maintainability Assessment -> maintainability_index 0.0
+- Technical Debt Detection -> cyclomatic_total 516
+- Testability Evaluation -> loc 2550
+
+Parameters from output used for mapping
+---------------------------------------
+- c-maintainability-parser output -> maintainability_index, loc, comment_lines, cyclomatic_total, halstead_volume

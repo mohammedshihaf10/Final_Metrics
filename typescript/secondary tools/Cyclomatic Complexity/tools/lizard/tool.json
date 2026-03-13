@@ -1,0 +1,5 @@
+{
+  "name": "lizard",
+  "language": "typescript",
+  "purpose": "cyclomatic complexity analysis"
+}

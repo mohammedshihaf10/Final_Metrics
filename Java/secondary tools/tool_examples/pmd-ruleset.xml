@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset name="java-quality-demo"
+         xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 https://pmd.github.io/schema/ruleset_2_0_0.xsd">
+  <description>Focused ruleset for Java complexity and style checks.</description>
+  <rule ref="category/java/design.xml/CognitiveComplexity"/>
+  <rule ref="category/java/codestyle.xml/ShortVariable"/>
+  <rule ref="category/java/errorprone.xml/UnusedLocalVariable"/>
+</ruleset>

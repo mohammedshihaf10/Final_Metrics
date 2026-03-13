@@ -1,0 +1,6 @@
+{
+  "name": "secondary-git + lcov",
+  "kind": "secondary",
+  "language": "csharp",
+  "purpose": "coverage delta"
+}

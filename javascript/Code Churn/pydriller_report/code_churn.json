@@ -1,0 +1,170 @@
+{
+  "repo": "D:\\Projects\\sample repo\\javascript\\validator.js",
+  "summary": {
+    "total_commits": 2342,
+    "total_files_touched": 393,
+    "total_file_modifications": 6006
+  },
+  "top_files": [
+    {
+      "path": "validator.js",
+      "commit_count": 676,
+      "added_lines": 23714,
+      "deleted_lines": 23565,
+      "total_churn": 47279,
+      "last_commit": "941abe1e087477ad39c235ddd371df39c18a0659"
+    },
+    {
+      "path": "test\\validators.js",
+      "commit_count": 609,
+      "added_lines": 19251,
+      "deleted_lines": 5256,
+      "total_churn": 24507,
+      "last_commit": "7bef722a790b9a7709d7b2fd05afb9ce89f6f415"
+    },
+    {
+      "path": "package-lock.json",
+      "commit_count": 7,
+      "added_lines": 5117,
+      "deleted_lines": 5117,
+      "total_churn": 10234,
+      "last_commit": "cc8532fa6a2a1816bbdae17bb8e18fd8aee19db6"
+    },
+    {
+      "path": "yarn.lock",
+      "commit_count": 9,
+      "added_lines": 4242,
+      "deleted_lines": 4242,
+      "total_churn": 8484,
+      "last_commit": "cc8532fa6a2a1816bbdae17bb8e18fd8aee19db6"
+    },
+    {
+      "path": "test\\validators.test.js",
+      "commit_count": 122,
+      "added_lines": 2775,
+      "deleted_lines": 654,
+      "total_churn": 3429,
+      "last_commit": "9fa1e3a44a3fb371bc91cf8bb7e127ee4e049331"
+    },
+    {
+      "path": "README.md",
+      "commit_count": 590,
+      "added_lines": 1797,
+      "deleted_lines": 1509,
+      "total_churn": 3306,
+      "last_commit": "9fa1e3a44a3fb371bc91cf8bb7e127ee4e049331"
+    },
+    {
+      "path": "lib\\validator.js",
+      "commit_count": 106,
+      "added_lines": 1300,
+      "deleted_lines": 1315,
+      "total_churn": 2615,
+      "last_commit": "171a908dafc8cf0a2aad912fe5c127e59b57cac3"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "commit_count": 263,
+      "added_lines": 1836,
+      "deleted_lines": 577,
+      "total_churn": 2413,
+      "last_commit": "784e52a06205672577f897c6021b3100615340c1"
+    },
+    {
+      "path": "index.js",
+      "commit_count": 111,
+      "added_lines": 1023,
+      "deleted_lines": 1023,
+      "total_churn": 2046,
+      "last_commit": "941abe1e087477ad39c235ddd371df39c18a0659"
+    },
+    {
+      "path": "test\\validator.test.js",
+      "commit_count": 55,
+      "added_lines": 930,
+      "deleted_lines": 931,
+      "total_churn": 1861,
+      "last_commit": "06688233255360ff5e3087385664221053ea3822"
+    },
+    {
+      "path": "validator.min.js",
+      "commit_count": 566,
+      "added_lines": 967,
+      "deleted_lines": 893,
+      "total_churn": 1860,
+      "last_commit": "941abe1e087477ad39c235ddd371df39c18a0659"
+    },
+    {
+      "path": "src\\lib\\isTaxID.js",
+      "commit_count": 14,
+      "added_lines": 1421,
+      "deleted_lines": 118,
+      "total_churn": 1539,
+      "last_commit": "e8c6914f72f8a176ecffe034b8324265e8b4d3fe"
+    },
+    {
+      "path": "test\\sanitizers.js",
+      "commit_count": 41,
+      "added_lines": 826,
+      "deleted_lines": 342,
+      "total_churn": 1168,
+      "last_commit": "3fcf768f39eee371c7f7859db0495a114dd63d30"
+    },
+    {
+      "path": "lib\\entities.js",
+      "commit_count": 13,
+      "added_lines": 582,
+      "deleted_lines": 582,
+      "total_churn": 1164,
+      "last_commit": "942dcc9e7877ac82c22d4f1ea4dacf0b08271dd6"
+    },
+    {
+      "path": "lib\\validators.js",
+      "commit_count": 41,
+      "added_lines": 564,
+      "deleted_lines": 564,
+      "total_churn": 1128,
+      "last_commit": "171a908dafc8cf0a2aad912fe5c127e59b57cac3"
+    },
+    {
+      "path": "lib\\isIdentityCard.js",
+      "commit_count": 14,
+      "added_lines": 518,
+      "deleted_lines": 518,
+      "total_churn": 1036,
+      "last_commit": "9deb6296be0fbb7e54a75823d1c976c10e07e623"
+    },
+    {
+      "path": "package.json",
+      "commit_count": 291,
+      "added_lines": 500,
+      "deleted_lines": 423,
+      "total_churn": 923,
+      "last_commit": "784e52a06205672577f897c6021b3100615340c1"
+    },
+    {
+      "path": "lib\\xss.js",
+      "commit_count": 29,
+      "added_lines": 459,
+      "deleted_lines": 459,
+      "total_churn": 918,
+      "last_commit": "2d5d6999541add350fb396ef02dc42ca3215049e"
+    },
+    {
+      "path": "lib\\filter.js",
+      "commit_count": 26,
+      "added_lines": 384,
+      "deleted_lines": 384,
+      "total_churn": 768,
+      "last_commit": "171a908dafc8cf0a2aad912fe5c127e59b57cac3"
+    },
+    {
+      "path": "es\\lib\\isIdentityCard.js",
+      "commit_count": 7,
+      "added_lines": 332,
+      "deleted_lines": 332,
+      "total_churn": 664,
+      "last_commit": "9deb6296be0fbb7e54a75823d1c976c10e07e623"
+    }
+  ]
+}

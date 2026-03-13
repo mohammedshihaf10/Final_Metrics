@@ -1,0 +1,75 @@
+mutmut notebook output to classification mapping
+================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+mutmut runtime result
+```text
+To run mutmut on Windows, please use the WSL. Native windows support is tracked in issue https://github.com/boxed/mutmut/issues/397
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `mutmut_report.txt`
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Test Case Improvement Identification
+5. Edge Case Detection Support
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to:
+  - runtime limitation message
+- final mapping:
+  - Not available; mutmut could not run natively on Windows.
+
+Fault Detection Capability
+- maps to:
+  - runtime limitation message
+- final mapping:
+  - Not available.
+
+Test Coverage Quality Validation
+- maps to:
+  - runtime limitation message
+- final mapping:
+  - Not available.
+
+Test Case Improvement Identification
+- maps to:
+  - runtime limitation message
+- final mapping:
+  - Not available.
+
+Edge Case Detection Support
+- maps to:
+  - runtime limitation message
+- final mapping:
+  - Not available.
+
+Current result from your notebook output
+----------------------------------------
+- execution blocked because mutmut requested WSL on Windows.
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Not available
+- Fault Detection Capability = Not available
+- Test Coverage Quality Validation = Not available
+- Test Case Improvement Identification = Not available
+- Edge Case Detection Support = Not available
+
+Parameters from output used for mapping
+---------------------------------------
+- mutmut's stderr advice to use WSL
+
+Metric derivation
+-----------------
+- There are no numeric metrics because the execution never reached the mutation-run phase; the log message simply explains the tool limitation.

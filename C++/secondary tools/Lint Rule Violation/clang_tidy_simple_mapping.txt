@@ -1,0 +1,217 @@
+clang-tidy notebook output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+clang-tidy report output
+```text
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:43:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+   43 | #if defined(_MSC_VER)
+      |  ^~ ~~~~~~~~~~~~~~~~~
+      |  ifdef _MSC_VER
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:115:65: warning: parameter name 'va' is too short, expected at least 3 characters [readability-identifier-length]
+  115 |         static inline int TIXML_VSCPRINTF( const char* format, va_list va )
+      |                                                                        ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:117:11: warning: implicit conversion 'const char *' -> 'bool' [readability-implicit-bool-conversion]
+  117 |             if (!format) {
+      |                 ~^     
+      |                         == nullptr
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:127:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+  127 | #if defined(_WIN64)
+      |  ^~ ~~~~~~~~~~~~~~~
+      |  ifdef _WIN64
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:143:19: warning: variable name 'LF' is too short, expected at least 3 characters [readability-identifier-length]
+  143 | static const char LF = LINE_FEED;
+      |                   ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:145:19: warning: variable name 'CR' is too short, expected at least 3 characters [readability-identifier-length]
+  145 | static const char CR = CARRIAGE_RETURN;
+      |                   ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:209:10: warning: implicit conversion 'int' -> 'bool' [readability-implicit-bool-conversion]
+  209 |     if ( _flags & NEEDS_DELETE ) {
+      |          ^
+      |          (                    ) != 0
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:231:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  231 | char* StrPair::ParseText( char* p, const char* endTag, int strFlags, int* curLineNumPtr )
+      |                                 ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:242:13: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  242 |     while ( *p ) {
+      |             ^
+      |                != 0
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:246:11: warning: do not use 'else' after 'return' [readability-else-after-return]
+  246 |         } else if (*p == '\n') {
+      |           ^~~~~~~~~~~~~~~~~~~~~~
+  247 |             ++(*curLineNumPtr);
+      |             ~~~~~~~~~~~~~~~~~~~
+  248 |         }
+      |         ~
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:256:33: warning: parameter name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  256 | char* StrPair::ParseName( char* p )
+      |                                 ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:258:11: warning: implicit conversion 'char *' -> 'bool' [readability-implicit-bool-conversion]
+  258 |     if ( !p || !(*p) ) {
+      |          ~^
+      |          (  == nullptr)
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:258:17: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  258 |     if ( !p || !(*p) ) {
+      |                ~^
+      |                (     == 0)
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:267:13: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  267 |     while ( *p && XMLUtil::IsNameChar( static_cast<unsigned char>(*p) ) ) {
+      |             ^
+      |             (  != 0)
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:283:10: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  283 |     if ( *_start ) {
+      |          ^
+      |                  != 0
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:284:21: warning: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length]
+  284 |         const char* p = _start; // the read pointer
+      |                     ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:285:15: warning: variable name 'q' is too short, expected at least 3 characters [readability-identifier-length]
+  285 |         char* q = _start;       // the write pointer
+      |               ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:287:16: warning: implicit conversion 'char' -> 'bool' [readability-implicit-bool-conversion]
+  287 |         while( *p ) {
+      |                ^
+      |                   != 0
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:305:22: warning: function 'GetStr' has cognitive complexity of 80 (threshold 25) [readability-function-cognitive-complexity]
+  305 | const char* StrPair::GetStr()
+      |                      ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:307:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  307 |     TIXMLASSERT( _start );
+      |     ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.h:92:43: note: expanded from macro 'TIXMLASSERT'
+   92 | #   define TIXMLASSERT( x )               do {} while(false)
+      |                                           ^
+D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:308:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  308 |     TIXMLASSERT( _end );
+      |     ^
+... (truncated)
+```
+
+This file shows which metrics from the output of
+clang_tidy_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- clang-tidy report output
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - clang-tidy report output -> file path, line, warning text, check name
+- final mapping:
+  - Rule Detection Test = Available from clang-tidy notebook output
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - clang-tidy report output -> repeated warning entries
+- final mapping:
+  - Multiple Violations Detection = Available from clang-tidy notebook output
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Configuration File Handling = Not available from clang-tidy notebook output
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - clang-tidy report output -> text report output
+- final mapping:
+  - CI/CD Integration Validation = Available from clang-tidy notebook output
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Rule Severity Classification = Not available from clang-tidy notebook output
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Custom Rule Validation = Not available from clang-tidy notebook output
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - clang-tidy report output -> warning text, file path, line
+- final mapping:
+  - Unused Variable Detection = Available from clang-tidy notebook output
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - clang-tidy report output -> readability warning text
+- final mapping:
+  - Naming Convention Validation = Available from clang-tidy notebook output
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - clang-tidy report output -> warning text, check name
+- final mapping:
+  - Code Style Rule Validation = Available from clang-tidy notebook output
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - clang-tidy report output -> function warning text, line
+- final mapping:
+  - Complexity Rule Detection = Available from clang-tidy notebook output
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - False Positive Prevention = Not available from clang-tidy notebook output
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - clang-tidy report output -> file path, line, warning text, check name
+- final mapping:
+  - Violation Reporting Validation = Available from clang-tidy notebook output
+Current result from your notebook output
+----------------------------------------
+- warning_count = 297
+- first_warning = D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:43:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Configuration File Handling = N/A
+- CI/CD Integration Validation = Available
+- Rule Severity Classification = N/A
+- Custom Rule Validation = N/A
+- Unused Variable Detection = Available
+- Naming Convention Validation = Available
+- Code Style Rule Validation = Available
+- Complexity Rule Detection = Available
+- False Positive Prevention = N/A
+- Violation Reporting Validation = Available
+
+Short version
+-------------
+- Rule Detection Test -> 297 warnings found
+- Code Style Rule Validation -> first warning: D:/Projects/Metrics_derived/C++/tinyxml2/tinyxml2.cpp:43:2: warning: preprocessor condition can be written more concisely using '#ifdef' [readability-use-concise-preprocessor-directives]
+- Configuration File Handling -> not available
+- Rule Severity Classification -> not available
+
+Parameters from output used for mapping
+---------------------------------------
+- clang-tidy report output -> file path, line, warning text, check name

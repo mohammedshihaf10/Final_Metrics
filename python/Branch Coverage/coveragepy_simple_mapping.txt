@@ -1,0 +1,176 @@
+﻿coverage.py branch notebook output to classification mapping
+===========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage_branch_tmp.json relevant raw data
+```json
+{
+  "meta": {
+    "branch_coverage": true
+  },
+  "totals": {
+    "covered_lines": 20,
+    "num_statements": 21,
+    "percent_covered": 96.0,
+    "missing_lines": 1,
+    "num_branches": 4,
+    "covered_branches": 4,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0
+  }
+}
+```
+
+coverage_branch_tmp.xml relevant raw data
+```xml
+<coverage
+  lines-valid="21"
+  lines-covered="20"
+  line-rate="0.9524"
+  branches-valid="4"
+  branches-covered="4"
+  branch-rate="1"
+  complexity="0">
+```
+
+This file shows which metrics from the output of
+coveragepy_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- coverage_branch_tmp.json
+- coverage_branch_tmp.xml
+
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control flow validation
+4. Loop condition testing
+5. Edge case detection
+6. Logic Error detection
+7. Test case completeness
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\python\Cyclomatic Complexity\github-actions-cicd-example\coverage_branch_tmp.json
+- D:\Projects\sample repo\python\Cyclomatic Complexity\github-actions-cicd-example\coverage_branch_tmp.xml
+
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.json -> totals.covered_branches
+  - coverage_branch_tmp.json -> totals.num_branches
+  - coverage_branch_tmp.json -> totals.percent_branches_covered
+- final mapping:
+  - Decision Outcome Verification = Available from coverage.py notebook output
+
+
+Conditional Logic Testing
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.xml -> branch-rate
+  - coverage_branch_tmp.xml -> branches-covered
+  - coverage_branch_tmp.xml -> branches-valid
+- final mapping:
+  - Conditional Logic Testing = Available from coverage.py notebook output
+
+
+Control flow validation
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.xml -> branch-rate
+  - coverage_branch_tmp.json -> totals.covered_branches
+- final mapping:
+  - Control flow validation = Available from coverage.py notebook output
+
+
+Loop condition testing
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.json -> totals.num_branches
+  - coverage_branch_tmp.json -> totals.covered_branches
+- final mapping:
+  - Loop condition testing = Available from coverage.py notebook output
+
+
+Edge case detection
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.json -> totals.missing_branches
+  - coverage_branch_tmp.json -> totals.percent_branches_covered
+- final mapping:
+  - Edge case detection = Available from coverage.py notebook output
+
+
+Logic Error detection
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.json -> totals.missing_branches
+  - coverage_branch_tmp.xml -> branch-rate
+- final mapping:
+  - Logic Error detection = Available from coverage.py notebook output
+
+
+Test case completeness
+- maps to these notebook output metrics:
+  - coverage_branch_tmp.json -> totals.percent_branches_covered
+  - coverage_branch_tmp.xml -> branch-rate
+- final mapping:
+  - Test case completeness = Available from coverage.py notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- coverage_branch_tmp.json -> totals.covered_branches = 4
+- coverage_branch_tmp.json -> totals.num_branches = 4
+- coverage_branch_tmp.json -> totals.percent_branches_covered = 100.0
+- coverage_branch_tmp.json -> totals.missing_branches = 0
+- coverage_branch_tmp.xml -> branch-rate = 1
+- coverage_branch_tmp.xml -> branches-covered = 4
+- coverage_branch_tmp.xml -> branches-valid = 4
+
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control flow validation = Available
+- Loop condition testing = Available
+- Edge case detection = Available
+- Logic Error detection = Available
+- Test case completeness = Available
+
+
+Short version
+-------------
+- Decision Outcome Verification -> covered_branches / num_branches / percent_branches_covered
+- Conditional Logic Testing -> branch-rate / branches-covered / branches-valid
+- Control flow validation -> branch-rate
+- Loop condition testing -> covered_branches / num_branches
+- Edge case detection -> missing_branches / percent_branches_covered
+- Logic Error detection -> missing_branches / branch-rate
+- Test case completeness -> percent_branches_covered / branch-rate
+
+
+Not covered by coverage.py
+--------------------------
+- Condition Coverage -> not available as standalone condition coverage from this notebook output
+- Path Coverage -> not available from this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- coverage_branch_tmp.json -> totals.covered_lines, totals.num_statements, totals.percent_covered, totals.missing_lines
+- coverage_branch_tmp.json -> totals.num_branches, totals.covered_branches, totals.missing_branches, totals.percent_branches_covered
+- coverage_branch_tmp.xml -> line-rate, branch-rate, branches-covered, branches-valid
+
+Metric derivation
+-----------------
+- branch coverage percent = totals.percent_branches_covered (100.0) and branch-rate (1.0) both reflect covered_branches / num_branches.
+- missing_branches is the raw count of branch targets never executed (0 in this output), so Edge case detection and Logic Error detection rely on this zero value.
+- line-rate/lines-covered/lines-valid repeats the same coverage fraction as totals.percent_covered (96.0%), so statements coverage provides context for branch-level classifications.
+
+

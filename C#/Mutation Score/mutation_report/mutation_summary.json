@@ -1,0 +1,8 @@
+{
+  "tested_mutants": 0,
+  "killed_mutants": 0,
+  "survived_mutants": 0,
+  "compile_failures": 0,
+  "mutation_score": 0.0,
+  "survived_samples": []
+}

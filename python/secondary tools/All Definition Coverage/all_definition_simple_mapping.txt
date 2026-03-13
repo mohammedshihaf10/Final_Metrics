@@ -1,0 +1,103 @@
+coverage.py + symtable notebook output to classification mapping
+==============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all definition report summary
+```json
+{
+  "definitions_total": 9,
+  "definitions_covered": 9,
+  "definitions_with_covered_use": 6,
+  "uncovered_definitions": [
+    "add_arrays",
+    "load_datafile",
+    "unused_fn"
+  ]
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\All Definition Coverage\all_definition_report.json`
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Coverage measurement
+3. Reporting validation
+4. Definition-use sparseness detection
+5. Uncovered definition detection
+6. Edge-case handling
+
+Mapping
+-------
+
+Variable definition detection
+- maps to:
+  - `definitions_total`
+  - `definitions_covered`
+- final mapping:
+  - Variable definition detection = Available because the tool enumerated every defined symbol (`definitions_total` = `definitions_covered` = 9).
+
+Coverage measurement
+- maps to:
+  - `definitions_covered`
+  - `definitions_with_covered_use`
+- final mapping:
+  - Coverage measurement = Available as the report shows 9 definitions covered and 6 that also had covered uses.
+
+Reporting validation
+- maps to:
+  - `definitions_with_covered_use`
+  - `uncovered_definitions`
+- final mapping:
+  - Reporting validation = Available because the tool explicitly lists which definitions lack usage coverage, making the reporting trustworthy.
+
+Definition-use sparseness detection
+- maps to:
+  - `definitions_with_covered_use`
+  - `definitions_total`
+- final mapping:
+  - Definition-use sparseness detection = Available but indicates not all definitions have covered uses (6 of 9), so there is room for additional test instrumentation.
+
+Uncovered definition detection
+- maps to:
+  - `uncovered_definitions`
+- final mapping:
+  - Uncovered definition detection = Available via the list of `["add_arrays","load_datafile","unused_fn"]`.
+
+Edge-case handling
+- maps to:
+  - `uncovered_definitions`
+  - `definitions_with_covered_use`
+- final mapping:
+  - Edge-case handling = Available because absent uses highlight corner-case paths that tests must exercise.
+
+Current result from your notebook output
+----------------------------------------
+- definitions_total = 9
+- definitions_covered = 9
+- definitions_with_covered_use = 6
+- uncovered_definitions = ["add_arrays", "load_datafile", "unused_fn"]
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Coverage measurement = Available
+- Reporting validation = Available
+- Definition-use sparseness detection = Available
+- Uncovered definition detection = Available
+- Edge-case handling = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `definitions_total`, `definitions_covered`, `definitions_with_covered_use`
+- `uncovered_definitions`
+
+Metric derivation
+-----------------
+- Definition coverage percent = (definitions_covered / definitions_total) × 100 (100% in this run).
+- Usage coverage ratio = (definitions_with_covered_use / definitions_total) × 100 (66.7%), which the sparseness detection classification reuses.
+- The `uncovered_definitions` list is read directly to flag the definitions lacking covered uses, underpinning the uncovered definition and edge-case classifications.

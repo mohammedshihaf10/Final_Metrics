@@ -1,0 +1,14 @@
+{
+  "project": "D:\\Projects\\sample repo\\C#\\cJSON\\test\\GuardClauses.UnitTests\\GuardClauses.UnitTests.csproj",
+  "package_list": null,
+  "outdated": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Could not find file or directory 'D:\\Projects\\sample repo\\C#\\cJSON\\test\\GuardClauses.UnitTests\\GuardClauses.UnitTests.csproj'.\n"
+  },
+  "vulnerable": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Could not find file or directory 'D:\\Projects\\sample repo\\C#\\cJSON\\test\\GuardClauses.UnitTests\\GuardClauses.UnitTests.csproj'.\n"
+  }
+}

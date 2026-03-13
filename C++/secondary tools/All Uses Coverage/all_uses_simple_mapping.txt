@@ -1,0 +1,312 @@
+c-use-analyzer notebook output to classification mapping
+========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-use-analyzer output
+```json
+{
+  "definitions_total": 86,
+  "definition_use_pairs_total": 3176,
+  "covered_definition_use_pairs": 3176,
+  "c_use_pairs": 2676,
+  "p_use_pairs": 500,
+  "definition_use_pairs": [
+    {
+      "name": "count",
+      "def_line": 61,
+      "use_line": 783,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "count",
+      "def_line": 61,
+      "use_line": 795,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 222,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 224,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 225,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 226,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 239,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 243,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 245,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 348,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 349,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 350,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 351,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 361,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 362,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 369,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 370,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 374,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 441,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 448,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 451,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 464,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 468,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 486,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 494,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 497,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 571,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 572,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 2370,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "len",
+      "def_line": 94,
+      "use_line": 2372,
+      "use_kind": "p-use"
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+all_uses_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- c-use-analyzer output
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Computational use detection (c-use)
+3. Predicate use detection (p-use)
+4. Multiple definitions handling
+5. Cross-function use detection
+6. Coverage reporting validation
+7. Definition-use pair identification
+8. Unreachable use detection
+9. All uses coverage verification
+10. Partial uses coverage detection
+
+Mapping
+-------
+
+Variable definition detection
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> definitions_total, definition_use_pairs[].def_line, definition_use_pairs[].name
+- final mapping:
+  - Variable definition detection = Available from c-use-analyzer notebook output
+
+Computational use detection (c-use)
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> c_use_pairs, definition_use_pairs[].use_kind, definition_use_pairs[].use_line
+- final mapping:
+  - Computational use detection (c-use) = Available from c-use-analyzer notebook output
+
+Predicate use detection (p-use)
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> p_use_pairs, definition_use_pairs[].use_kind, definition_use_pairs[].use_line
+- final mapping:
+  - Predicate use detection (p-use) = Available from c-use-analyzer notebook output
+
+Multiple definitions handling
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> definitions_total, definition_use_pairs_total, definition_use_pairs[].def_line
+- final mapping:
+  - Multiple definitions handling = Available from c-use-analyzer notebook output
+
+Cross-function use detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Cross-function use detection = Not available from c-use-analyzer notebook output
+
+Coverage reporting validation
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> covered_definition_use_pairs, definition_use_pairs_total, definition_use_pairs[]
+- final mapping:
+  - Coverage reporting validation = Available from c-use-analyzer notebook output
+
+Definition-use pair identification
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> definition_use_pairs[].name, definition_use_pairs[].def_line, definition_use_pairs[].use_line, definition_use_pairs[].use_kind
+- final mapping:
+  - Definition-use pair identification = Available from c-use-analyzer notebook output
+
+Unreachable use detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Unreachable use detection = Not available from c-use-analyzer notebook output
+
+All uses coverage verification
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> covered_definition_use_pairs, definition_use_pairs_total
+- final mapping:
+  - All uses coverage verification = Available from c-use-analyzer notebook output
+
+Partial uses coverage detection
+- maps to these notebook output metrics:
+  - c-use-analyzer output -> c_use_pairs, p_use_pairs, definition_use_pairs_total
+- final mapping:
+  - Partial uses coverage detection = Available from c-use-analyzer notebook output
+Current result from your notebook output
+----------------------------------------
+- definitions_total = 86
+- definition_use_pairs_total = 3176
+- covered_definition_use_pairs = 3176
+- c_use_pairs = 2676
+- p_use_pairs = 500
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Computational use detection (c-use) = Available
+- Predicate use detection (p-use) = Available
+- Multiple definitions handling = Available
+- Cross-function use detection = N/A
+- Coverage reporting validation = Available
+- Definition-use pair identification = Available
+- Unreachable use detection = N/A
+- All uses coverage verification = Available
+- Partial uses coverage detection = Available
+
+Short version
+-------------
+- Computational use detection -> 2676 c-use pairs
+- Predicate use detection -> 500 p-use pairs
+- Cross-function use detection -> not available
+- Unreachable use detection -> not available
+
+Parameters from output used for mapping
+---------------------------------------
+- c-use-analyzer output -> definitions_total, definition_use_pairs_total, covered_definition_use_pairs, c_use_pairs, p_use_pairs, definition_use_pairs[].name, definition_use_pairs[].def_line, definition_use_pairs[].use_line, definition_use_pairs[].use_kind

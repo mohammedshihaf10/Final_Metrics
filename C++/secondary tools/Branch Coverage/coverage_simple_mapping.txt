@@ -1,0 +1,103 @@
+gcov-branch-parser notebook output to classification mapping
+============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+gcov-branch-parser output
+```json
+{
+  "num_branches": 916,
+  "covered_branches": 630,
+  "missing_branches": 286,
+  "percent_branches_covered": 68.78
+}
+```
+
+This file shows which metrics from the output of
+coverage_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- gcov-branch-parser output
+
+Final classification
+--------------------
+1. Decision Outcome Verification
+2. Conditional Logic Testing
+3. Control flow validation
+4. Loop condition testing
+5. Edge case detection
+6. Logic Error detection
+7. Test case completeness
+
+Mapping
+-------
+
+Decision Outcome Verification
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> covered_branches, num_branches, percent_branches_covered
+- final mapping:
+  - Decision Outcome Verification = Available from gcov-branch-parser notebook output
+
+Conditional Logic Testing
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> covered_branches, num_branches, percent_branches_covered
+- final mapping:
+  - Conditional Logic Testing = Available from gcov-branch-parser notebook output
+
+Control flow validation
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> covered_branches, missing_branches, num_branches
+- final mapping:
+  - Control flow validation = Available from gcov-branch-parser notebook output
+
+Loop condition testing
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> covered_branches, num_branches, percent_branches_covered
+- final mapping:
+  - Loop condition testing = Available from gcov-branch-parser notebook output
+
+Edge case detection
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> missing_branches
+- final mapping:
+  - Edge case detection = Available from gcov-branch-parser notebook output
+
+Logic Error detection
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> missing_branches, percent_branches_covered
+- final mapping:
+  - Logic Error detection = Available from gcov-branch-parser notebook output
+
+Test case completeness
+- maps to these notebook output metrics:
+  - gcov-branch-parser output -> percent_branches_covered
+- final mapping:
+  - Test case completeness = Available from gcov-branch-parser notebook output
+Current result from your notebook output
+----------------------------------------
+- num_branches = 916
+- covered_branches = 630
+- missing_branches = 286
+- percent_branches_covered = 68.78
+
+Final classification result
+---------------------------
+- Decision Outcome Verification = Available
+- Conditional Logic Testing = Available
+- Control flow validation = Available
+- Loop condition testing = Available
+- Edge case detection = Available
+- Logic Error detection = Available
+- Test case completeness = Available
+
+Short version
+-------------
+- Decision Outcome Verification -> 630 of 916 branches covered
+- Edge case detection -> 286 uncovered branches remain
+- Test case completeness -> 68.78% branch coverage
+
+Parameters from output used for mapping
+---------------------------------------
+- gcov-branch-parser output -> num_branches, covered_branches, missing_branches, percent_branches_covered

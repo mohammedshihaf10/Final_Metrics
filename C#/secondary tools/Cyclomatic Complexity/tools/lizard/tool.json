@@ -1,0 +1,6 @@
+{
+  "name": "secondary-lizard",
+  "language": "csharp",
+  "technique": "Cyclomatic Complexity",
+  "kind": "secondary"
+}

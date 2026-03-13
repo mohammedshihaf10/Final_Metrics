@@ -1,0 +1,20 @@
+cJSON_test 1 0.867163
+parse_examples 1 0.435439
+parse_number 1 0.432803
+parse_hex4 1 0.431757
+parse_string 1 0.440469
+parse_array 1 0.427029
+parse_object 1 0.42425
+parse_value 1 0.435603
+print_string 1 0.423747
+print_number 1 0.438598
+print_array 1 0.494586
+print_object 1 0.44666
+print_value 1 0.438208
+misc_tests 1 0.431207
+parse_with_opts 1 0.445184
+compare_tests 1 0.44454
+cjson_add 1 0.441508
+readme_examples 1 0.445103
+minify_tests 1 0.472904
+---

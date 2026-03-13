@@ -1,0 +1,169 @@
+typescript all uses output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all uses summary output
+```json
+{
+  "definitions_total": 4770,
+  "definition_use_pairs_total": 464194,
+  "covered_definition_use_pairs": 299807,
+  "uncovered_definition_use_pairs": 164387,
+  "c_use_pairs": 463045,
+  "p_use_pairs": 1149
+}
+```
+
+This file shows which metrics from the output of
+run_all_uses.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_uses_report.json
+
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Computational use detection (c-use)
+3. Predicate use detection (p-use)
+4. Multiple definitions handling
+5. Cross-function use detection
+6. Coverage reporting validation
+7. Definition-use pair identification
+8. Unreachable use detection
+9. All uses coverage verification
+10. Partial uses coverage detection
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\All Uses Coverage\dataflow_report\all_uses_report.json
+
+
+Mapping
+-------
+
+Variable definition detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definitions_total
+- final mapping:
+  - Variable definition detection = Available from typescript all uses output
+
+
+Computational use detection (c-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> c_use_pairs
+- final mapping:
+  - Computational use detection (c-use) = Available from typescript all uses output
+
+
+Predicate use detection (p-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> p_use_pairs
+- final mapping:
+  - Predicate use detection (p-use) = Available from typescript all uses output
+
+
+Multiple definitions handling
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs_total
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Multiple definitions handling = Available from typescript all uses output
+
+
+Cross-function use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Cross-function use detection = Limited evidence available from typescript all uses output
+
+
+Coverage reporting validation
+- maps to these notebook output metrics:
+  - all_uses_report.json
+- final mapping:
+  - Coverage reporting validation = Available from typescript all uses output
+
+
+Definition-use pair identification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs_total
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Definition-use pair identification = Available from typescript all uses output
+
+
+Unreachable use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Unreachable use detection = Available from typescript all uses output
+
+
+All uses coverage verification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> covered_definition_use_pairs
+  - all_uses_report.json -> definition_use_pairs_total
+- final mapping:
+  - All uses coverage verification = Available from typescript all uses output
+
+
+Partial uses coverage detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Partial uses coverage detection = Available from typescript all uses output
+
+
+Current result from your notebook output
+----------------------------------------
+- all_uses_report.json -> definitions_total = 4770
+- all_uses_report.json -> definition_use_pairs_total = 464194
+- all_uses_report.json -> covered_definition_use_pairs = 299807
+- all_uses_report.json -> uncovered_definition_use_pairs = 164387
+- all_uses_report.json -> c_use_pairs = 463045
+- all_uses_report.json -> p_use_pairs = 1149
+
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Computational use detection (c-use) = Available
+- Predicate use detection (p-use) = Available
+- Multiple definitions handling = Available
+- Cross-function use detection = Limited
+- Coverage reporting validation = Available
+- Definition-use pair identification = Available
+- Unreachable use detection = Available
+- All uses coverage verification = Available
+- Partial uses coverage detection = Available
+
+
+Short version
+-------------
+- Variable definition detection -> total definitions
+- Computational use detection -> c-use pairs
+- Predicate use detection -> p-use pairs
+- Multiple definitions handling -> total DU pairs and sample pairs
+- Cross-function use detection -> limited sample evidence
+- Coverage reporting validation -> JSON report
+- Definition-use pair identification -> DU pairs and sample pairs
+- Unreachable use detection -> uncovered DU pairs
+- All uses coverage verification -> covered and total DU pairs
+- Partial uses coverage detection -> uncovered DU pairs
+
+
+Not covered by typescript all uses analyzer
+-------------------------------------------
+- Exact interprocedural def-use tracing -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- all_uses_report.json -> definitions_total, definition_use_pairs_total
+- all_uses_report.json -> covered_definition_use_pairs, uncovered_definition_use_pairs
+- all_uses_report.json -> c_use_pairs, p_use_pairs, sample_pairs

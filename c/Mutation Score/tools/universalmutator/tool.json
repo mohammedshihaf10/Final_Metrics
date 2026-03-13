@@ -1,0 +1,6 @@
+{
+  "name": "universalmutator",
+  "kind": "venv",
+  "language": "c",
+  "purpose": "mutation testing"
+}

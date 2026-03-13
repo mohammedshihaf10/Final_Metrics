@@ -1,0 +1,155 @@
+cosmic-ray notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cosmic-ray session summary
+```text
+KILLED: 24
+SURVIVED: 1
+TOTAL: 25
+MUTATION SCORE: 96.0%
+```
+
+representative surviving mutant
+```text
+--- mutation diff ---
+@@ -20,7 +20,7 @@
+-            if idx == 0:
++            if idx <= 0:
+```
+
+This file shows which metrics from the output of
+mutmut_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cosmic_ray.sqlite session results
+- cosmic-ray dump output
+
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Test Case Improvement Identification
+5. Edge Case Detection
+6. Regression Testing Validation
+7. Code Logic Validation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\python\Mutation Score\cosmic_ray.sqlite
+
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to these notebook output metrics:
+  - cosmic-ray session summary -> TOTAL
+  - cosmic-ray session summary -> KILLED
+  - cosmic-ray session summary -> SURVIVED
+  - cosmic-ray session summary -> MUTATION SCORE
+- final mapping:
+  - Test Suite Effectiveness Evaluation = Available from cosmic-ray notebook output
+
+
+Fault Detection Capability
+- maps to these notebook output metrics:
+  - cosmic-ray session summary -> KILLED
+  - cosmic-ray session summary -> SURVIVED
+- final mapping:
+  - Fault Detection Capability = Available from cosmic-ray notebook output
+
+
+Test Coverage Quality Validation
+- maps to these notebook output metrics:
+  - cosmic-ray session summary -> MUTATION SCORE
+  - cosmic-ray session summary -> TOTAL
+- final mapping:
+  - Test Coverage Quality Validation = Available from cosmic-ray notebook output
+
+
+Test Case Improvement Identification
+- maps to these notebook output metrics:
+  - representative surviving mutant -> mutation diff
+  - cosmic-ray session summary -> SURVIVED
+- final mapping:
+  - Test Case Improvement Identification = Available from cosmic-ray notebook output
+
+
+Edge Case Detection
+- maps to these notebook output metrics:
+  - representative surviving mutant -> idx == 0 changed to idx <= 0
+- final mapping:
+  - Edge Case Detection = Available from cosmic-ray notebook output
+
+
+Regression Testing Validation
+- maps to these notebook output metrics:
+  - cosmic-ray session summary -> KILLED
+  - cosmic-ray session summary -> TOTAL
+- final mapping:
+  - Regression Testing Validation = Available from cosmic-ray notebook output
+
+
+Code Logic Validation
+- maps to these notebook output metrics:
+  - representative surviving mutant -> mutation diff
+  - cosmic-ray session summary -> KILLED
+- final mapping:
+  - Code Logic Validation = Available from cosmic-ray notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- cosmic-ray session summary -> KILLED = 24
+- cosmic-ray session summary -> SURVIVED = 1
+- cosmic-ray session summary -> TOTAL = 25
+- cosmic-ray session summary -> MUTATION SCORE = 96.0%
+- surviving mutant -> if idx == 0 changed to if idx <= 0
+
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Available
+- Fault Detection Capability = Available
+- Test Coverage Quality Validation = Available
+- Test Case Improvement Identification = Available
+- Edge Case Detection = Available
+- Regression Testing Validation = Available
+- Code Logic Validation = Available
+
+
+Short version
+-------------
+- Test Suite Effectiveness Evaluation -> total / killed / survived / mutation score
+- Fault Detection Capability -> killed / survived
+- Test Coverage Quality Validation -> mutation score
+- Test Case Improvement Identification -> surviving mutant diff
+- Edge Case Detection -> surviving edge-condition mutant
+- Regression Testing Validation -> killed mutants across reruns
+- Code Logic Validation -> mutation diffs and kill results
+
+
+Not covered by cosmic-ray
+-------------------------
+- None within this final classification set
+
+
+Parameters from output used for mapping
+---------------------------------------
+- cosmic-ray session summary -> TOTAL, KILLED, SURVIVED, MUTATION SCORE
+- cosmic-ray work results -> test_outcome
+- cosmic-ray mutation diff -> changed operator / changed comparison condition
+
+Metric derivation
+-----------------
+- cosmic-ray session summary provides TOTAL, KILLED, SURVIVED, MUTATION SCORE (raw output); the classification reuses those values directly.
+- cosmic-ray work results provides test_outcome (raw output); the classification reuses those values directly.
+- cosmic-ray mutation diff provides changed operator / changed comparison condition (raw output); the classification reuses those values directly.
+

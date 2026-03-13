@@ -1,0 +1,1251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.19.1"/>
+    <errors>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="40" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="41" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="42" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="43" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="44" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="45" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;float.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;float.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="46" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.h" line="86" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="cJSON.c">
+            <location file="cJSON.c" line="0" column="0"/>
+        </error>
+        <error id="uselessAssignmentPtrArg" severity="warning" msg="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" verbose="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="3200" column="5"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;(input_end-input_pointer)&lt;1&apos; is always false" verbose="Condition &apos;(input_end-input_pointer)&lt;1&apos; is always false" cwe="570" file0="cJSON.c">
+            <location file="cJSON.c" line="877" column="45" info="Condition &apos;(input_end-input_pointer)&lt;1&apos; is always false"/>
+            <location file="cJSON.c" line="867" column="26" info="Assuming that condition &apos;input_pointer&lt;input_end&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="821" column="42" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1721" column="41" info="Calling function &apos;parse_string&apos;, 2nd argument &apos;input_buffer&apos; value is 0"/>
+            <location file="cJSON.c" line="1731" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="822" column="38" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1721" column="41" info="Calling function &apos;parse_string&apos;, 2nd argument &apos;input_buffer&apos; value is 0"/>
+            <location file="cJSON.c" line="1731" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="827" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1721" column="41" info="Calling function &apos;parse_string&apos;, 2nd argument &apos;input_buffer&apos; value is 0"/>
+            <location file="cJSON.c" line="1731" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1497" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1511" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1501" column="5" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1511" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1503" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1511" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1509" column="5" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1511" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1520" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1518" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1662" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1668" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1666" column="5" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1668" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1673" column="5" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1675" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1683" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1681" column="9" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1688" column="5" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1713" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." verbose="Either the condition &apos;input_buffer!=NULL&apos; is redundant or there is possible null pointer dereference: input_buffer." cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="1719" column="9" info="Null pointer dereference"/>
+            <location file="cJSON.c" line="1731" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+            <symbol>input_buffer</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;item&apos; can be declared as pointer to const" verbose="Parameter &apos;item&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="1343" column="57" info="Parameter &apos;item&apos; can be declared as pointer to const"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;current_element&apos; can be declared as pointer to const" verbose="Variable &apos;current_element&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="1594" column="12" info="Variable &apos;current_element&apos; can be declared as pointer to const"/>
+            <symbol>current_element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;child&apos; can be declared as pointer to const" verbose="Variable &apos;child&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="1896" column="12" info="Variable &apos;child&apos; can be declared as pointer to const"/>
+            <symbol>child</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;item&apos; can be declared as pointer to const" verbose="Parameter &apos;item&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="2125" column="77" info="Parameter &apos;item&apos; can be declared as pointer to const"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;item&apos; can be declared as pointer to const" verbose="Parameter &apos;item&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="2135" column="99" info="Parameter &apos;item&apos; can be declared as pointer to const"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;child&apos; can be declared as pointer to const" verbose="Variable &apos;child&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="2787" column="12" info="Variable &apos;child&apos; can be declared as pointer to const"/>
+            <symbol>child</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;a_element&apos; can be declared as pointer to const" verbose="Variable &apos;a_element&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="3127" column="20" info="Variable &apos;a_element&apos; can be declared as pointer to const"/>
+            <symbol>a_element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;b_element&apos; can be declared as pointer to const" verbose="Variable &apos;b_element&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="3128" column="20" info="Variable &apos;b_element&apos; can be declared as pointer to const"/>
+            <symbol>b_element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;a_element&apos; can be declared as pointer to const" verbose="Variable &apos;a_element&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="3151" column="20" info="Variable &apos;a_element&apos; can be declared as pointer to const"/>
+            <symbol>a_element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;b_element&apos; can be declared as pointer to const" verbose="Variable &apos;b_element&apos; can be declared as pointer to const" cwe="398" file0="cJSON.c">
+            <location file="cJSON.c" line="3152" column="20" info="Variable &apos;b_element&apos; can be declared as pointer to const"/>
+            <symbol>b_element</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;length&apos; is assigned a value that is never used." verbose="Variable &apos;length&apos; is assigned a value that is never used." cwe="563" file0="cJSON.c">
+            <location file="cJSON.c" line="1593" column="19"/>
+            <symbol>length</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;locale.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;locale.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON.c" line="49" column="2"/>
+        </error>
+        <error id="invalidFunctionArg" severity="error" msg="Invalid sqrt() argument nr 1. The value is -1 but the valid values are &apos;0.0:&apos;." verbose="Invalid sqrt() argument nr 1. The value is -1 but the valid values are &apos;0.0:&apos;." cwe="628" file0="cJSON.c">
+            <location file="cJSON.c" line="113" column="25" info="Invalid argument"/>
+            <symbol>sqrt</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations." cwe="398">
+            <location file="cJSON.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="37" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="38" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="39" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="40" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="41" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="42" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;float.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;float.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="43" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="cJSON_Utils.c" line="44" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;status&apos; can be reduced." verbose="The scope of the variable &apos;status&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="1041" column="9"/>
+            <symbol>status</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;status&apos; can be reduced." verbose="The scope of the variable &apos;status&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="1070" column="9"/>
+            <symbol>status</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;current_item&apos; can be declared as pointer to const" verbose="Variable &apos;current_item&apos; can be declared as pointer to const" cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="488" column="12" info="Variable &apos;current_item&apos; can be declared as pointer to const"/>
+            <symbol>current_item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;operation&apos; can be declared as pointer to const" verbose="Variable &apos;operation&apos; can be declared as pointer to const" cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="744" column="12" info="Variable &apos;operation&apos; can be declared as pointer to const"/>
+            <symbol>operation</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;path&apos; can be declared as pointer to const" verbose="Variable &apos;path&apos; can be declared as pointer to const" cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="809" column="12" info="Variable &apos;path&apos; can be declared as pointer to const"/>
+            <symbol>path</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;from&apos; can be declared as pointer to const" verbose="Variable &apos;from&apos; can be declared as pointer to const" cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="908" column="16" info="Variable &apos;from&apos; can be declared as pointer to const"/>
+            <symbol>from</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;patch_child&apos; can be declared as pointer to const" verbose="Variable &apos;patch_child&apos; can be declared as pointer to const" cwe="398" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="1323" column="12" info="Variable &apos;patch_child&apos; can be declared as pointer to const"/>
+            <symbol>patch_child</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;status&apos; is assigned a value that is never used." verbose="Variable &apos;status&apos; is assigned a value that is never used." cwe="563" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="1041" column="16"/>
+            <symbol>status</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;status&apos; is assigned a value that is never used." verbose="Variable &apos;status&apos; is assigned a value that is never used." cwe="563" file0="cJSON_Utils.c">
+            <location file="cJSON_Utils.c" line="1070" column="16"/>
+            <symbol>status</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="test.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="test.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="test.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="test.c">
+            <location file="test.c" line="0" column="0"/>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;ids&apos; can be declared as const array" verbose="Variable &apos;ids&apos; can be declared as const array" cwe="398" file0="test.c">
+            <location file="test.c" line="138" column="9" info="Variable &apos;ids&apos; can be declared as const array"/>
+            <symbol>ids</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;fields&apos; can be declared as const array" verbose="Variable &apos;fields&apos; can be declared as const array" cwe="398" file0="test.c">
+            <location file="test.c" line="140" column="19" info="Variable &apos;fields&apos; can be declared as const array"/>
+            <symbol>fields</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/cjson_add.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/cjson_add.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/cjson_add.c" line="25" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;setjmp.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;setjmp.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/unity/src/unity_internals.h" line="13" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;math.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/unity/src/unity_internals.h" line="17" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/unity/src/unity_internals.h" line="26" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/unity/src/unity_internals.h" line="30" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/unity/src/unity_internals.h" line="243" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;item!=NULL&apos; is redundant or there is possible null pointer dereference: item." verbose="Either the condition &apos;item!=NULL&apos; is redundant or there is possible null pointer dereference: item." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/common.h" line="34" column="10" info="Null pointer dereference"/>
+            <location file="tests/common.h" line="30" column="15" info="Assuming that condition &apos;item!=NULL&apos; is not redundant"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((null=cJSON_GetObjectItemCaseSensitive(root,&quot;null&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: null." verbose="Either the condition &apos;((null=cJSON_GetObjectItemCaseSensitive(root,&quot;null&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: null." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="56" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="55" column="5" info="Assuming that condition &apos;((null=cJSON_GetObjectItemCaseSensitive(root,&quot;null&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>null</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: true_item." verbose="Either the condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: true_item." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="92" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="91" column="5" info="Assuming that condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>true_item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: false_item." verbose="Either the condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: false_item." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="172" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="171" column="5" info="Assuming that condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>false_item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: true_item." verbose="Either the condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: true_item." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="209" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="208" column="5" info="Assuming that condition &apos;((true_item=cJSON_GetObjectItemCaseSensitive(root,&quot;true&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>true_item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: false_item." verbose="Either the condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: false_item." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="214" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="213" column="5" info="Assuming that condition &apos;((false_item=cJSON_GetObjectItemCaseSensitive(root,&quot;false&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>false_item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." verbose="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="251" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="249" column="5" info="Assuming that condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>number</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." verbose="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="252" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="249" column="5" info="Assuming that condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>number</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." verbose="Either the condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: number." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="253" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="249" column="5" info="Assuming that condition &apos;((number=cJSON_GetObjectItemCaseSensitive(root,&quot;number&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>number</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: string." verbose="Either the condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: string." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="289" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="288" column="5" info="Assuming that condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>string</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: string." verbose="Either the condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: string." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="290" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="288" column="5" info="Assuming that condition &apos;((string=cJSON_GetObjectItemCaseSensitive(root,&quot;string&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>string</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: raw." verbose="Either the condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: raw." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="326" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="325" column="5" info="Assuming that condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>raw</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: raw." verbose="Either the condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: raw." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="327" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="325" column="5" info="Assuming that condition &apos;((raw=cJSON_GetObjectItemCaseSensitive(root,&quot;raw&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>raw</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((object=cJSON_GetObjectItemCaseSensitive(root,&quot;object&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: object." verbose="Either the condition &apos;((object=cJSON_GetObjectItemCaseSensitive(root,&quot;object&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: object." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="362" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="361" column="5" info="Assuming that condition &apos;((object=cJSON_GetObjectItemCaseSensitive(root,&quot;object&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>object</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;((array=cJSON_GetObjectItemCaseSensitive(root,&quot;array&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: array." verbose="Either the condition &apos;((array=cJSON_GetObjectItemCaseSensitive(root,&quot;array&quot;)))!=NULL&apos; is redundant or there is possible null pointer dereference: array." cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="397" column="5" info="Null pointer dereference"/>
+            <location file="tests/cjson_add.c" line="396" column="5" info="Assuming that condition &apos;((array=cJSON_GetObjectItemCaseSensitive(root,&quot;array&quot;)))!=NULL&apos; is not redundant"/>
+            <symbol>array</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;null&apos; can be declared as pointer to const" verbose="Variable &apos;null&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="51" column="12" info="Variable &apos;null&apos; can be declared as pointer to const"/>
+            <symbol>null</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;true_item&apos; can be declared as pointer to const" verbose="Variable &apos;true_item&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="87" column="12" info="Variable &apos;true_item&apos; can be declared as pointer to const"/>
+            <symbol>true_item</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;numbers&apos; can be declared as const array" verbose="Variable &apos;numbers&apos; can be declared as const array" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="122" column="9" info="Variable &apos;numbers&apos; can be declared as const array"/>
+            <symbol>numbers</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;numbers&apos; can be declared as const array" verbose="Variable &apos;numbers&apos; can be declared as const array" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="133" column="11" info="Variable &apos;numbers&apos; can be declared as const array"/>
+            <symbol>numbers</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;numbers&apos; can be declared as const array" verbose="Variable &apos;numbers&apos; can be declared as const array" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="144" column="12" info="Variable &apos;numbers&apos; can be declared as const array"/>
+            <symbol>numbers</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;false_item&apos; can be declared as pointer to const" verbose="Variable &apos;false_item&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="167" column="12" info="Variable &apos;false_item&apos; can be declared as pointer to const"/>
+            <symbol>false_item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;true_item&apos; can be declared as pointer to const" verbose="Variable &apos;true_item&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="203" column="12" info="Variable &apos;true_item&apos; can be declared as pointer to const"/>
+            <symbol>true_item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;false_item&apos; can be declared as pointer to const" verbose="Variable &apos;false_item&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="204" column="12" info="Variable &apos;false_item&apos; can be declared as pointer to const"/>
+            <symbol>false_item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;number&apos; can be declared as pointer to const" verbose="Variable &apos;number&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="245" column="12" info="Variable &apos;number&apos; can be declared as pointer to const"/>
+            <symbol>number</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;string&apos; can be declared as pointer to const" verbose="Variable &apos;string&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="284" column="12" info="Variable &apos;string&apos; can be declared as pointer to const"/>
+            <symbol>string</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;raw&apos; can be declared as pointer to const" verbose="Variable &apos;raw&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="321" column="12" info="Variable &apos;raw&apos; can be declared as pointer to const"/>
+            <symbol>raw</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;object&apos; can be declared as pointer to const" verbose="Variable &apos;object&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="358" column="12" info="Variable &apos;object&apos; can be declared as pointer to const"/>
+            <symbol>object</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;array&apos; can be declared as pointer to const" verbose="Variable &apos;array&apos; can be declared as pointer to const" cwe="398" file0="tests/cjson_add.c">
+            <location file="tests/cjson_add.c" line="393" column="12" info="Variable &apos;array&apos; can be declared as pointer to const"/>
+            <symbol>array</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\cjson_add.c" file="tests/cjson_add.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/compare_tests.c">
+            <location file="tests/compare_tests.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(raw2)!=NULL&apos; is redundant or there is possible null pointer dereference: raw2." verbose="Either the condition &apos;(raw2)!=NULL&apos; is redundant or there is possible null pointer dereference: raw2." cwe="476" file0="tests/compare_tests.c">
+            <location file="tests/compare_tests.c" line="132" column="5" info="Null pointer dereference"/>
+            <location file="tests/compare_tests.c" line="129" column="5" info="Assuming that condition &apos;(raw2)!=NULL&apos; is not redundant"/>
+            <symbol>raw2</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\compare_tests.c" file="tests/compare_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/json_patch_tests.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/json_patch_tests.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/json_patch_tests.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;doc&apos; can be declared as pointer to const" verbose="Variable &apos;doc&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="51" column="12" info="Variable &apos;doc&apos; can be declared as pointer to const"/>
+            <symbol>doc</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;patch&apos; can be declared as pointer to const" verbose="Variable &apos;patch&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="52" column="12" info="Variable &apos;patch&apos; can be declared as pointer to const"/>
+            <symbol>patch</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;expected&apos; can be declared as pointer to const" verbose="Variable &apos;expected&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="53" column="12" info="Variable &apos;expected&apos; can be declared as pointer to const"/>
+            <symbol>expected</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;error_element&apos; can be declared as pointer to const" verbose="Variable &apos;error_element&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="54" column="12" info="Variable &apos;error_element&apos; can be declared as pointer to const"/>
+            <symbol>error_element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;comment&apos; can be declared as pointer to const" verbose="Variable &apos;comment&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="55" column="12" info="Variable &apos;comment&apos; can be declared as pointer to const"/>
+            <symbol>comment</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;disabled&apos; can be declared as pointer to const" verbose="Variable &apos;disabled&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="56" column="12" info="Variable &apos;disabled&apos; can be declared as pointer to const"/>
+            <symbol>disabled</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;disabled&apos; can be declared as pointer to const" verbose="Variable &apos;disabled&apos; can be declared as pointer to const" cwe="398" file0="tests/json_patch_tests.c">
+            <location file="tests/json_patch_tests.c" line="127" column="12" info="Variable &apos;disabled&apos; can be declared as pointer to const"/>
+            <symbol>disabled</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\json_patch_tests.c" file="tests/json_patch_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/minify_tests.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/minify_tests.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/minify_tests.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: minified" verbose="If memory allocation fails, then there is a possible null pointer dereference: minified" cwe="476" file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="50" column="12" info="Null pointer dereference"/>
+            <location file="tests/minify_tests.c" line="48" column="22" info="Assignment &apos;minified=(char*)malloc(sizeof(to_minify))&apos;, assigned value is 0"/>
+            <location file="tests/minify_tests.c" line="48" column="36" info="Assuming allocation function fails"/>
+            <symbol>minified</symbol>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: minified" verbose="If memory allocation fails, then there is a possible null pointer dereference: minified" cwe="476" file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="64" column="12" info="Null pointer dereference"/>
+            <location file="tests/minify_tests.c" line="62" column="22" info="Assignment &apos;minified=(char*)malloc(sizeof(to_minify))&apos;, assigned value is 0"/>
+            <location file="tests/minify_tests.c" line="62" column="36" info="Assuming allocation function fails"/>
+            <symbol>minified</symbol>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: minified" verbose="If memory allocation fails, then there is a possible null pointer dereference: minified" cwe="476" file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="78" column="12" info="Null pointer dereference"/>
+            <location file="tests/minify_tests.c" line="76" column="22" info="Assignment &apos;minified=(char*)malloc(sizeof(to_minify))&apos;, assigned value is 0"/>
+            <location file="tests/minify_tests.c" line="76" column="36" info="Assuming allocation function fails"/>
+            <symbol>minified</symbol>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: minified" verbose="If memory allocation fails, then there is a possible null pointer dereference: minified" cwe="476" file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="92" column="12" info="Null pointer dereference"/>
+            <location file="tests/minify_tests.c" line="90" column="22" info="Assignment &apos;minified=(char*)malloc(sizeof(to_minify))&apos;, assigned value is 0"/>
+            <location file="tests/minify_tests.c" line="90" column="36" info="Assuming allocation function fails"/>
+            <symbol>minified</symbol>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: buffer" verbose="If memory allocation fails, then there is a possible null pointer dereference: buffer" cwe="476" file0="tests/minify_tests.c">
+            <location file="tests/minify_tests.c" line="147" column="12" info="Null pointer dereference"/>
+            <location file="tests/minify_tests.c" line="146" column="20" info="Assignment &apos;buffer=(char*)malloc(sizeof(to_minify))&apos;, assigned value is 0"/>
+            <location file="tests/minify_tests.c" line="146" column="34" info="Assuming allocation function fails"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\minify_tests.c" file="tests/minify_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_tests.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_tests.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_tests.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="81" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="80" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="85" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="84" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="89" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="88" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="112" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="111" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="116" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="115" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." verbose="Either the condition &apos;(found)!=NULL&apos; is redundant or there is possible null pointer dereference: found." cwe="476" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="120" column="5" info="Null pointer dereference"/>
+            <location file="tests/misc_tests.c" line="119" column="5" info="Assuming that condition &apos;(found)!=NULL&apos; is not redundant"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;ptr1&apos; is assigned an expression that holds the same value." verbose="Variable &apos;ptr1&apos; is assigned an expression that holds the same value." cwe="563" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="714" column="5"/>
+            <location file="tests/misc_tests.c" line="707" column="10" info="ptr1 is assigned &apos;item1-&gt;valuestring&apos; here."/>
+            <symbol>ptr1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;element_pointer&apos; can be declared as pointer to const" verbose="Variable &apos;element_pointer&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="35" column="12" info="Variable &apos;element_pointer&apos; can be declared as pointer to const"/>
+            <symbol>element_pointer</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;element&apos; can be declared as pointer to const" verbose="Variable &apos;element&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="62" column="12" info="Variable &apos;element&apos; can be declared as pointer to const"/>
+            <symbol>element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;found&apos; can be declared as pointer to const" verbose="Variable &apos;found&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="69" column="12" info="Variable &apos;found&apos; can be declared as pointer to const"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;found&apos; can be declared as pointer to const" verbose="Variable &apos;found&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="100" column="12" info="Variable &apos;found&apos; can be declared as pointer to const"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;found&apos; can be declared as pointer to const" verbose="Variable &apos;found&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="131" column="12" info="Variable &apos;found&apos; can be declared as pointer to const"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;found&apos; can be declared as pointer to const" verbose="Variable &apos;found&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="143" column="12" info="Variable &apos;found&apos; can be declared as pointer to const"/>
+            <symbol>found</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;x&apos; can be declared as pointer to const" verbose="Variable &apos;x&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="227" column="12" info="Variable &apos;x&apos; can be declared as pointer to const"/>
+            <symbol>x</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str2&apos; can be declared as pointer to const" verbose="Variable &apos;str2&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="495" column="11" info="Variable &apos;str2&apos; can be declared as pointer to const"/>
+            <symbol>str2</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ptr1&apos; can be declared as pointer to const" verbose="Variable &apos;ptr1&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="701" column="11" info="Variable &apos;ptr1&apos; can be declared as pointer to const"/>
+            <symbol>ptr1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;return_value&apos; can be declared as pointer to const" verbose="Variable &apos;return_value&apos; can be declared as pointer to const" cwe="398" file0="tests/misc_tests.c">
+            <location file="tests/misc_tests.c" line="702" column="11" info="Variable &apos;return_value&apos; can be declared as pointer to const"/>
+            <symbol>return_value</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\misc_tests.c" file="tests/misc_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_utils_tests.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_utils_tests.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/misc_utils_tests.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/misc_utils_tests.c">
+            <location file="tests/misc_utils_tests.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\misc_utils_tests.c" file="tests/misc_utils_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/old_utils_tests.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/old_utils_tests.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/old_utils_tests.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/old_utils_tests.c">
+            <location file="tests/old_utils_tests.c" line="0" column="0"/>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;numbers&apos; can be declared as const array" verbose="Variable &apos;numbers&apos; can be declared as const array" cwe="398" file0="tests/old_utils_tests.c">
+            <location file="tests/old_utils_tests.c" line="91" column="9" info="Variable &apos;numbers&apos; can be declared as const array"/>
+            <symbol>numbers</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;current_element&apos; can be declared as pointer to const" verbose="Variable &apos;current_element&apos; can be declared as pointer to const" cwe="398" file0="tests/old_utils_tests.c">
+            <location file="tests/old_utils_tests.c" line="145" column="12" info="Variable &apos;current_element&apos; can be declared as pointer to const"/>
+            <symbol>current_element</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\old_utils_tests.c" file="tests/old_utils_tests.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_array.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_array.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_array.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_array.c">
+            <location file="tests/parse_array.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(array_item)!=NULL&apos; is redundant or there is possible null pointer dereference: array_item." verbose="Either the condition &apos;(array_item)!=NULL&apos; is redundant or there is possible null pointer dereference: array_item." cwe="476" file0="tests/parse_array.c">
+            <location file="tests/parse_array.c" line="37" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_array.c" line="35" column="5" info="Assuming that condition &apos;(array_item)!=NULL&apos; is not redundant"/>
+            <symbol>array_item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="1145" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2458" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2469" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2480" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2491" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2502" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2528" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2545" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2557" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2567" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2578" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2595" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_array.c">
+            <location file="cJSON.c" line="2606" column="12" info="Shadow variable"/>
+            <location file="tests/parse_array.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;array_item&apos; can be declared as pointer to const" verbose="Parameter &apos;array_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_array.c">
+            <location file="tests/parse_array.c" line="33" column="36" info="Parameter &apos;array_item&apos; can be declared as pointer to const"/>
+            <symbol>array_item</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;node&apos; can be declared as pointer to const" verbose="Variable &apos;node&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_array.c">
+            <location file="tests/parse_array.c" line="118" column="16" info="Variable &apos;node&apos; can be declared as pointer to const"/>
+            <symbol>node</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_array.c" file="tests/parse_array.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_examples.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_examples.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_examples.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_examples.c">
+            <location file="tests/parse_examples.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;expected_path!=NULL&apos; is redundant or there is possible null pointer dereference: filename." verbose="Either the condition &apos;expected_path!=NULL&apos; is redundant or there is possible null pointer dereference: filename." cwe="476" file0="tests/parse_examples.c">
+            <location file="tests/common.h" line="54" column="18" info="Null pointer dereference"/>
+            <location file="tests/parse_examples.c" line="72" column="26" info="Calling function &apos;read_file&apos;, 1st argument &apos;expected_path&apos; value is 0"/>
+            <location file="tests/parse_examples.c" line="103" column="23" info="Assuming that condition &apos;expected_path!=NULL&apos; is not redundant"/>
+            <symbol>filename</symbol>
+        </error>
+        <error id="nullPointerOutOfMemory" severity="warning" msg="If memory allocation fails, then there is a possible null pointer dereference: exact_size_heap" verbose="If memory allocation fails, then there is a possible null pointer dereference: exact_size_heap" cwe="476" file0="tests/parse_examples.c">
+            <location file="tests/parse_examples.c" line="272" column="16" info="Null pointer dereference"/>
+            <location file="tests/parse_examples.c" line="269" column="33" info="Assignment &apos;exact_size_heap=(char*)malloc(len)&apos;, assigned value is 0"/>
+            <location file="tests/parse_examples.c" line="269" column="46" info="Assuming allocation function fails"/>
+            <symbol>exact_size_heap</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_examples.c" file="tests/parse_examples.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_hex4.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_hex4.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_hex4.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_hex4.c">
+            <location file="tests/parse_hex4.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_hex4.c" file="tests/parse_hex4.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_number.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_number.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_number.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_number.c">
+            <location file="tests/parse_number.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(number_item)!=NULL&apos; is redundant or there is possible null pointer dereference: number_item." verbose="Either the condition &apos;(number_item)!=NULL&apos; is redundant or there is possible null pointer dereference: number_item." cwe="476" file0="tests/parse_number.c">
+            <location file="tests/parse_number.c" line="37" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_number.c" line="35" column="5" info="Assuming that condition &apos;(number_item)!=NULL&apos; is not redundant"/>
+            <symbol>number_item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="1145" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2458" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2469" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2480" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2491" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2502" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2528" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2545" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2557" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2567" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2578" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2595" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_number.c">
+            <location file="cJSON.c" line="2606" column="12" info="Shadow variable"/>
+            <location file="tests/parse_number.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;number_item&apos; can be declared as pointer to const" verbose="Parameter &apos;number_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_number.c">
+            <location file="tests/parse_number.c" line="33" column="37" info="Parameter &apos;number_item&apos; can be declared as pointer to const"/>
+            <symbol>number_item</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_number.c" file="tests/parse_number.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_object.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_object.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_object.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_object.c">
+            <location file="tests/parse_object.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(object_item)!=NULL&apos; is redundant or there is possible null pointer dereference: object_item." verbose="Either the condition &apos;(object_item)!=NULL&apos; is redundant or there is possible null pointer dereference: object_item." cwe="476" file0="tests/parse_object.c">
+            <location file="tests/parse_object.c" line="37" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_object.c" line="35" column="5" info="Assuming that condition &apos;(object_item)!=NULL&apos; is not redundant"/>
+            <symbol>object_item</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(child_item)!=NULL&apos; is redundant or there is possible null pointer dereference: child_item." verbose="Either the condition &apos;(child_item)!=NULL&apos; is redundant or there is possible null pointer dereference: child_item." cwe="476" file0="tests/parse_object.c">
+            <location file="tests/parse_object.c" line="48" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_object.c" line="47" column="5" info="Assuming that condition &apos;(child_item)!=NULL&apos; is not redundant"/>
+            <symbol>child_item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="1145" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2458" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2469" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2480" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2491" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2502" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2528" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2545" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2557" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2567" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2578" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2595" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_object.c">
+            <location file="cJSON.c" line="2606" column="12" info="Shadow variable"/>
+            <location file="tests/parse_object.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;object_item&apos; can be declared as pointer to const" verbose="Parameter &apos;object_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_object.c">
+            <location file="tests/parse_object.c" line="33" column="37" info="Parameter &apos;object_item&apos; can be declared as pointer to const"/>
+            <symbol>object_item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;child_item&apos; can be declared as pointer to const" verbose="Parameter &apos;child_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_object.c">
+            <location file="tests/parse_object.c" line="45" column="36" info="Parameter &apos;child_item&apos; can be declared as pointer to const"/>
+            <symbol>child_item</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_object.c" file="tests/parse_object.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_string.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_string.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_string.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_string.c">
+            <location file="tests/parse_string.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(string_item)!=NULL&apos; is redundant or there is possible null pointer dereference: string_item." verbose="Either the condition &apos;(string_item)!=NULL&apos; is redundant or there is possible null pointer dereference: string_item." cwe="476" file0="tests/parse_string.c">
+            <location file="tests/parse_string.c" line="37" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_string.c" line="35" column="5" info="Assuming that condition &apos;(string_item)!=NULL&apos; is not redundant"/>
+            <symbol>string_item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="1145" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2458" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2469" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2480" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2491" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2502" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2528" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2545" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2557" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2567" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2578" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2595" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_string.c">
+            <location file="cJSON.c" line="2606" column="12" info="Shadow variable"/>
+            <location file="tests/parse_string.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;string_item&apos; can be declared as pointer to const" verbose="Parameter &apos;string_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_string.c">
+            <location file="tests/parse_string.c" line="33" column="37" info="Parameter &apos;string_item&apos; can be declared as pointer to const"/>
+            <symbol>string_item</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_string.c" file="tests/parse_string.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_value.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_value.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/parse_value.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_value.c">
+            <location file="tests/parse_value.c" line="0" column="0"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;(value_item)!=NULL&apos; is redundant or there is possible null pointer dereference: value_item." verbose="Either the condition &apos;(value_item)!=NULL&apos; is redundant or there is possible null pointer dereference: value_item." cwe="476" file0="tests/parse_value.c">
+            <location file="tests/parse_value.c" line="37" column="5" info="Null pointer dereference"/>
+            <location file="tests/parse_value.c" line="35" column="5" info="Assuming that condition &apos;(value_item)!=NULL&apos; is not redundant"/>
+            <symbol>value_item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="1145" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2458" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2469" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2480" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2491" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2502" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2528" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2545" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2557" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2567" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2578" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2595" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;item&apos; shadows outer variable" verbose="Local variable &apos;item&apos; shadows outer variable" cwe="398" file0="tests/parse_value.c">
+            <location file="cJSON.c" line="2606" column="12" info="Shadow variable"/>
+            <location file="tests/parse_value.c" line="31" column="14" info="Shadowed declaration"/>
+            <symbol>item</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;value_item&apos; can be declared as pointer to const" verbose="Parameter &apos;value_item&apos; can be declared as pointer to const" cwe="398" file0="tests/parse_value.c">
+            <location file="tests/parse_value.c" line="33" column="36" info="Parameter &apos;value_item&apos; can be declared as pointer to const"/>
+            <symbol>value_item</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_value.c" file="tests/parse_value.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/parse_with_opts.c">
+            <location file="tests/parse_with_opts.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\parse_with_opts.c" file="tests/parse_with_opts.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/print_array.c">
+            <location file="tests/print_array.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\print_array.c" file="tests/print_array.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/print_number.c">
+            <location file="tests/print_number.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;new_buffer[i]==&apos;0&apos;&apos; is always true" verbose="Condition &apos;new_buffer[i]==&apos;0&apos;&apos; is always true" cwe="571" file0="tests/print_number.c">
+            <location file="tests/print_number.c" line="52" column="82" info="Condition &apos;new_buffer[i]==&apos;0&apos;&apos; is always true"/>
+            <location file="tests/print_number.c" line="50" column="34" info="Assuming that condition &apos;new_buffer[i]==&apos;0&apos;&apos; is not redundant"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;buffer.buffer&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;buffer.buffer&apos; is reassigned a value before the old one has been used." cwe="563" file0="tests/print_number.c">
+            <location file="tests/print_number.c" line="39" column="19" info="buffer.buffer is overwritten"/>
+            <location file="tests/print_number.c" line="34" column="19" info="buffer.buffer is assigned"/>
+            <symbol>buffer.buffer</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\print_number.c" file="tests/print_number.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/print_object.c">
+            <location file="tests/print_object.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\print_object.c" file="tests/print_object.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/print_string.c">
+            <location file="tests/print_string.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\print_string.c" file="tests/print_string.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/print_value.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/print_value.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/print_value.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/print_value.c">
+            <location file="tests/print_value.c" line="0" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\print_value.c" file="tests/print_value.c" line="0" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/readme_examples.c" line="23" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/readme_examples.c" line="24" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tests/readme_examples.c" line="25" column="2"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tests/readme_examples.c">
+            <location file="tests/readme_examples.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;width&apos; can be declared as pointer to const" verbose="Variable &apos;width&apos; can be declared as pointer to const" cwe="398" file0="tests/readme_examples.c">
+            <location file="tests/readme_examples.c" line="196" column="16" info="Variable &apos;width&apos; can be declared as pointer to const"/>
+            <symbol>width</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;height&apos; can be declared as pointer to const" verbose="Variable &apos;height&apos; can be declared as pointer to const" cwe="398" file0="tests/readme_examples.c">
+            <location file="tests/readme_examples.c" line="197" column="16" info="Variable &apos;height&apos; can be declared as pointer to const"/>
+            <symbol>height</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 34 configurations. Use --force to check all configurations." cwe="398">
+            <location origfile="tests\readme_examples.c" file="tests/readme_examples.c" line="0" column="0"/>
+        </error>
+        <error id="ctunullpointer" severity="warning" msg="Null pointer dereference: input_buffer" verbose="Null pointer dereference: input_buffer" cwe="476" file0="cJSON.c">
+            <location file="cJSON.c" line="821" column="42" info="Dereferencing argument input_buffer that is null"/>
+            <location file="cJSON.c" line="1721" column="26" info="Calling function parse_string, 2nd argument is null"/>
+            <location file="cJSON.c" line="1731" column="13" info="Assuming that condition &apos;input_buffer!=NULL&apos; is not redundant"/>
+        </error>
+        <error id="ctunullpointer" severity="warning" msg="Null pointer dereference: filename" verbose="Null pointer dereference: filename" cwe="476" file0="tests/cjson_add.c">
+            <location file="tests/common.h" line="54" column="18" info="Dereferencing argument filename that is null"/>
+            <location file="tests/parse_examples.c" line="34" column="21" info="Calling function read_file, 1st argument is null"/>
+            <location file="tests/parse_examples.c" line="76" column="22" info="Calling function parse_file, 1st argument is null"/>
+            <location file="tests/parse_examples.c" line="99" column="19" info="Assuming that condition &apos;test_path!=NULL&apos; is not redundant"/>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;cJSONUtils_GenerateMergePatchCaseSensitive&apos; is never used." verbose="The function &apos;cJSONUtils_GenerateMergePatchCaseSensitive&apos; is never used." cwe="561">
+            <location file="cJSON_Utils.c" line="1478" column="23"/>
+            <symbol>cJSONUtils_GenerateMergePatchCaseSensitive</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;setUp&apos; is never used." verbose="The function &apos;setUp&apos; is never used." cwe="561">
+            <location file="tests/unity_setup.c" line="2" column="6"/>
+            <symbol>setUp</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;tearDown&apos; is never used." verbose="The function &apos;tearDown&apos; is never used." cwe="561">
+            <location file="tests/unity_setup.c" line="3" column="6"/>
+            <symbol>tearDown</symbol>
+        </error>
+        <error id="staticFunction" severity="style" msg="The function &apos;cJSON_ParseWithLengthOpts&apos; should have static linkage since it is not used outside of its translation unit." verbose="The function &apos;cJSON_ParseWithLengthOpts&apos; should have static linkage since it is not used outside of its translation unit.">
+            <location file="cJSON.c" line="1142" column="23"/>
+            <symbol>cJSON_ParseWithLengthOpts</symbol>
+        </error>
+        <error id="staticFunction" severity="style" msg="The function &apos;cJSON_CreateTrue&apos; should have static linkage since it is not used outside of its translation unit." verbose="The function &apos;cJSON_CreateTrue&apos; should have static linkage since it is not used outside of its translation unit.">
+            <location file="cJSON.c" line="2467" column="23"/>
+            <symbol>cJSON_CreateTrue</symbol>
+        </error>
+        <error id="staticFunction" severity="style" msg="The function &apos;cJSON_CreateBool&apos; should have static linkage since it is not used outside of its translation unit." verbose="The function &apos;cJSON_CreateBool&apos; should have static linkage since it is not used outside of its translation unit.">
+            <location file="cJSON.c" line="2489" column="23"/>
+            <symbol>cJSON_CreateBool</symbol>
+        </error>
+        <error id="staticFunction" severity="style" msg="The function &apos;cJSON_Duplicate_rec&apos; should have static linkage since it is not used outside of its translation unit." verbose="The function &apos;cJSON_Duplicate_rec&apos; should have static linkage since it is not used outside of its translation unit.">
+            <location file="cJSON.c" line="2784" column="9"/>
+            <symbol>cJSON_Duplicate_rec</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 119/975 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 119/975 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

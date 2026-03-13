@@ -1,0 +1,5 @@
+{
+  "name": "eslint-plugin-security",
+  "language": "javascript",
+  "purpose": "static vulnerability analysis"
+}

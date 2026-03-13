@@ -1,0 +1,17 @@
+Technique: Code Churn
+
+Primary tool: git_churn
+
+Raw output fields:
+- File path
+- Commit count
+- Added lines
+- Deleted lines
+- Recent churn score
+
+Classification mapping:
+- Risk-based testing prioritization
+- Regression testing focus
+- Defect prediction
+- Test case maintenance identification
+- Change Impact analysis

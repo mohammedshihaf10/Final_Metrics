@@ -1,0 +1,26 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+from _runner_common import ensure_command, ensure_download, load_tool_config, parse_known_runner_args, resolve_repo, run_command, tool_dir
+
+
+def checkstyle_jar() -> Path:
+    config = load_tool_config("checkstyle")
+    return ensure_download(config["install"]["url"], tool_dir("checkstyle") / config["install"]["archive_name"])
+
+
+def main() -> int:
+    _, args, tool_args = parse_known_runner_args("Install or run Checkstyle for Java repositories.")
+
+    if args.command == "install":
+        checkstyle_jar()
+        return 0
+
+    ensure_command("java")
+    repo = resolve_repo(args.repo)
+    return run_command(["java", "-jar", str(checkstyle_jar()), *tool_args], cwd=repo)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

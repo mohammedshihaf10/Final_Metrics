@@ -1,0 +1,21 @@
+Technique: Dependency Risk (SCA)
+
+Primary tool: OWASP Dependency-Check
+
+Raw output fields:
+- Package name
+- Version
+- CVE id
+- CVSS score
+- Severity
+- License data
+
+Classification mapping:
+- Vulnerability dependency detection
+- Outdated dependency detection
+- Transitive dependency analysis
+- License compliance testing
+- Supply chain security analysis
+- Dependency health monitoring
+- Risk Prioritization
+- Continuous dependency monitoring

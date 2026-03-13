@@ -1,0 +1,10 @@
+{
+  "name": "secondary-lizard",
+  "entrypoint": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "lizard"
+  ],
+  "kind": "secondary",
+  "language": "csharp"
+}

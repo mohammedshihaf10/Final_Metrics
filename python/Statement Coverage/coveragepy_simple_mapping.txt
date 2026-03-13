@@ -1,0 +1,156 @@
+﻿coverage.py statement notebook output to classification mapping
+==============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage_statement.json relevant raw data
+```json
+{
+  "totals": {
+    "covered_lines": 20,
+    "num_statements": 21,
+    "percent_covered": 95.23809523809524,
+    "missing_lines": 1
+  },
+  "files": {
+    "actionscicd\\somecode.py": {
+      "summary": {
+        "covered_lines": 17,
+        "num_statements": 18,
+        "percent_covered": 94.44444444444444,
+        "missing_lines": 1
+      },
+      "missing_lines": [35]
+    }
+  }
+}
+```
+
+coverage report output
+```text
+Name                           Stmts   Miss  Cover
+--------------------------------------------------
+actionscicd\__init__.py            3      0   100%
+actionscicd\data\__init__.py       0      0   100%
+actionscicd\somecode.py           18      1    94%
+--------------------------------------------------
+TOTAL                             21      1    95%
+```
+
+This file shows which metrics from the output of
+coveragepy_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- coverage_statement.json
+- coverage report output
+
+
+Final classification
+--------------------
+1. Code Execution verification
+2. Unit testing support
+3. Basic logic validation
+4. Dead code detection
+5. Test completeness evaluation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\python\Cyclomatic Complexity\github-actions-cicd-example\coverage_statement.json
+
+
+Mapping
+-------
+
+Code Execution verification
+- maps to these notebook output metrics:
+  - coverage_statement.json -> totals.covered_lines
+  - coverage_statement.json -> totals.num_statements
+  - coverage_statement.json -> totals.percent_covered
+- final mapping:
+  - Code Execution verification = Available from coverage.py notebook output
+
+
+Unit testing support
+- maps to these notebook output metrics:
+  - coverage report output -> TOTAL row
+  - coverage_statement.json -> totals.covered_lines
+- final mapping:
+  - Unit testing support = Available from coverage.py notebook output
+
+
+Basic logic validation
+- maps to these notebook output metrics:
+  - coverage_statement.json -> files.actionscicd\\somecode.py.summary.percent_covered
+  - coverage report output -> per-file coverage values
+- final mapping:
+  - Basic logic validation = Available from coverage.py notebook output
+
+
+Dead code detection
+- maps to these notebook output metrics:
+  - coverage_statement.json -> files.actionscicd\\somecode.py.missing_lines
+  - coverage_statement.json -> totals.missing_lines
+- final mapping:
+  - Dead code detection = Available from coverage.py notebook output
+
+
+Test completeness evaluation
+- maps to these notebook output metrics:
+  - coverage_statement.json -> totals.percent_covered
+  - coverage_statement.json -> totals.covered_lines
+  - coverage_statement.json -> totals.num_statements
+- final mapping:
+  - Test completeness evaluation = Available from coverage.py notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- coverage_statement.json -> totals.covered_lines = 20
+- coverage_statement.json -> totals.num_statements = 21
+- coverage_statement.json -> totals.percent_covered = 95.23809523809524
+- coverage_statement.json -> totals.missing_lines = 1
+- coverage_statement.json -> files.actionscicd\somecode.py.missing_lines = [35]
+
+
+Final classification result
+---------------------------
+- Code Execution verification = Available
+- Unit testing support = Available
+- Basic logic validation = Available
+- Dead code detection = Available
+- Test completeness evaluation = Available
+
+
+Short version
+-------------
+- Code Execution verification -> covered_lines / num_statements / percent_covered
+- Unit testing support -> statement coverage from pytest run
+- Basic logic validation -> per-file percent_covered
+- Dead code detection -> missing_lines
+- Test completeness evaluation -> total percent_covered
+
+
+Not covered by coverage.py
+--------------------------
+- Decision Coverage -> not part of this statement-only notebook output
+- Condition Coverage -> not available from this notebook output
+- Path Coverage -> not available from this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- coverage_statement.json -> totals.covered_lines, totals.num_statements, totals.percent_covered, totals.missing_lines
+- coverage_statement.json -> files.*.summary.covered_lines, files.*.summary.num_statements, files.*.summary.percent_covered
+- coverage_statement.json -> files.*.missing_lines
+- coverage report output -> Stmts, Miss, Cover
+
+Metric derivation
+-----------------
+- statement coverage percent = totals.percent_covered (95.24%) computed from `covered_lines / num_statements`.
+- per-file coverage uses each file’s `summary.percent_covered` (e.g., `actionscicd\somecode.py` at 94.44%) to validate basic logic and detect dead code via `missing_lines`.
+- missing or uncovered definitions and lines (e.g., missing line 35) are used directly to support dead-code detection and edge-case reporting; no further aggregation is applied.
+
+

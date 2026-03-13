@@ -1,0 +1,6 @@
+{
+  "name": "secondary-universalmutator",
+  "kind": "secondary",
+  "language": "csharp",
+  "purpose": "mutation testing"
+}

@@ -1,0 +1,5 @@
+# ninja log v7
+7	776	7949970539276395	CMakeFiles/tinyxml2.dir/tinyxml2.cpp.obj	109b08bc01a0d45b
+778	1013	7949970546984467	libtinyxml2.a	141f0eb1e7f65131
+58	1792	7949970539791649	CMakeFiles/xmltest.dir/xmltest.cpp.obj	bc4c1986e11660e0
+1794	2107	7949970557140252	xmltest.exe	3f0df36c636f2ca5

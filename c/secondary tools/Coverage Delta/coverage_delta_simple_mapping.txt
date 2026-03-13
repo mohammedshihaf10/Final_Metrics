@@ -1,0 +1,105 @@
+coverage-diff-analyzer notebook output to classification mapping
+================================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage-diff-analyzer output
+```json
+{
+  "base_ref": "HEAD~1",
+  "head_ref": "HEAD",
+  "changed_lines": 10,
+  "covered_changed_lines": 2,
+  "uncovered_changed_lines": 8,
+  "diff_coverage_percent": 20.0,
+  "files": [
+    {
+      "path": "cJSON.c",
+      "changed_lines": [
+        1601,
+        1602,
+        1603,
+        1604,
+        1605,
+        1786,
+        1787,
+        1788,
+        1789,
+        1790
+      ],
+      "covered_changed_lines": [
+        1601,
+        1786
+      ],
+      "changed_line_count": 10,
+      "covered_changed_line_count": 2
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+coverage_diff_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- coverage_delta_secondary.json
+
+Final classification
+--------------------
+1. Regression Testing Monitoring
+2. Test Suite Effectiveness Tracking
+3. New code testing validation
+4. Quality Improvement Measurement
+
+Mapping
+-------
+
+Regression Testing Monitoring
+- maps to these notebook output metrics:
+  - coverage-diff-analyzer output -> base_ref, head_ref, changed_lines
+- final mapping:
+  - Regression Testing Monitoring = Available from coverage-diff-analyzer notebook output
+
+
+Test Suite Effectiveness Tracking
+- maps to these notebook output metrics:
+  - coverage-diff-analyzer output -> base_ref, head_ref, changed_lines
+- final mapping:
+  - Test Suite Effectiveness Tracking = Available from coverage-diff-analyzer notebook output
+
+
+New code testing validation
+- maps to these notebook output metrics:
+  - coverage-diff-analyzer output -> base_ref, head_ref, changed_lines
+- final mapping:
+  - New code testing validation = Available from coverage-diff-analyzer notebook output
+
+
+Quality Improvement Measurement
+- maps to these notebook output metrics:
+  - coverage-diff-analyzer output -> base_ref, head_ref, changed_lines
+- final mapping:
+  - Quality Improvement Measurement = Available from coverage-diff-analyzer notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- base_ref = HEAD~1
+- head_ref = HEAD
+- changed_lines = 10
+- covered_changed_lines = 2
+- uncovered_changed_lines = 8
+- diff_coverage_percent = 20.0
+
+Final classification result
+---------------------------
+- Regression Testing Monitoring = Available
+- Test Suite Effectiveness Tracking = Available
+- New code testing validation = Available
+- Quality Improvement Measurement = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- coverage-diff-analyzer output -> base_ref, head_ref, changed_lines, covered_changed_lines, uncovered_changed_lines, diff_coverage_percent, files

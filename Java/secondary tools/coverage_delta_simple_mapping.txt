@@ -1,0 +1,19 @@
+Technique: Coverage Delta
+
+Primary tool: coverage_delta
+
+Raw output fields:
+- Previous statement coverage
+- Current statement coverage
+- Previous branch coverage
+- Current branch coverage
+- Per-file deltas
+
+Classification mapping:
+- Regression Testing Monitoring
+- Test Suite Effectiveness Tracking
+- New code testing validation
+- Quality Improvement Measurement
+- Test Coverage Trend Monitoring
+- CI/CD Quality Gate Enforcement
+- Change Impact Analysis

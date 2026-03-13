@@ -1,0 +1,2 @@
+universalmutator==1.1.13
+setuptools==80.9.0

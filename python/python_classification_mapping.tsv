@@ -1,0 +1,114 @@
+TECHINIQUE	CLASSIFICATION	TOOL	PARAMETERS	GENERIC NOTE
+Cyclomatic Complexity	Control Flow Testing	CrossHair cover	generated path inputs; route_order call tuples	Path exploration coverage via concrete inputs
+Cyclomatic Complexity	Decision Coverage	coverage.py (branch)	covered_branches; num_branches; percent_branches_covered; branch-rate	Decision validation through branch coverage metrics
+Cyclomatic Complexity	Condition Coverage	pymcdc	condition truth combos per decision (member/express etc); coverage status	MC/DC requirements coverage listing
+Cyclomatic Complexity	Path Coverage	CrossHair cover	distinct execution path tuples per branch	Path coverage verified via generated inputs
+Cyclomatic Complexity	Maintainability Analysis	lizard	CCN, NLOC, token, PARAM, file averages	Structural complexity metrics highlight maintainability hotspots
+Cyclomatic Complexity	Maintainability Analysis	radon	grade; complexity; maintainability; LOC; comments; vocabulary	Code complexity maintainability index summary
+Cyclomatic Complexity	Test Prioritization	testmon	passed/deselected count; dependency DB selective execution	Test prioritization cues from previous surgery
+Cognitive Complexity	Code Understandability Analysis	cognitive-ast	function list with zero complexity; max_complexity	Functions flagged with low cognitive complexity
+Cognitive Complexity	Maintainability Evaluation	cognitive-ast	max_complexity; functions data	Maintainability view from cognitive scores
+Cognitive Complexity	Testability Analysis	cognitive-ast	complexity=0 for functions	Testability improved by simple functions
+Cognitive Complexity	Risk Detection	cognitive-ast	max_complexity=0; absence of high complexity	Risk low due to simple functions
+Cognitive Complexity	Refactoring Guidance	cognitive-ast	function list; complexity per function	Guidance to review each function's complexity even when zero
+Cognitive Complexity	Refactoring Guidance	pyrefact	analysis summary? (if data not available use same as cognitive-ast)	Refactor candidates driven by cognitive metrics
+Cognitive Complexity	Code Review Support	cognitive-ast	function list	Gives code reviewers function names and scores
+Cognitive Complexity	Testing Effort Prioritization	cognitive-ast	complexity per function	Allocates testing effort via complexity ranking
+Maintainability Index	Maintainability Assessment	radon	grade; complexity; maintainability index	Overall maintainability index result
+Maintainability Index	Code Quality Monitoring	radon	vocabulary; length; effort metrics	Complexity-driven quality stats
+Maintainability Index	Code Review Assistance	radon	similar metrics to support reviews	Data points for reviewers around complexity/effort
+Maintainability Index	Refactoring Prioritization	radon	effort; difficulty; time	Points to functions needing refactor
+Maintainability Index	Risk Identification	radon	suspect complexity/higher difficulty	Finds code at risk via maintainability indices
+Maintainability Index	Technical Debt Detection	radon	volume; effort; bugs	Flags debt-packed areas (high effort/time)
+Maintainability Index	Testability Evaluation	radon	maintainability index; complexity	Task readiness per index for testing
+Code Duplication	Maintainability Testing	jscpd	lines, tokens, duplicate %	Highlights duplicate blocks affecting maintainability
+Code Duplication	Defect Propagation Risk Detection	jscpd	clone pairs across files	Duplicate logic spreads defects
+Code Duplication	Refactoring Identification	jscpd	console clone matches	Duplicate blocks signal refactor opportunities
+Code Duplication	Code Quality Assessment	jscpd	duplication percentages	Quantifies duplication-based code quality
+Code Duplication	Test Maintenance Reduction (partial)	jscpd	duplicate test logic	Pools repeated tests for maintenance considerations
+Code Duplication	Refactoring Opportunity Detection	jscpd	exact clone contexts	Concrete targets for refactoring
+Code Duplication	Risk-based testing prioritization (partial)	jscpd	duplication hotspots	Allocates testing where duplication multiplies risk
+Lint / Rule Violation	Rule Detection Test	pylint (or biome)	rule counts; messages; pass/fail	Identifies rule violations
+Lint / Rule Violation	Multiple Violations Detection	pylint	nb of violations	Demonstrates repeated rule hits
+Lint / Rule Violation	Configuration File Handling	pylint	configuration-driven run details	Shows config respect
+Lint / Rule Violation	CI/CD Integration Validation	pylint	json/text outputs	CI-friendly lint output
+Lint / Rule Violation	Rule Severity Classification	pylint	error/warning counts	Gauges rule severity distribution
+Lint / Rule Violation	Custom Rule Validation	pylint	custom rule codes (if present)	Product-specific rule support
+Lint / Rule Violation	Unused Variable Detection	pylint	E0151 etc when flagged	Targets unused variable warnings
+Lint / Rule Violation	Naming Convention Validation	pylint	naming rule violations	Ensures naming style
+Lint / Rule Violation	Code Style Rule Validation	pylint	style violation counts	Tracks code style compliance
+Lint / Rule Violation	Complexity Rule Detection	pylint	cyclomatic or complexity warnings	Reveals complexity rule triggers
+Lint / Rule Violation	False Positive Prevention	pylint	config suppressions	Shows control over false positives
+Lint / Rule Violation	Violation Reporting Validation	pylint	summary counts & diagnostics	Verifies reporting output
+Static Vulnerabilities (SAST)	Security Vulnerability detection	semgrep/r<?? use semgrep?>	rule IDs; messages	Detects security issues
+Static Vulnerabilities (SAST)	Secure Coding validation	semgrep	rule IDs; config	Ensures secure coding via semgrep
+Static Vulnerabilities (SAST)	Input Validation Testing	semgrep	routes covering input conditions	Assesses input filtering
+Static Vulnerabilities (SAST)	Data flow security analysis	semgrep	data flow rule IDs	Reduces data-flow risks
+Static Vulnerabilities (SAST)	Authentication and authorization weakness detection	semgrep	auth-specific rules	Highlights auth issues
+Static Vulnerabilities (SAST)	Dependency and library vulnerability detection (partial)	bandit/search rules	dependency scans partial	Tracks library-based vulnerabilities
+Static Vulnerabilities (SAST)	Compliance and security standard validation	semgrep/rule IDs	instruction via compliance rules	Shows standards coverage
+Dependency Risk (SCA)	Vulnerability dependency detection	pipaudit/vuln report	vulnerability counts & CVE	Identifies vulnerable deps
+Dependency Risk (SCA)	Outdated dependency detection	pipaudit/latest versions	current vs secure versions	Warns outdated versions
+Dependency Risk (SCA)	Transitive dependency analysis	pipaudit/transitive counts	transitive dependency count	Shows dependency tree depth
+Dependency Risk (SCA)	License compliance testing	pipaudit/license info (if available)	License metadata (if reported)
+Dependency Risk (SCA)	Supply chain security analysis	pipaudit	top-level/transitive/vuln stats	Provides supply chain health snapshot
+Dependency Risk (SCA)	Dependency health monitoring	pipaudit/audit return code; counts	Test health via counts & status
+Dependency Risk (SCA)	Risk Prioritization	pipaudit/vuln severity counts	severity breakdown informs priorities
+Dependency Risk (SCA)	Continuous dependency monitoring	pipaudit/json outputs	repeatable summary for audits
+Code Churn	Risk-based testing prioritization	pydriller	modified lines, commit counts, churn ranks	Funnels focus onto high churn files
+Code Churn	Regression testing focus	pydriller	frequent commit counts	Targets regression-prone files
+Code Churn	Defect prediction	pydriller	added/deleted line counts	Signals defect-prone churn
+Code Churn	Test case maintenance identification	pydriller	test files churn info	Highlights test files needing updates
+Code Churn	Change Impact analysis	pydriller	commit/file scope data	Shows change blast radius
+Statement Coverage	Code Execution verification	coverage.py statements	covered lines vs total lines	Executes main statements
+Statement Coverage	Unit testing support	coverage.py statements	test execution counts + coverage	Confirms tests exercise code
+Statement Coverage	Basic logic validation	coverage.py statements	file percent/per file coverage	Ensures logic flow is validated
+Statement Coverage	Dead code detection	coverage.py statements	missing lines and coverage gaps	Shows dead code potential
+Statement Coverage	Test completeness evaluation	coverage.py statements	percent coverage, missing lines	Quantifies completeness
+Branch Coverage	Decision Outcome Verification	coverage.py branch	covered branches/total; branch rate	Model decision correctness
+Branch Coverage	Conditional Logic Testing	coverage.py branch	branch-rate; condition truth combos	Tests conditional coverage
+Branch Coverage	Control flow validation	coverage.py branch	summary branch counts	Validates control-flow paths
+Branch Coverage	Loop condition testing	coverage.py branch	loop branch counts	Verifies loop execution
+Branch Coverage	Edge case detection	coverage.py branch	missing branches; coverage gaps	Identifies edge-case logic
+Branch Coverage	Logic Error detection	coverage.py branch	uncovered branches indicates logic fail	Logic gaps flagged
+Branch Coverage	Test case completeness	coverage.py branch	branch coverage percent assures completeness
+Path Coverage	Path detection test	coverage path report	covered functions; estimated paths	Path coverage detection
+Path Coverage	Path execution tracking	crosshair/coverage path	data paths covered	Tracks executed paths
+Path Coverage	Complete coverage path verification	path-ranking metrics	covered vs estimated paths	Confirms path coverage completion
+Path Coverage	Partial path coverage detection	path report	covered flags partial coverage	Flags partial coverage
+Path Coverage	Nested condition path testing	path coverage	estimated paths by function	Nested condition exploration
+Path Coverage	Loop path detection	path report	path counts for loops	Loop-specific path tracking
+Path Coverage	Unreachable path detection	path report	covered flags, unreachable sums	Finds unreachable paths
+Path Coverage	Exception path handling	specific tool outputs	exception path counts (if collected)	Manages exception path coverage
+Path Coverage	Multi function path tracking	path coverage	output includes multiple functions	Tracks multi-function path combos
+Path Coverage	CI/CD Integration test	path report	CI log-friendly path summary	Supports CI checks
+Coverage Delta	Regression Testing Monitoring	diff-cover	output text; compare ref	Monitors regression coverage
+Coverage Delta	Test Suite Effectiveness Tracking	diff-cover	raw diff coverage status	Status check: diff no coverage lines
+Coverage Delta	New code testing validation	diff-cover	compare ref; returncode ensures coverage for new code	Validates new sections
+Coverage Delta	Quality Improvement Measurement	diff-cover	line-rate baseline and compare ref	Tracks coverage quality improvement
+Coverage Delta	Test Coverage Trend Monitoring	diff-cover	diff per ref summary	Trend insight from diff cover
+Coverage Delta	CI/CD Quality Gate Enforcement	diff-cover	returncode; diff output	CI gate passes only when diff ok
+Coverage Delta	Change Impact Analysis	diff-cover	raw diff output	Diff impact summary
+Mutation Score	Test Suite Effectiveness Evaluation	cosmic-ray (mutmut)	kills; survivors; mutation score	High percent indicates strong suite
+Mutation Score	Fault Detection Capability	cosmic-ray (mutmut)	killed mutants count	Tracks fault detection
+Mutation Score	Test Coverage Quality Validation	cosmic-ray	Mutation score; passes	Quality of coverage
+Mutation Score	Test Case Improvement Identification	cosmic-ray	survived mutants; diff edges	Surviving mutants show missing tests
+Mutation Score	Edge Case Detection	cosmic-ray	survived mutants affecting edge logic	Edge cases detected by surviving mutants
+Mutation Score	Regression Testing Validation	cosmic-ray	killed mutants; baseline pass	Regression verification via mutation baseline
+Mutation Score	Code Logic Validation	cosmic-ray	mutation diffs summarize logic gaps	Verifies code logic through mutants
+All Definition Coverage	Variable Definition Detection	all_definition	report definitions_total; definitions[].name	Enumerates defined symbols
+All Definition Coverage	Coverage Measurement	all_definition	definitions_covered; definitions_with_covered_use	Quantifies how many definitions seen
+All Definition Coverage	Reporting Validation	all_definition	definition_use_pairs list and uncovered definitions	Reports coverage of definition-use connections
+All Definition Coverage	Definition-Use Mapping	all_definition	definition_use_pairs def/use lines per entry	Maps definitions to uses
+All Definition Coverage	Uncovered Definition Detection	all_definition	uncovered_definitions; missing lines	Flags uncovered definitions as risk
+All Definition Coverage	Edge Case Handling	all_definition	missing lines; uncovered definitions	Highlights edge-case definitions
+All Uses Coverage	Variable definition detection	all_uses	definitions_total; names	Verifies definitions list
+All Uses Coverage	Computational use detection (c-use)	all_uses	c_use_pairs; def-use use_kind = c-use	Derives c-use coverage
+All Uses Coverage	Predicate use detection (p-use)	all_uses	p_use_pairs; p-use entries	Tracks predicate coverage
+All Uses Coverage	Multiple definitions handling	all_uses	definition_use_pairs total; repeated names	Manages multiple definitions per name
+All Uses Coverage	Cross-function use detection	all_uses	definition_use_pairs across functions	Checks cross-file use connections
+All Uses Coverage	Coverage reporting validation	all_uses	covered/uncovered definition-use pairs	Validates coverage reporting
+All Uses Coverage	Definition-use pair identification	all_uses	def_line/use_line/use_kind fields	Identifies each pair
+All Uses Coverage	Unreachable use detection	all_uses	uncovered_definition_use_pairs	Finds unreachable uses
+All Uses Coverage	All uses coverage verification	all_uses	covered_definition_use_pairs vs total pairs	Verification of all-use coverage
+All Uses Coverage	Partial uses coverage detection	all_uses	uncovered_definition_use_pairs	complements coverage with missing pairs

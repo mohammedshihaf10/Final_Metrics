@@ -1,0 +1,116 @@
+cppcheck notebook output to classification mapping
+=================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cppcheck XML findings excerpt
+```text
+uselessAssignmentPtrArg -> warning -> Assignment of function parameter has no effect outside the function
+nullPointerRedundantCheck -> warning -> possible null pointer dereference: input_buffer
+knownConditionTrueFalse -> style -> Condition is always false
+```
+
+This file shows which metrics from the output of
+cppcheck_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- cppcheck XML output
+
+
+Final classification
+--------------------
+1. Security Vulnerability detection
+2. Secure Coding validation
+3. Input Validation Testing
+4. Data flow security analysis
+5. Authentication and authorization weakness detection
+6. Dependency and library vulnerability detection(partial)
+7. Compliance and security standard validation
+
+
+Mapping
+-------
+
+Security Vulnerability detection
+- maps to these notebook output metrics:
+  - cppcheck XML output -> warning-level memory and pointer-safety findings
+- final mapping:
+  - Security Vulnerability detection = Available from cppcheck notebook output
+
+
+Secure Coding validation
+- maps to these notebook output metrics:
+  - cppcheck XML output -> null-pointer and pointer-misuse findings
+- final mapping:
+  - Secure Coding validation = Available from cppcheck notebook output
+
+
+Input Validation Testing
+- maps to these notebook output metrics:
+  - cppcheck XML output -> condition and pointer checks around parsing logic
+- final mapping:
+  - Input Validation Testing = Available from cppcheck notebook output
+
+
+Data flow security analysis
+- maps to these notebook output metrics:
+  - cppcheck XML output -> location-specific data-flow style warnings
+- final mapping:
+  - Data flow security analysis = Available from cppcheck notebook output
+
+
+Authentication and authorization weakness detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Authentication and authorization weakness detection = Not available from cppcheck notebook output
+
+
+Dependency and library vulnerability detection(partial)
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Dependency and library vulnerability detection(partial) = Not available from cppcheck notebook output
+
+
+Compliance and security standard validation
+- maps to these notebook output metrics:
+  - cppcheck XML output -> severity-tagged findings and exact source locations
+- final mapping:
+  - Compliance and security standard validation = Available from cppcheck notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- cppcheck XML SAST-style report was generated successfully
+- observed warning classes include nullPointerRedundantCheck and uselessAssignmentPtrArg
+- observed style/control findings include knownConditionTrueFalse
+
+
+Final classification result
+---------------------------
+- Security Vulnerability detection = Available
+- Secure Coding validation = Available
+- Input Validation Testing = Available
+- Data flow security analysis = Available
+- Authentication and authorization weakness detection = N/A
+- Dependency and library vulnerability detection(partial) = N/A
+- Compliance and security standard validation = Available
+
+
+Short version
+-------------
+- Security Vulnerability detection -> pointer and null-safety findings
+- Secure Coding validation -> safe-pointer and condition checks
+- Input Validation Testing -> parser-condition findings
+- Data flow security analysis -> location-based warnings
+- Authentication and authorization weakness detection -> not available
+- Dependency and library vulnerability detection(partial) -> not available
+- Compliance and security standard validation -> structured severity and location output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- cppcheck XML output -> id, severity, msg, verbose, location, file0

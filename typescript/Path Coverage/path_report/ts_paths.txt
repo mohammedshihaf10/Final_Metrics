@@ -1,0 +1,68 @@
+{
+  "files": 116,
+  "function_count": 666,
+  "top_level_functions": 79,
+  "sample_call_paths": [
+    [
+      "num@v3\\benchmarks\\realworld.ts:25"
+    ],
+    [
+      "manual@v3\\benchmarks\\string.ts:11"
+    ],
+    [
+      "setErrorMap@v3\\errors.ts:7"
+    ],
+    [
+      "errToObj@v3\\helpers\\errorUtil.ts:3"
+    ],
+    [
+      "makeIssue@v3\\helpers\\parseUtil.ts:6"
+    ],
+    [
+      "assertEqual@v3\\helpers\\util.ts:5"
+    ],
+    [
+      "errorMap@v3\\locales\\en.ts:4"
+    ],
+    [
+      "getRandomInt@v3\\tests\\Mocker.ts:1"
+    ],
+    [
+      "handleResult@v3\\types.ts:87",
+      "isValid@v3\\helpers\\parseUtil.ts:174"
+    ],
+    [
+      "quotelessJson@v3\\ZodError.ts:175"
+    ],
+    [
+      "string@v4\\classic\\coerce.ts:5"
+    ],
+    [
+      "setErrorMap@v4\\classic\\compat.ts:46"
+    ],
+    [
+      "initializer@v4\\classic\\errors.ts:25"
+    ],
+    [
+      "detectVersion@v4\\classic\\from-json-schema.ts:104"
+    ],
+    [
+      "datetime@v4\\classic\\iso.ts:23"
+    ],
+    [
+      "string@v4\\classic\\schemas.ts:430"
+    ],
+    [
+      "_string@v4\\core\\api.ts:63"
+    ],
+    [
+      "handleCheckPropertyResult@v4\\core\\checks.ts:1084"
+    ],
+    [
+      "config@v4\\core\\config.ts:12"
+    ],
+    [
+      "$constructor@v4\\core\\core.ts:17"
+    ]
+  ]
+}

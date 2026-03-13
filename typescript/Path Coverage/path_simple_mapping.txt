@@ -1,0 +1,174 @@
+typescript path analyzer output to classification mapping
+=========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+path summary output
+```json
+{
+  "files": 116,
+  "function_count": 666,
+  "top_level_functions": 79,
+  "sample_call_paths": [
+    [
+      "handleResult@v3\\types.ts:87",
+      "isValid@v3\\helpers\\parseUtil.ts:174"
+    ],
+    [
+      "string@v4\\classic\\schemas.ts:430"
+    ]
+  ]
+}
+```
+
+This file shows which metrics from the output of
+run_ts_paths.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- path_summary.json
+- ts_paths.txt
+
+
+Final classification
+--------------------
+1. Path detection test
+2. Path execution tracking
+3. Complete coverage path verification
+4. Partial path coverage detection
+5. Nested condition path testing
+6. Loop path detection
+7. Unreachable path detection
+8. Exception path handling
+9. Multi function path tracking
+10. CI/CD Integration test
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Path Coverage\path_report\path_summary.json
+- D:\Projects\sample repo\typescript\Path Coverage\path_report\ts_paths.txt
+
+
+Mapping
+-------
+
+Path detection test
+- maps to these notebook output metrics:
+  - path_summary.json -> sample_call_paths
+- final mapping:
+  - Path detection test = Available from typescript path analyzer output
+
+
+Path execution tracking
+- maps to these notebook output metrics:
+  - path_summary.json -> sample_call_paths
+- final mapping:
+  - Path execution tracking = Available from typescript path analyzer output
+
+
+Complete coverage path verification
+- maps to these notebook output metrics:
+  - path_summary.json -> sample_call_paths
+- final mapping:
+  - Complete coverage path verification = Limited path evidence available from typescript path analyzer output
+
+
+Partial path coverage detection
+- maps to these notebook output metrics:
+  - path_summary.json -> sample_call_paths, function_count
+- final mapping:
+  - Partial path coverage detection = Available from typescript path analyzer output
+
+
+Nested condition path testing
+- maps to these notebook output metrics:
+  - path_summary.json -> multi-step sample_call_paths
+- final mapping:
+  - Nested condition path testing = Available from typescript path analyzer output
+
+
+Loop path detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Loop path detection = Not available from typescript path analyzer output
+
+
+Unreachable path detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Unreachable path detection = Not available from typescript path analyzer output
+
+
+Exception path handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Exception path handling = Not available from typescript path analyzer output
+
+
+Multi function path tracking
+- maps to these notebook output metrics:
+  - path_summary.json -> multi-step sample_call_paths
+- final mapping:
+  - Multi function path tracking = Available from typescript path analyzer output
+
+
+CI/CD Integration test
+- maps to these notebook output metrics:
+  - path_summary.json
+  - ts_paths.txt
+- final mapping:
+  - CI/CD Integration test = Available from typescript path analyzer output
+
+
+Current result from your notebook output
+----------------------------------------
+- path_summary.json -> files = 116
+- path_summary.json -> function_count = 666
+- path_summary.json -> top_level_functions = 79
+- sample call path includes handleResult -> isValid
+
+
+Final classification result
+---------------------------
+- Path detection test = Available
+- Path execution tracking = Available
+- Complete coverage path verification = Limited
+- Partial path coverage detection = Available
+- Nested condition path testing = Available
+- Loop path detection = N/A
+- Unreachable path detection = N/A
+- Exception path handling = N/A
+- Multi function path tracking = Available
+- CI/CD Integration test = Available
+
+
+Short version
+-------------
+- Path detection test -> sample call paths
+- Path execution tracking -> call-path output
+- Complete coverage path verification -> limited call-path evidence
+- Partial path coverage detection -> sample paths and function count
+- Nested condition path testing -> multi-step paths
+- Loop path detection -> not available
+- Unreachable path detection -> not available
+- Exception path handling -> not available
+- Multi function path tracking -> multi-step paths
+- CI/CD Integration test -> JSON and text reports
+
+
+Not covered by typescript path analyzer
+---------------------------------------
+- Loop path detection -> not available from current output
+- Unreachable path detection -> not available from current output
+- Exception path handling -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- path_summary.json -> files, function_count, top_level_functions, sample_call_paths
+- ts_paths.txt -> textual execution log

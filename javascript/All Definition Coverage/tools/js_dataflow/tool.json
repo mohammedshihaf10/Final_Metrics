@@ -1,0 +1,5 @@
+{
+  "name": "custom-js-dataflow-analyzer",
+  "language": "javascript",
+  "purpose": "definition-use coverage analysis"
+}

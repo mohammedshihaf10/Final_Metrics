@@ -1,0 +1,110 @@
+semgrep notebook output to classification mapping
+================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+semgrep report summary
+```json
+{
+  "results": 6,
+  "errors": 22,
+  "top_ids": [
+    "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+    "python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+    "python.lang.security.deserialization.pickle.avoid-pickle"
+  ]
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Static Vulnerabilities (SAST)\semgrep_report.json`
+
+Final classification
+--------------------
+1. Security Vulnerability Detection
+2. Secure Coding Validation
+3. Input Validation Testing
+4. Data Flow Security Analysis
+5. Authentication and Authorization Weakness Detection
+6. Dependency and Library Vulnerability Detection (partial)
+7. Compliance and Security Standard Validation
+
+Mapping
+-------
+
+Security Vulnerability Detection
+- maps to:
+  - `results`
+  - `top_ids`
+- final mapping:
+  - Available; 6 findings include insecure hash, urllib, and pickle patterns.
+
+Secure Coding Validation
+- maps to:
+  - `top_ids`
+  - equality of severity tags (if present)
+- final mapping:
+  - Available; the reported IDs explicitly reference secure-coding issues.
+
+Input Validation Testing
+- maps to:
+  - any data-flow rule in `top_ids`
+- final mapping:
+  - Partial; the presence of `dynamic-urllib-use-detected` hints at missing input validation but the run only references that single rule.
+
+Data Flow Security Analysis
+- maps to:
+  - `results[].extra.message` (not shown here) but implied by rule contexts
+- final mapping:
+  - Available because the rule IDs describe data-flow issues (hash, urllib, pickle).
+
+Authentication and Authorization Weakness Detection
+- maps to:
+  - `results`
+  - rule descriptors referencing auth contexts
+- final mapping:
+  - Partial; the dataset does not include explicit auth checks but the rules overlap with general security flows.
+
+Dependency and Library Vulnerability Detection (partial)
+- maps to:
+  - `errors`
+  - `results`
+- final mapping:
+  - Partial; the run logs 22 parser errors, so library coverage is incomplete.
+
+Compliance and Security Standard Validation
+- maps to:
+  - `results`
+  - `top_ids`
+- final mapping:
+  - Available since the major categories align with known security standards (e.g., OWASP).
+
+Current result from your notebook output
+----------------------------------------
+- findings: 6
+- parse errors: 22 (the driver mentions Windows codepage issues)
+- key rule IDs: insecure hash (sha1), dynamic urllib use, unsafe pickle deserialization
+
+Final classification result
+---------------------------
+- Security Vulnerability Detection = Available
+- Secure Coding Validation = Available
+- Input Validation Testing = Partial
+- Data Flow Security Analysis = Available
+- Authentication and Authorization Weakness Detection = Partial
+- Dependency and Library Vulnerability Detection (partial) = Partial
+- Compliance and Security Standard Validation = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `results`, `errors`
+- `top_ids`
+- optionally `results[].extra.message`, `results[].extra.severity`
+
+Metric derivation
+-----------------
+- Total issues count (6) is reused for vulnerability detection and compliance assertions.
+- The `top_ids` strings map to known security families (hash, urllib, pickle) and are therefore the direct evidence for secure-coding and data-flow classifications.
+- Parse errors (22) reduce confidence in dependency/library coverage, hence the partial rating for that category.

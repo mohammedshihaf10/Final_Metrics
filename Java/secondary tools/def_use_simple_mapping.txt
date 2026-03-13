@@ -1,0 +1,33 @@
+Technique: All Definition Coverage and All Uses Coverage
+
+Primary tool: def_use
+
+Raw output fields:
+- Variable definition list
+- Variable use list
+- Definition-use pairs
+- Covered line numbers from JaCoCo XML
+- Covered and uncovered definition/use pairs
+
+Classification mapping for all-definitions:
+- Variable Definition Detection
+- Coverage Measurement
+- Reporting Validation
+- Definition-Use Mapping
+- Uncovered Definition Detection
+- Edge Case Handling
+
+Classification mapping for all-uses:
+- Variable definition detection
+- Computational use detection (c-use)
+- Predicate use detection (p-use)
+- Multiple definitions handling
+- Cross-function use detection
+- Coverage reporting validation
+- Definition-use pair identification
+- Unreachable use detection
+- All uses coverage verification
+- Partial uses coverage detection
+
+Limits:
+- This implementation is an approximation driven by static parsing plus line coverage.

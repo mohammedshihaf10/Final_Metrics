@@ -1,0 +1,90 @@
+dependency-inventory-audit notebook output to classification mapping
+====================================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dependency-inventory-audit output
+```json
+{
+  "direct_dependencies": [],
+  "embedded_components": [
+    "unity",
+    "json-patch-tests",
+    "fuzzing"
+  ],
+  "build_tools": [
+    "cmake",
+    "gcc",
+    "ctest",
+    "make"
+  ],
+  "risk_flags": [
+    "vendored test or support components present",
+    "no explicit external package declarations in CMakeLists.txt"
+  ]
+}
+```
+
+This file shows which metrics from the output of
+dependency_inventory_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dependency_inventory.json
+
+Final classification
+--------------------
+1. Dependency inventory detection
+2. Third-party component identification
+3. Supply chain review support
+4. Risk Prioritization
+
+Mapping
+-------
+
+Dependency inventory detection
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools
+- final mapping:
+  - Dependency inventory detection = Available from dependency-inventory-audit notebook output
+
+
+Third-party component identification
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools
+- final mapping:
+  - Third-party component identification = Available from dependency-inventory-audit notebook output
+
+
+Supply chain review support
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools
+- final mapping:
+  - Supply chain review support = Available from dependency-inventory-audit notebook output
+
+
+Risk Prioritization
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools
+- final mapping:
+  - Risk Prioritization = Available from dependency-inventory-audit notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- direct_dependencies count = 0
+- embedded_components count = 3
+- build_tools count = 4
+- risk_flags count = 2
+
+Final classification result
+---------------------------
+- Dependency inventory detection = Available
+- Third-party component identification = Available
+- Supply chain review support = Available
+- Risk Prioritization = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools, risk_flags

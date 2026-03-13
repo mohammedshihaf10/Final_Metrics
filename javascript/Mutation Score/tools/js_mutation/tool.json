@@ -1,0 +1,5 @@
+{
+  "name": "custom-js-mutation-harness",
+  "language": "javascript",
+  "purpose": "mutation testing"
+}

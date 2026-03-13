@@ -1,0 +1,9 @@
+{
+  "name": "javascript-dataflow-tool",
+  "private": true,
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "eslint-scope": "^8.4.0",
+    "estraverse": "^5.3.0"
+  }
+}

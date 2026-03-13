@@ -1,0 +1,192 @@
+dotnet format analyzers notebook output to classification mapping
+===============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dotnet format analyzer summary
+```text
+diagnostic_count = 8
+diagnostics:
+  xUnit1042 = 6
+  CA1069 = 1
+  CA1861 = 1
+```
+
+dotnet format report excerpt
+```text
+JetBrains.Annotations.cs -> CA1069 -> enum member 'Itself' has the same constant value '1' as member 'Default'
+GuardAgainstNullOrEmpty.cs -> CA1861 -> Prefer 'static readonly' fields over constant array arguments
+GuardAgainstExpression.cs -> xUnit1042 -> MemberData returns untyped data rows
+GuardAgainstDefault.cs -> xUnit1042 -> MemberData returns untyped data rows
+GuardAgainstNullOrOutOfSQLDateRange.cs -> xUnit1042 -> MemberData returns untyped data rows
+```
+
+This file shows which metrics from the output of
+cppcheck_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dotnet format analyzer report JSON
+- dotnet format analyzer summary JSON
+
+
+Final classification
+--------------------
+1. Rule Detection Test
+2. Multiple Violations Detection
+3. Configuration File Handling
+4. CI/CD Integration Validation
+5. Rule Severity Classification
+6. Custom Rule Validation
+7. Unused Variable Detection
+8. Naming Convention Validation
+9. Code Style Rule Validation
+10. Complexity Rule Detection
+11. False Positive Prevention
+12. Violation Reporting Validation
+
+
+Mapping
+-------
+
+Rule Detection Test
+- maps to these notebook output metrics:
+  - dotnet format report JSON -> DiagnosticId, FilePath, LineNumber, FormatDescription
+- final mapping:
+  - Rule Detection Test = Available from dotnet format analyzer output
+
+
+Multiple Violations Detection
+- maps to these notebook output metrics:
+  - dotnet format summary JSON -> diagnostic_count and per-diagnostic counts
+- final mapping:
+  - Multiple Violations Detection = Available from dotnet format analyzer output
+
+
+Configuration File Handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Configuration File Handling = Not available from dotnet format analyzer output
+
+
+CI/CD Integration Validation
+- maps to these notebook output metrics:
+  - dotnet format report JSON -> machine-readable JSON report
+- final mapping:
+  - CI/CD Integration Validation = Available from dotnet format analyzer output
+
+
+Rule Severity Classification
+- maps to these notebook output metrics:
+  - dotnet format report JSON -> info-level analyzer messages in FormatDescription
+- final mapping:
+  - Rule Severity Classification = Available from dotnet format analyzer output
+
+
+Custom Rule Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Custom Rule Validation = Not available from dotnet format analyzer output
+
+
+Unused Variable Detection
+- maps to these notebook output metrics:
+  - dotnet format analyzer infrastructure can report IDE0060 when it is fixable
+- final mapping:
+  - Unused Variable Detection = Available from dotnet format analyzer output
+
+
+Naming Convention Validation
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Naming Convention Validation = Not available from dotnet format analyzer output
+
+
+Code Style Rule Validation
+- maps to these notebook output metrics:
+  - dotnet format report JSON -> xUnit1042 and CA1861 findings
+- final mapping:
+  - Code Style Rule Validation = Available from dotnet format analyzer output
+
+
+Complexity Rule Detection
+- maps to these notebook output metrics:
+  - none in current run
+- final mapping:
+  - Complexity Rule Detection = Not available from dotnet format analyzer output
+
+
+False Positive Prevention
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - False Positive Prevention = Not available from dotnet format analyzer output
+
+
+Violation Reporting Validation
+- maps to these notebook output metrics:
+  - dotnet format report JSON -> FilePath, LineNumber, DiagnosticId, FormatDescription
+- final mapping:
+  - Violation Reporting Validation = Available from dotnet format analyzer output
+
+
+Current result from your notebook output
+----------------------------------------
+- dotnet format analyzer JSON report was generated successfully
+- observed diagnostic ids include xUnit1042, CA1069, and CA1861
+- total fixable diagnostics reported = 8
+
+
+Final classification result
+---------------------------
+- Rule Detection Test = Available
+- Multiple Violations Detection = Available
+- Configuration File Handling = N/A
+- CI/CD Integration Validation = Available
+- Rule Severity Classification = Available
+- Custom Rule Validation = N/A
+- Unused Variable Detection = Available
+- Naming Convention Validation = N/A
+- Code Style Rule Validation = Available
+- Complexity Rule Detection = N/A
+- False Positive Prevention = N/A
+- Violation Reporting Validation = Available
+
+
+Short version
+-------------
+- Rule Detection Test -> dotnet format analyzer diagnostics
+- Multiple Violations Detection -> diagnostic summary counts
+- Configuration File Handling -> not available
+- CI/CD Integration Validation -> JSON output is scriptable
+- Rule Severity Classification -> info-level analyzer messages
+- Custom Rule Validation -> not available
+- Unused Variable Detection -> supported when emitted by analyzers
+- Naming Convention Validation -> not available
+- Code Style Rule Validation -> xUnit and CA style findings reported
+- Complexity Rule Detection -> not available in current run
+- False Positive Prevention -> not available
+- Violation Reporting Validation -> JSON contains ids, descriptions, and locations
+
+
+Not covered by dotnet format analyzers
+--------------------------------------
+- Configuration File Handling -> not available from current analyzer output
+- Custom Rule Validation -> not available from current analyzer output
+- Naming Convention Validation -> not available from current analyzer output
+- Complexity Rule Detection -> not available from current analyzer output
+- False Positive Prevention -> not available from current analyzer output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- dotnet format summary JSON -> diagnostic_count
+- dotnet format summary JSON -> diagnostics per id
+- dotnet format report JSON -> FilePath
+- dotnet format report JSON -> LineNumber
+- dotnet format report JSON -> DiagnosticId
+- dotnet format report JSON -> FormatDescription

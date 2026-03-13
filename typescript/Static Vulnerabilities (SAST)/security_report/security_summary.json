@@ -1,0 +1,173 @@
+{
+  "files": 277,
+  "diagnostics": 302,
+  "rule_counts": {
+    "ban/ban": 6,
+    "security/detect-object-injection": 249,
+    "security/detect-unsafe-regex": 25,
+    "security/detect-non-literal-regexp": 20,
+    "@typescript-eslint/no-this-alias": 2
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 206,
+      "column": 7,
+      "ruleId": "ban/ban",
+      "severity": 2,
+      "message": "Definition for rule 'ban/ban' was not found."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 238,
+      "column": 24,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 242,
+      "column": 15,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 242,
+      "column": 26,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 251,
+      "column": 15,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 251,
+      "column": 26,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 252,
+      "column": 15,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 255,
+      "column": 20,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 304,
+      "column": 9,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 304,
+      "column": 32,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+      "line": 305,
+      "column": 9,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+      "line": 7,
+      "column": 3,
+      "ruleId": "security/detect-unsafe-regex",
+      "severity": 1,
+      "message": "Unsafe Regular Expression"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+      "line": 9,
+      "column": 3,
+      "ruleId": "security/detect-unsafe-regex",
+      "severity": 1,
+      "message": "Unsafe Regular Expression"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+      "line": 10,
+      "column": 20,
+      "ruleId": "security/detect-unsafe-regex",
+      "severity": 1,
+      "message": "Unsafe Regular Expression"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+      "line": 11,
+      "column": 20,
+      "ruleId": "security/detect-unsafe-regex",
+      "severity": 1,
+      "message": "Unsafe Regular Expression"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+      "line": 13,
+      "column": 20,
+      "ruleId": "security/detect-unsafe-regex",
+      "severity": 1,
+      "message": "Unsafe Regular Expression"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 19,
+      "column": 7,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 25,
+      "column": 69,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 28,
+      "column": 7,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\helpers\\util.ts",
+      "line": 28,
+      "column": 21,
+      "ruleId": "security/detect-object-injection",
+      "severity": 1,
+      "message": "Generic Object Injection Sink"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "secondary-cppcheck + lcov",
+  "kind": "secondary",
+  "language": "csharp",
+  "purpose": "all-definition coverage analysis"
+}

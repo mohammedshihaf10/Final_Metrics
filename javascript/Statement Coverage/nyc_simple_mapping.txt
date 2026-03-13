@@ -1,0 +1,130 @@
+nyc notebook output to classification mapping
+============================================
+
+Actual raw data from notebook output
+------------------------------------
+
+coverage-summary.json relevant raw data
+```json
+{
+  "total": {
+    "lines": {"total": 2426, "covered": 2426, "pct": 100},
+    "statements": {"total": 2740, "covered": 2740, "pct": 100},
+    "functions": {"total": 426, "covered": 426, "pct": 100},
+    "branches": {"total": 1756, "covered": 1696, "pct": 96.58}
+  }
+}
+```
+
+nyc console summary
+```text
+317 passing
+
+Statements   : 100% ( 2740/2740 )
+Branches     : 96.58% ( 1696/1756 )
+Functions    : 100% ( 426/426 )
+Lines        : 100% ( 2426/2426 )
+```
+
+This file shows which metrics from the output of
+nyc_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- coverage-summary.json
+- nyc console summary
+
+
+Final classification
+--------------------
+1. Code Execution verification
+2. Unit testing support
+3. Basic logic validation
+4. Dead code detection
+5. Test completeness evaluation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\validator.js\coverage\coverage-summary.json
+
+
+Mapping
+-------
+
+Code Execution verification
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.statements.covered
+  - coverage-summary.json -> total.statements.total
+- final mapping:
+  - Code Execution verification = Available from nyc notebook output
+
+
+Unit testing support
+- maps to these notebook output metrics:
+  - nyc console summary -> 317 passing
+- final mapping:
+  - Unit testing support = Available from nyc notebook output
+
+
+Basic logic validation
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.lines.pct
+  - coverage-summary.json -> total.statements.pct
+- final mapping:
+  - Basic logic validation = Available from nyc notebook output
+
+
+Dead code detection
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.statements.total and covered
+  - coverage-summary.json -> total.lines.total and covered
+- final mapping:
+  - Dead code detection = Available from nyc notebook output
+
+
+Test completeness evaluation
+- maps to these notebook output metrics:
+  - coverage-summary.json -> total.statements.pct
+  - coverage-summary.json -> total.lines.pct
+- final mapping:
+  - Test completeness evaluation = Available from nyc notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- nyc console summary -> 317 passing
+- coverage-summary.json -> total.statements.pct = 100
+- coverage-summary.json -> total.lines.pct = 100
+- coverage-summary.json -> total.functions.pct = 100
+
+
+Final classification result
+---------------------------
+- Code Execution verification = Available
+- Unit testing support = Available
+- Basic logic validation = Available
+- Dead code detection = Available
+- Test completeness evaluation = Available
+
+
+Short version
+-------------
+- Code Execution verification -> covered statements / total statements
+- Unit testing support -> passing tests
+- Basic logic validation -> line and statement coverage
+- Dead code detection -> uncovered line/statement gap if present
+- Test completeness evaluation -> total statement and line percentages
+
+
+Not covered by nyc
+------------------
+- Direct path coverage metric -> not available from nyc notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- coverage-summary.json -> total.lines.total, total.lines.covered, total.lines.pct
+- coverage-summary.json -> total.statements.total, total.statements.covered, total.statements.pct
+- coverage-summary.json -> total.functions.total, total.functions.covered, total.functions.pct
+- nyc console summary -> passing test count

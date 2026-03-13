@@ -1,0 +1,80 @@
+c-maintainability-parser notebook output to classification mapping
+==================================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+c-maintainability-parser output
+```json
+{
+  "maintainability_index": 0.0,
+  "loc": 2736,
+  "comment_lines": 245,
+  "cyclomatic_total": 577,
+  "halstead_volume": 104640
+}
+```
+
+This file shows which metrics from the output of
+c_maintainability_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- maintainability_report.json
+
+Final classification
+--------------------
+1. Maintainability Assessment
+2. Code Quality Monitoring
+3. Refactoring Prioritization
+4. Risk Identification
+
+Mapping
+-------
+
+Maintainability Assessment
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, comment_lines
+- final mapping:
+  - Maintainability Assessment = Available from c-maintainability-parser notebook output
+
+
+Code Quality Monitoring
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, comment_lines
+- final mapping:
+  - Code Quality Monitoring = Available from c-maintainability-parser notebook output
+
+
+Refactoring Prioritization
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, comment_lines
+- final mapping:
+  - Refactoring Prioritization = Available from c-maintainability-parser notebook output
+
+
+Risk Identification
+- maps to these notebook output metrics:
+  - c-maintainability-parser output -> maintainability_index, loc, comment_lines
+- final mapping:
+  - Risk Identification = Available from c-maintainability-parser notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- maintainability_index = 0.0
+- loc = 2736
+- comment_lines = 245
+- cyclomatic_total = 577
+- halstead_volume = 104640
+
+Final classification result
+---------------------------
+- Maintainability Assessment = Available
+- Code Quality Monitoring = Available
+- Refactoring Prioritization = Available
+- Risk Identification = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- c-maintainability-parser output -> maintainability_index, loc, comment_lines, cyclomatic_total, halstead_volume

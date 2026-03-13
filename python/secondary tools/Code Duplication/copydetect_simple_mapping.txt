@@ -1,0 +1,100 @@
+copydetect notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+copydetect report summary
+```text
+Number of files tested (vertical): 1380
+Number above display threshold: 509 (36.88%)
+Console run completed and report.html was generated.
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Code Duplication\copydetect_report.html`
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+5. Test Maintenance Reduction (partial)
+6. Refactoring Opportunity Detection
+7. Risk-based testing prioritization (partial)
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to:
+  - total files scanned (1380)
+  - total comparisons above threshold (509 / 36.88%)
+- final mapping:
+  - Maintainability Testing = Available because the high number of duplicated comparisons reveals potential maintenance hotspots.
+
+Defect Propagation Risk Detection
+- maps to:
+  - clones above the display threshold (509)
+- final mapping:
+  - Defect Propagation Risk Detection = Available since shared code blocks increase the risk of cross-file bugs.
+
+Refactoring Identification
+- maps to:
+  - the duplicate pair listings emitted in `copydetect_report.html`
+- final mapping:
+  - Refactoring Identification = Available by drilling into the exact file pairs that triggered the 509 matches.
+
+Code Quality Assessment
+- maps to:
+  - the percentage 36.88% (files above display threshold)
+- final mapping:
+  - Code Quality Assessment = Available because the proportion of duplicated files indicates overall system hygiene.
+
+Test Maintenance Reduction (partial)
+- maps to:
+  - duplicates involving test modules (when present in the generated report)
+- final mapping:
+  - Test Maintenance Reduction = Partial; the run captures duplication stats but the sample does not isolate test code duplicates explicitly.
+
+Refactoring Opportunity Detection
+- maps to:
+  - duplication matrix entries and histogram sections in `copydetect_report.html`
+- final mapping:
+  - Refactoring Opportunity Detection = Available because that report identifies repeating logic suitable for extract-method.
+
+Risk-based testing prioritization (partial)
+- maps to:
+  - the ranked duplicate comparisons (display threshold)
+- final mapping:
+  - Risk-based testing prioritization = Partial because the tool signals shared logic but without contextual metrics (e.g., severity of file impact).
+
+Current result from your notebook output
+----------------------------------------
+- files scanned: 1380
+- comparisons above display threshold: 509 (36.88%)
+- report artifacts: `copydetect_report.html` (matrix/histogram)
+
+Final classification result
+---------------------------
+- Maintainability Testing = Available
+- Defect Propagation Risk Detection = Available
+- Refactoring Identification = Available
+- Code Quality Assessment = Available
+- Test Maintenance Reduction (partial) = Partial
+- Refactoring Opportunity Detection = Available
+- Risk-based testing prioritization (partial) = Partial
+
+Parameters from output used for mapping
+---------------------------------------
+- file count (1380)
+- comparisons above threshold (509, 36.88%)
+- duplication matrix & histogram from `copydetect_report.html`
+
+Metric derivation
+-----------------
+- Duplication percentage = (comparisons above threshold / files tested) × 100 = 36.88%.
+- The duplication matrix and histogram log the exact file pairs, so they drive the refactoring/defect-path classifications without further transformation.
+- Partial classifications reference the fact that test-specific duplication details require manual inspection of the HTML report.

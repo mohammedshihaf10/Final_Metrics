@@ -1,0 +1,10 @@
+{
+  "name": "checkstyle",
+  "technique": "Lint / Rule Violation",
+  "language": "Java",
+  "install": {
+    "type": "jar",
+    "url": "https://github.com/checkstyle/checkstyle/releases/download/checkstyle-10.21.4/checkstyle-10.21.4-all.jar",
+    "archive_name": "checkstyle-10.21.4-all.jar"
+  }
+}

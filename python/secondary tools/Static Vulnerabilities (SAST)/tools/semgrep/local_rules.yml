@@ -1,0 +1,18 @@
+rules:
+  - id: python-eval-use
+    message: Avoid dynamic code execution with eval().
+    severity: WARNING
+    languages: [python]
+    pattern: eval(...)
+    metadata:
+      category: security
+      technology: [python]
+  - id: python-subprocess-shell-true
+    message: Avoid subprocess calls with shell=True.
+    severity: WARNING
+    languages: [python]
+    patterns:
+      - pattern: subprocess.$F(..., shell=True, ...)
+    metadata:
+      category: security
+      technology: [python]

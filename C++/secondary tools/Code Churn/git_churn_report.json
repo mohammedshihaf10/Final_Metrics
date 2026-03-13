@@ -1,0 +1,148 @@
+{
+  "summary": {
+    "total_files_touched": 455,
+    "total_commits": 1283
+  },
+  "top_files": [
+    {
+      "path": "tinyxml2.cpp.dump",
+      "commit_count": 1,
+      "added_lines": 387931,
+      "deleted_lines": 0,
+      "total_churn": 387931
+    },
+    {
+      "path": "tinyxml2.cpp",
+      "commit_count": 376,
+      "added_lines": 7532,
+      "deleted_lines": 4385,
+      "total_churn": 11917
+    },
+    {
+      "path": "docs/tinyxml2_8h_source.html",
+      "commit_count": 12,
+      "added_lines": 6046,
+      "deleted_lines": 3880,
+      "total_churn": 9926
+    },
+    {
+      "path": "tinyxml2.h",
+      "commit_count": 347,
+      "added_lines": 6095,
+      "deleted_lines": 3662,
+      "total_churn": 9757
+    },
+    {
+      "path": "dream.xml",
+      "commit_count": 2,
+      "added_lines": 4546,
+      "deleted_lines": 4546,
+      "total_churn": 9092
+    },
+    {
+      "path": "resources/dreamout.xml",
+      "commit_count": 2,
+      "added_lines": 3891,
+      "deleted_lines": 3891,
+      "total_churn": 7782
+    },
+    {
+      "path": "xmltest.cpp",
+      "commit_count": 233,
+      "added_lines": 4333,
+      "deleted_lines": 1369,
+      "total_churn": 5702
+    },
+    {
+      "path": "dox",
+      "commit_count": 54,
+      "added_lines": 3652,
+      "deleted_lines": 1215,
+      "total_churn": 4867
+    },
+    {
+      "path": "resources/dream.xml",
+      "commit_count": 2,
+      "added_lines": 4546,
+      "deleted_lines": 0,
+      "total_churn": 4546
+    },
+    {
+      "path": "docs/doxygen.css",
+      "commit_count": 4,
+      "added_lines": 2781,
+      "deleted_lines": 556,
+      "total_churn": 3337
+    },
+    {
+      "path": "build-branch/CMakeFiles/CMakeConfigureLog.yaml",
+      "commit_count": 1,
+      "added_lines": 2838,
+      "deleted_lines": 0,
+      "total_churn": 2838
+    },
+    {
+      "path": "build-coverage/CMakeFiles/CMakeConfigureLog.yaml",
+      "commit_count": 1,
+      "added_lines": 2838,
+      "deleted_lines": 0,
+      "total_churn": 2838
+    },
+    {
+      "path": "build-mutation/CMakeFiles/CMakeConfigureLog.yaml",
+      "commit_count": 1,
+      "added_lines": 2831,
+      "deleted_lines": 0,
+      "total_churn": 2831
+    },
+    {
+      "path": "build/CMakeFiles/CMakeConfigureLog.yaml",
+      "commit_count": 1,
+      "added_lines": 2831,
+      "deleted_lines": 0,
+      "total_churn": 2831
+    },
+    {
+      "path": "docs/search/search.js",
+      "commit_count": 4,
+      "added_lines": 1274,
+      "deleted_lines": 580,
+      "total_churn": 1854
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_element.html",
+      "commit_count": 12,
+      "added_lines": 1142,
+      "deleted_lines": 395,
+      "total_churn": 1537
+    },
+    {
+      "path": "docs/classtinyxml2_1_1_x_m_l_document.html",
+      "commit_count": 12,
+      "added_lines": 1036,
+      "deleted_lines": 316,
+      "total_churn": 1352
+    },
+    {
+      "path": "readme.txt",
+      "commit_count": 12,
+      "added_lines": 722,
+      "deleted_lines": 435,
+      "total_churn": 1157
+    },
+    {
+      "path": "CMakeLists.txt",
+      "commit_count": 95,
+      "added_lines": 637,
+      "deleted_lines": 500,
+      "total_churn": 1137
+    },
+    {
+      "path": "docs/functions_func.html",
+      "commit_count": 12,
+      "added_lines": 611,
+      "deleted_lines": 525,
+      "total_churn": 1136
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "secondary-clang-tidy",
+  "kind": "secondary",
+  "language": "csharp",
+  "purpose": "cognitive-complexity analysis"
+}

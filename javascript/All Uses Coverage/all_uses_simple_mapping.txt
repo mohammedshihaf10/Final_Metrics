@@ -1,0 +1,168 @@
+javascript dataflow output to classification mapping
+====================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all uses summary output
+```json
+{
+  "definitions_total": 1526,
+  "definition_use_pairs_total": 3437,
+  "covered_definition_use_pairs": 2222,
+  "uncovered_definition_use_pairs": 1215,
+  "c_use_pairs": 3345,
+  "p_use_pairs": 92
+}
+```
+
+This file shows which metrics from the output of
+all uses runner map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_uses_report.json
+
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Computational use detection (c-use)
+3. Predicate use detection (p-use)
+4. Multiple definitions handling
+5. Cross-function use detection
+6. Coverage reporting validation
+7. Definition-use pair identification
+8. Unreachable use detection
+9. All uses coverage verification
+10. Partial uses coverage detection
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\All Uses Coverage\dataflow_report\all_uses_report.json
+
+
+Mapping
+-------
+
+Variable definition detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definitions_total
+- final mapping:
+  - Variable definition detection = Available from javascript dataflow output
+
+
+Computational use detection (c-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> c_use_pairs
+- final mapping:
+  - Computational use detection (c-use) = Available from javascript dataflow output
+
+
+Predicate use detection (p-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> p_use_pairs
+- final mapping:
+  - Predicate use detection (p-use) = Available from javascript dataflow output
+
+
+Multiple definitions handling
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs_total
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Multiple definitions handling = Available from javascript dataflow output
+
+
+Cross-function use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Cross-function use detection = Limited evidence available from javascript dataflow output
+
+
+Coverage reporting validation
+- maps to these notebook output metrics:
+  - all_uses_report.json
+- final mapping:
+  - Coverage reporting validation = Available from javascript dataflow output
+
+
+Definition-use pair identification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs_total
+  - all_uses_report.json -> sample_pairs
+- final mapping:
+  - Definition-use pair identification = Available from javascript dataflow output
+
+
+Unreachable use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Unreachable use detection = Available from javascript dataflow output
+
+
+All uses coverage verification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> covered_definition_use_pairs
+  - all_uses_report.json -> definition_use_pairs_total
+- final mapping:
+  - All uses coverage verification = Available from javascript dataflow output
+
+
+Partial uses coverage detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Partial uses coverage detection = Available from javascript dataflow output
+
+
+Current result from your notebook output
+----------------------------------------
+- all_uses_report.json -> definitions_total = 1526
+- all_uses_report.json -> definition_use_pairs_total = 3437
+- all_uses_report.json -> covered_definition_use_pairs = 2222
+- all_uses_report.json -> uncovered_definition_use_pairs = 1215
+- all_uses_report.json -> c_use_pairs = 3345
+- all_uses_report.json -> p_use_pairs = 92
+
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Computational use detection (c-use) = Available
+- Predicate use detection (p-use) = Available
+- Multiple definitions handling = Available
+- Cross-function use detection = Limited
+- Coverage reporting validation = Available
+- Definition-use pair identification = Available
+- Unreachable use detection = Available
+- All uses coverage verification = Available
+- Partial uses coverage detection = Available
+
+
+Short version
+-------------
+- Variable definition detection -> total definitions
+- Computational use detection (c-use) -> c_use_pairs
+- Predicate use detection (p-use) -> p_use_pairs
+- Multiple definitions handling -> total DU pairs and sample pairs
+- Cross-function use detection -> limited sample evidence
+- Coverage reporting validation -> JSON report
+- Definition-use pair identification -> total DU pairs and samples
+- Unreachable use detection -> uncovered DU pairs
+- All uses coverage verification -> covered vs total DU pairs
+- Partial uses coverage detection -> uncovered DU pairs
+
+
+Not covered by javascript dataflow analyzer
+-------------------------------------------
+- Exact interprocedural data-flow proof -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- all_uses_report.json -> definitions_total, definition_use_pairs_total, covered_definition_use_pairs
+- all_uses_report.json -> uncovered_definition_use_pairs, c_use_pairs, p_use_pairs, sample_pairs

@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total_commits": 1282,
+    "total_files_touched": 308,
+    "total_file_modifications": 2447
+  },
+  "top_files": [
+    {
+      "path": "tinyxml2.cpp",
+      "commit_count": 376,
+      "added_lines": 7532,
+      "deleted_lines": 4385,
+      "total_churn": 11917,
+      "last_commit": "418229dc5ca6943294378556a0208578dd48064a"
+    },
+    {
+      "path": "tinyxml2.h",
+      "commit_count": 347,
+      "added_lines": 6095,
+      "deleted_lines": 3662,
+      "total_churn": 9757,
+      "last_commit": "487f42aa693724ece9e696c809f5c869d1295723"
+    },
+    {
+      "path": "xmltest.cpp",
+      "commit_count": 233,
+      "added_lines": 4333,
+      "deleted_lines": 1369,
+      "total_churn": 5702,
+      "last_commit": "aba13c50bf7ec2d0a8e47719ceda264b27297240"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "commit_count": 95,
+      "added_lines": 637,
+      "deleted_lines": 500,
+      "total_churn": 1137,
+      "last_commit": "9148bdf719e997d1f474be6bcc7943881046dba1"
+    },
+    {
+      "path": "dox",
+      "commit_count": 54,
+      "added_lines": 3652,
+      "deleted_lines": 1215,
+      "total_churn": 4867,
+      "last_commit": "9148bdf719e997d1f474be6bcc7943881046dba1"
+    },
+    {
+      "path": "readme.md",
+      "commit_count": 36,
+      "added_lines": 272,
+      "deleted_lines": 225,
+      "total_churn": 497,
+      "last_commit": "3324d04d58de9d5db09327db6442f075e519f11b"
+    },
+    {
+      "path": "tinyxml2\\tinyxml2.vcxproj",
+      "commit_count": 22,
+      "added_lines": 560,
+      "deleted_lines": 560,
+      "total_churn": 1120,
+      "last_commit": "212a53bb5bfa5f42c078e8dca21438042bd93dcc"
+    },
+    {
+      "path": "tinyxml2.suo",
+      "commit_count": 18,
+      "added_lines": 0,
+      "deleted_lines": 0,
+      "total_churn": 0,
+      "last_commit": "67d6131d743bf89e7bcce7b60af6e323d209e6a8"
+    },
+    {
+      "path": "setversion.py",
+      "commit_count": 13,
+      "added_lines": 187,
+      "deleted_lines": 46,
+      "total_churn": 233,
+      "last_commit": "7df6b3ff4ab3e3cec7a242fa5f8749decd129e13"
+    },
+    {
+      "path": "Makefile",
+      "commit_count": 13,
+      "added_lines": 101,
+      "deleted_lines": 26,
+      "total_churn": 127,
+      "last_commit": "f439598036842212b7a886095ff1c85e9a3cbf22"
+    }
+  ]
+}

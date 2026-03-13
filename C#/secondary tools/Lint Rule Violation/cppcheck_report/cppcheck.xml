@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.19.1"/>
+    <errors>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cctype&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cctype&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="37" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;climits&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;climits&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="38" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstdio&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstdio&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="39" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstdlib&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstdlib&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="40" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstring&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstring&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="41" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="43" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;new&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;new&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.cpp" line="26" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstddef&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstddef&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.cpp" line="31" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstdarg&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstdarg&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.cpp" line="32" column="5"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="0" column="0"/>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;DynArray &lt; XMLNode * , 10 &gt;::_pool&apos; is not initialized in the constructor." verbose="Member variable &apos;DynArray &lt; XMLNode * , 10 &gt;::_pool&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="206" column="5"/>
+            <symbol>DynArray &lt; XMLNode * , 10 &gt;::_pool</symbol>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;DynArray &lt; const char * , 10 &gt;::_pool&apos; is not initialized in the constructor." verbose="Member variable &apos;DynArray &lt; const char * , 10 &gt;::_pool&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="206" column="5"/>
+            <symbol>DynArray &lt; const char * , 10 &gt;::_pool</symbol>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;DynArray &lt; char , 20 &gt;::_pool&apos; is not initialized in the constructor." verbose="Member variable &apos;DynArray &lt; char , 20 &gt;::_pool&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="206" column="5"/>
+            <symbol>DynArray &lt; char , 20 &gt;::_pool</symbol>
+        </error>
+        <error id="functionStatic" severity="style" msg="The member function &apos;tinyxml2::XMLNode::InsertChildPreamble&apos; can be static." verbose="The member function &apos;tinyxml2::XMLNode::InsertChildPreamble&apos; can be static." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1227" column="15"/>
+            <location file="tinyxml2.h" line="972" column="10"/>
+            <symbol>tinyxml2::XMLNode::InsertChildPreamble</symbol>
+        </error>
+        <error id="functionStatic" severity="style" msg="The member function &apos;tinyxml2::XMLDocument::DeleteNode&apos; can be static." verbose="The member function &apos;tinyxml2::XMLDocument::DeleteNode&apos; can be static." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2350" column="19"/>
+            <location file="tinyxml2.h" line="1877" column="10"/>
+            <symbol>tinyxml2::XMLDocument::DeleteNode</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;XMLElement&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;XMLElement&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1687" column="5"/>
+            <symbol>XMLElement</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;XMLDocument&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;XMLDocument&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1730" column="5"/>
+            <symbol>XMLDocument</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;XMLPrinter&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;XMLPrinter&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="2253" column="5"/>
+            <symbol>XMLPrinter</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLText&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLText&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1019" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLText</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLComment&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLComment&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1050" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLComment</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLDeclaration&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLDeclaration&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1089" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLDeclaration</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLUnknown&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLUnknown&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1124" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLUnknown</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLElement&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLElement&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1688" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLElement</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLDocument&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLDocument&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="1731" column="6" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="951" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLDocument</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~XMLPrinter&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~XMLPrinter&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="2254" column="14" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="479" column="14" info="Virtual destructor in base class"/>
+            <symbol>~XMLPrinter</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~MemPoolT &lt; sizeof ( XMLElement ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~MemPoolT &lt; sizeof ( XMLElement ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="346" column="6" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="329" column="14" info="Virtual destructor in base class"/>
+            <symbol>~MemPoolT &lt; sizeof ( XMLElement ) &gt;</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~MemPoolT &lt; sizeof ( XMLAttribute ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~MemPoolT &lt; sizeof ( XMLAttribute ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="346" column="6" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="329" column="14" info="Virtual destructor in base class"/>
+            <symbol>~MemPoolT &lt; sizeof ( XMLAttribute ) &gt;</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~MemPoolT &lt; sizeof ( XMLText ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~MemPoolT &lt; sizeof ( XMLText ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="346" column="6" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="329" column="14" info="Virtual destructor in base class"/>
+            <symbol>~MemPoolT &lt; sizeof ( XMLText ) &gt;</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The destructor &apos;~MemPoolT &lt; sizeof ( XMLComment ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." verbose="The destructor &apos;~MemPoolT &lt; sizeof ( XMLComment ) &gt;&apos; overrides a destructor in a base class but is not marked with a &apos;override&apos; specifier." file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="346" column="6" info="Destructor in derived class"/>
+            <location file="tinyxml2.h" line="329" column="14" info="Virtual destructor in base class"/>
+            <symbol>~MemPoolT &lt; sizeof ( XMLComment ) &gt;</symbol>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="portability" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." cwe="686" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="409" column="9"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="portability" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." cwe="686" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="409" column="9"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="portability" msg="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." verbose="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." cwe="686" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="409" column="9"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="portability" msg="%d in format string (no. 5) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long}&apos;." verbose="%d in format string (no. 5) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long}&apos;." cwe="686" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="409" column="9"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="portability" msg="%d in format string (no. 6) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." verbose="%d in format string (no. 6) requires &apos;int&apos; but the argument type is &apos;size_t {aka unsigned long long}&apos;." cwe="686" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="409" column="9"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." verbose="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="457" column="10" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="571" column="40" info="Calling function &apos;ConvertUTF32ToUTF8&apos;, 3rd argument &apos;length&apos; value is 0"/>
+            <location file="tinyxml2.cpp" line="572" column="14" info="Assuming that condition &apos;length==0&apos; is not redundant"/>
+            <symbol>length</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." verbose="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="464" column="16" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="571" column="40" info="Calling function &apos;ConvertUTF32ToUTF8&apos;, 3rd argument &apos;length&apos; value is 0"/>
+            <location file="tinyxml2.cpp" line="572" column="14" info="Assuming that condition &apos;length==0&apos; is not redundant"/>
+            <symbol>length</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." verbose="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="468" column="14" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="571" column="40" info="Calling function &apos;ConvertUTF32ToUTF8&apos;, 3rd argument &apos;length&apos; value is 0"/>
+            <location file="tinyxml2.cpp" line="572" column="14" info="Assuming that condition &apos;length==0&apos; is not redundant"/>
+            <symbol>length</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." verbose="Either the condition &apos;length==0&apos; is redundant or there is possible null pointer dereference: length." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="497" column="6" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="572" column="14" info="Assuming that condition &apos;length==0&apos; is not redundant"/>
+            <symbol>length</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;!p&apos; is redundant or there is possible null pointer dereference: p." verbose="Either the condition &apos;!p&apos; is redundant or there is possible null pointer dereference: p." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1990" column="17" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="2004" column="18" info="Assuming that condition &apos;!p&apos; is not redundant"/>
+            <symbol>p</symbol>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;!p&apos; is redundant or there is possible null pointer dereference: p." verbose="Either the condition &apos;!p&apos; is redundant or there is possible null pointer dereference: p." cwe="476" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1996" column="67" info="Null pointer dereference"/>
+            <location file="tinyxml2.cpp" line="2004" column="18" info="Assuming that condition &apos;!p&apos; is not redundant"/>
+            <symbol>p</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ParseText&apos; argument 1 names different: declaration &apos;in&apos; definition &apos;p&apos;." verbose="Function &apos;ParseText&apos; argument 1 names different: declaration &apos;in&apos; definition &apos;p&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="231" column="33"/>
+            <location file="tinyxml2.h" line="174" column="28"/>
+            <symbol>ParseText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ParseName&apos; argument 1 names different: declaration &apos;in&apos; definition &apos;p&apos;." verbose="Function &apos;ParseName&apos; argument 1 names different: declaration &apos;in&apos; definition &apos;p&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="256" column="33"/>
+            <location file="tinyxml2.h" line="175" column="28"/>
+            <symbol>ParseName</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ReadBOM&apos; argument 2 names different: declaration &apos;hasBOM&apos; definition &apos;bom&apos;." verbose="Function &apos;ReadBOM&apos; argument 2 names different: declaration &apos;hasBOM&apos; definition &apos;bom&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="423" column="52"/>
+            <location file="tinyxml2.h" line="608" column="54"/>
+            <symbol>ReadBOM</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetValue&apos; argument 1 names different: declaration &apos;val&apos; definition &apos;str&apos;." verbose="Function &apos;SetValue&apos; argument 1 names different: declaration &apos;val&apos; definition &apos;str&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="879" column="37"/>
+            <location file="tinyxml2.h" line="750" column="32"/>
+            <symbol>SetValue</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." verbose="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1284" column="46"/>
+            <location file="tinyxml2.h" line="1014" column="49"/>
+            <symbol>ShallowClone</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." verbose="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1333" column="49"/>
+            <location file="tinyxml2.h" line="1045" column="49"/>
+            <symbol>ShallowClone</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." verbose="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1382" column="53"/>
+            <location file="tinyxml2.h" line="1084" column="49"/>
+            <symbol>ShallowClone</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." verbose="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1430" column="49"/>
+            <location file="tinyxml2.h" line="1119" column="49"/>
+            <symbol>ShallowClone</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetName&apos; argument 1 names different: declaration &apos;name&apos; definition &apos;n&apos;." verbose="Function &apos;SetName&apos; argument 1 names different: declaration &apos;name&apos; definition &apos;n&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1494" column="41"/>
+            <location file="tinyxml2.h" line="1249" column="31"/>
+            <symbol>SetName</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1563" column="46"/>
+            <location file="tinyxml2.h" line="1225" column="36"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1569" column="38"/>
+            <location file="tinyxml2.h" line="1227" column="28"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1577" column="43"/>
+            <location file="tinyxml2.h" line="1229" column="33"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1585" column="41"/>
+            <location file="tinyxml2.h" line="1231" column="28"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1592" column="42"/>
+            <location file="tinyxml2.h" line="1233" column="32"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1600" column="39"/>
+            <location file="tinyxml2.h" line="1235" column="29"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1607" column="41"/>
+            <location file="tinyxml2.h" line="1237" column="31"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetAttribute&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1614" column="40"/>
+            <location file="tinyxml2.h" line="1239" column="30"/>
+            <symbol>SetAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1742" column="31"/>
+            <location file="tinyxml2.h" line="1587" column="23"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1750" column="36"/>
+            <location file="tinyxml2.h" line="1589" column="28"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1758" column="34"/>
+            <location file="tinyxml2.h" line="1591" column="23"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1765" column="35"/>
+            <location file="tinyxml2.h" line="1593" column="27"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1772" column="32"/>
+            <location file="tinyxml2.h" line="1595" column="24"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1780" column="33"/>
+            <location file="tinyxml2.h" line="1599" column="25"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;SetText&apos; argument 1 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1788" column="34"/>
+            <location file="tinyxml2.h" line="1597" column="26"/>
+            <symbol>SetText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;QueryInt64Text&apos; argument 1 names different: declaration &apos;uval&apos; definition &apos;ival&apos;." verbose="Function &apos;QueryInt64Text&apos; argument 1 names different: declaration &apos;uval&apos; definition &apos;ival&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="1822" column="46"/>
+            <location file="tinyxml2.h" line="1631" column="35"/>
+            <symbol>QueryInt64Text</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." verbose="Function &apos;ShallowClone&apos; argument 1 names different: declaration &apos;document&apos; definition &apos;doc&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2128" column="49"/>
+            <location file="tinyxml2.h" line="1680" column="49"/>
+            <symbol>ShallowClone</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;NewComment&apos; argument 1 names different: declaration &apos;comment&apos; definition &apos;str&apos;." verbose="Function &apos;NewComment&apos; argument 1 names different: declaration &apos;comment&apos; definition &apos;str&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2303" column="50"/>
+            <location file="tinyxml2.h" line="1847" column="41"/>
+            <symbol>NewComment</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;NewText&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." verbose="Function &apos;NewText&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2311" column="44"/>
+            <location file="tinyxml2.h" line="1853" column="35"/>
+            <symbol>NewText</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;NewDeclaration&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." verbose="Function &apos;NewDeclaration&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2319" column="58"/>
+            <location file="tinyxml2.h" line="1865" column="49"/>
+            <symbol>NewDeclaration</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;NewUnknown&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." verbose="Function &apos;NewUnknown&apos; argument 1 names different: declaration &apos;text&apos; definition &apos;str&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2327" column="50"/>
+            <location file="tinyxml2.h" line="1871" column="41"/>
+            <symbol>NewUnknown</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PrintString&apos; argument 2 names different: declaration &apos;restrictedEntitySet&apos; definition &apos;restricted&apos;." verbose="Function &apos;PrintString&apos; argument 2 names different: declaration &apos;restrictedEntitySet&apos; definition &apos;restricted&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2692" column="51"/>
+            <location file="tinyxml2.h" line="2357" column="41"/>
+            <symbol>PrintString</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushHeader&apos; argument 2 names different: declaration &apos;writeDeclaration&apos; definition &apos;writeDec&apos;." verbose="Function &apos;PushHeader&apos; argument 2 names different: declaration &apos;writeDeclaration&apos; definition &apos;writeDec&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2747" column="50"/>
+            <location file="tinyxml2.h" line="2257" column="42"/>
+            <symbol>PushHeader</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2800" column="55"/>
+            <location file="tinyxml2.h" line="2264" column="47"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2808" column="60"/>
+            <location file="tinyxml2.h" line="2265" column="52"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2816" column="58"/>
+            <location file="tinyxml2.h" line="2266" column="48"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2824" column="59"/>
+            <location file="tinyxml2.h" line="2267" column="49"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2832" column="56"/>
+            <location file="tinyxml2.h" line="2268" column="45"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="funcArgNamesDifferent" severity="style" msg="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." verbose="Function &apos;PushAttribute&apos; argument 2 names different: declaration &apos;value&apos; definition &apos;v&apos;." cwe="628" inconclusive="true" file0="tinyxml2.cpp">
+            <location file="tinyxml2.cpp" line="2840" column="58"/>
+            <location file="tinyxml2.h" line="2269" column="50"/>
+            <symbol>PushAttribute</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="28" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="29" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="30" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="31" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="32" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.cpp" line="28" column="5"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdarg.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdarg.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.cpp" line="29" column="5"/>
+        </error>
+        <error id="syntaxError" severity="error" msg="syntax error" verbose="syntax error" file0="tinyxml2.cpp">
+            <location file="tinyxml2.h" line="153" column="9"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="34" column="4"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;assert.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;assert.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="tinyxml2.h" line="88" column="9"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations." cwe="398">
+            <location file="tinyxml2.cpp" line="0" column="0"/>
+        </error>
+        <error id="syntaxError" severity="error" msg="Code &apos;namespacetinyxml2{&apos; is invalid C code." verbose="Code &apos;namespacetinyxml2{&apos; is invalid C code.: Use --std, -x or --language to enforce C++. Or --cpp-header-probe to identify C++ headers via the Emacs marker." file0="tinyxml2.h">
+            <location file="tinyxml2.h" line="114" column="1"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cerrno&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cerrno&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="8" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstdlib&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstdlib&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="9" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstring&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstring&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="10" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;ctime&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;ctime&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="11" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sys/stat.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sys/stat.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="20" column="3"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sys/types.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sys/types.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="21" column="3"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="0" column="0"/>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;DynArray &lt; char , 10 &gt;::_pool&apos; is not initialized in the constructor." verbose="Member variable &apos;DynArray &lt; char , 10 &gt;::_pool&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="xmltest.cpp">
+            <location file="tinyxml2.h" line="206" column="5"/>
+            <symbol>DynArray &lt; char , 10 &gt;::_pool</symbol>
+        </error>
+        <error id="functionStatic" severity="style" msg="The member function &apos;main::::TestUtil::TestParseError&apos; can be static." verbose="The member function &apos;main::::TestUtil::TestParseError&apos; can be static." cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2536" column="18"/>
+            <symbol>main::::TestUtil::TestParseError</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;VisitEnter&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;VisitEnter&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2573" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="482" column="18" info="Virtual function in base class"/>
+            <symbol>VisitEnter</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;VisitEnter&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;VisitEnter&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2578" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="491" column="18" info="Virtual function in base class"/>
+            <symbol>VisitEnter</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2585" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="500" column="18" info="Virtual function in base class"/>
+            <symbol>Visit</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2590" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="504" column="18" info="Virtual function in base class"/>
+            <symbol>Visit</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2595" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="508" column="18" info="Virtual function in base class"/>
+            <symbol>Visit</symbol>
+        </error>
+        <error id="missingOverride" severity="style" msg="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." verbose="The function &apos;Visit&apos; overrides a function in a base class but is not marked with a &apos;override&apos; specifier." file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2600" column="18" info="Function in derived class"/>
+            <location file="tinyxml2.h" line="512" column="18" info="Virtual function in base class"/>
+            <symbol>Visit</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;blank==0&apos; is always true" verbose="Condition &apos;blank==0&apos; is always true" cwe="571" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2513" column="45" info="Condition &apos;blank==0&apos; is always true"/>
+            <location file="xmltest.cpp" line="2508" column="11" info="Assuming that condition &apos;blank&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: printerfp" verbose="If resource allocation fails, then there is a possible null pointer dereference: printerfp" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="979" column="11" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="967" column="27" info="Assignment &apos;printerfp=std::fopen(&quot;resources/out/printer.xml&quot;,&quot;w&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="967" column="27" info="Assuming allocation function fails"/>
+            <symbol>printerfp</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: fp1" verbose="If resource allocation fails, then there is a possible null pointer dereference: fp1" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1050" column="11" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="1005" column="21" info="Assignment &apos;fp1=std::fopen(&quot;resources/out/printer_1.xml&quot;,&quot;w&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="1005" column="21" info="Assuming allocation function fails"/>
+            <symbol>fp1</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: perfFP" verbose="If resource allocation fails, then there is a possible null pointer dereference: perfFP" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2748" column="9" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assignment &apos;perfFP=std::fopen(&quot;resources/dream.xml&quot;,&quot;r&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assuming allocation function fails"/>
+            <symbol>perfFP</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: perfFP" verbose="If resource allocation fails, then there is a possible null pointer dereference: perfFP" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2749" column="21" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assignment &apos;perfFP=std::fopen(&quot;resources/dream.xml&quot;,&quot;r&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assuming allocation function fails"/>
+            <symbol>perfFP</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: perfFP" verbose="If resource allocation fails, then there is a possible null pointer dereference: perfFP" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2750" column="9" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assignment &apos;perfFP=std::fopen(&quot;resources/dream.xml&quot;,&quot;r&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assuming allocation function fails"/>
+            <symbol>perfFP</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: perfFP" verbose="If resource allocation fails, then there is a possible null pointer dereference: perfFP" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2754" column="42" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assignment &apos;perfFP=std::fopen(&quot;resources/dream.xml&quot;,&quot;r&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assuming allocation function fails"/>
+            <symbol>perfFP</symbol>
+        </error>
+        <error id="nullPointerOutOfResources" severity="warning" msg="If resource allocation fails, then there is a possible null pointer dereference: perfFP" verbose="If resource allocation fails, then there is a possible null pointer dereference: perfFP" cwe="476" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2756" column="10" info="Null pointer dereference"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assignment &apos;perfFP=std::fopen(&quot;resources/dream.xml&quot;,&quot;r&quot;)&apos;, assigned value is 0"/>
+            <location file="xmltest.cpp" line="2746" column="23" info="Assuming allocation function fails"/>
+            <symbol>perfFP</symbol>
+        </error>
+        <error id="constParameterReference" severity="style" msg="Parameter &apos;doc&apos; can be declared as reference to const" verbose="Parameter &apos;doc&apos; can be declared as reference to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2606" column="68" info="Parameter &apos;doc&apos; can be declared as reference to const"/>
+            <symbol>doc</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;textNode&apos; can be declared as pointer to const" verbose="Variable &apos;textNode&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="168" column="11" info="Variable &apos;textNode&apos; can be declared as pointer to const"/>
+            <symbol>textNode</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;attributeApproachElement&apos; can be declared as pointer to const" verbose="Variable &apos;attributeApproachElement&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="255" column="14" info="Variable &apos;attributeApproachElement&apos; can be declared as pointer to const"/>
+            <symbol>attributeApproachElement</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;firstAfterInsertion&apos; can be declared as pointer to const" verbose="Variable &apos;firstAfterInsertion&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="446" column="12" info="Variable &apos;firstAfterInsertion&apos; can be declared as pointer to const"/>
+            <symbol>firstAfterInsertion</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;lastAfterInsertion&apos; can be declared as pointer to const" verbose="Variable &apos;lastAfterInsertion&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="451" column="12" info="Variable &apos;lastAfterInsertion&apos; can be declared as pointer to const"/>
+            <symbol>lastAfterInsertion</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;middleAfterInsertion&apos; can be declared as pointer to const" verbose="Variable &apos;middleAfterInsertion&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="456" column="12" info="Variable &apos;middleAfterInsertion&apos; can be declared as pointer to const"/>
+            <symbol>middleAfterInsertion</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="590" column="15" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;element&apos; can be declared as pointer to const" verbose="Variable &apos;element&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="674" column="15" info="Variable &apos;element&apos; can be declared as pointer to const"/>
+            <symbol>element</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;text&apos; can be declared as pointer to const" verbose="Variable &apos;text&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="686" column="12" info="Variable &apos;text&apos; can be declared as pointer to const"/>
+            <symbol>text</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;childNode1&apos; can be declared as pointer to const" verbose="Variable &apos;childNode1&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1153" column="12" info="Variable &apos;childNode1&apos; can be declared as pointer to const"/>
+            <symbol>childNode1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;psg&apos; can be declared as pointer to const" verbose="Variable &apos;psg&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1173" column="15" info="Variable &apos;psg&apos; can be declared as pointer to const"/>
+            <symbol>psg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;text&apos; can be declared as pointer to const" verbose="Variable &apos;text&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1241" column="12" info="Variable &apos;text&apos; can be declared as pointer to const"/>
+            <symbol>text</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;comment&apos; can be declared as pointer to const" verbose="Variable &apos;comment&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1280" column="15" info="Variable &apos;comment&apos; can be declared as pointer to const"/>
+            <symbol>comment</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;c0&apos; can be declared as pointer to const" verbose="Variable &apos;c0&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1364" column="15" info="Variable &apos;c0&apos; can be declared as pointer to const"/>
+            <symbol>c0</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;c1&apos; can be declared as pointer to const" verbose="Variable &apos;c1&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1365" column="15" info="Variable &apos;c1&apos; can be declared as pointer to const"/>
+            <symbol>c1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1581" column="15" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele1&apos; can be declared as pointer to const" verbose="Variable &apos;ele1&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1597" column="15" info="Variable &apos;ele1&apos; can be declared as pointer to const"/>
+            <symbol>ele1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1611" column="16" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="1618" column="16" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2056" column="15" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ele&apos; can be declared as pointer to const" verbose="Variable &apos;ele&apos; can be declared as pointer to const" cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2066" column="15" info="Variable &apos;ele&apos; can be declared as pointer to const"/>
+            <symbol>ele</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;doc&apos; is assigned a value that is never used." verbose="Variable &apos;doc&apos; is assigned a value that is never used." cwe="563" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="322" column="19"/>
+            <symbol>doc</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;crtdbg.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;crtdbg.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="14" column="3"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;windows.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;windows.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="xmltest.cpp" line="16" column="3"/>
+        </error>
+        <error id="cstyleCast" severity="style" msg="C-style pointer casting" verbose="C-style pointer casting detected. C++ offers four different kinds of casts as replacements: static_cast, const_cast, dynamic_cast and reinterpret_cast. A C-style cast could evaluate to any of those automatically, thus it is considered safer if the programmer explicitly states which kind of cast is expected." cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2743" column="29"/>
+        </error>
+        <error id="cstyleCast" severity="style" msg="C-style pointer casting" verbose="C-style pointer casting detected. C++ offers four different kinds of casts as replacements: static_cast, const_cast, dynamic_cast and reinterpret_cast. A C-style cast could evaluate to any of those automatically, thus it is considered safer if the programmer explicitly states which kind of cast is expected." cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2760" column="27"/>
+        </error>
+        <error id="cstyleCast" severity="style" msg="C-style pointer casting" verbose="C-style pointer casting detected. C++ offers four different kinds of casts as replacements: static_cast, const_cast, dynamic_cast and reinterpret_cast. A C-style cast could evaluate to any of those automatically, thus it is considered safer if the programmer explicitly states which kind of cast is expected." cwe="398" file0="xmltest.cpp">
+            <location file="xmltest.cpp" line="2772" column="27"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations." verbose="Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations." cwe="398">
+            <location file="xmltest.cpp" line="0" column="0"/>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;ChildElementCount&apos; is never used." verbose="The function &apos;ChildElementCount&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="845" column="14"/>
+            <symbol>ChildElementCount</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;InsertNewChildElement&apos; is never used." verbose="The function &apos;InsertNewChildElement&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="2063" column="25"/>
+            <symbol>InsertNewChildElement</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;InsertNewComment&apos; is never used." verbose="The function &apos;InsertNewComment&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="2069" column="25"/>
+            <symbol>InsertNewComment</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;InsertNewText&apos; is never used." verbose="The function &apos;InsertNewText&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="2075" column="22"/>
+            <symbol>InsertNewText</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;InsertNewDeclaration&apos; is never used." verbose="The function &apos;InsertNewDeclaration&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="2081" column="29"/>
+            <symbol>InsertNewDeclaration</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;InsertNewUnknown&apos; is never used." verbose="The function &apos;InsertNewUnknown&apos; is never used." cwe="561">
+            <location file="tinyxml2.cpp" line="2087" column="25"/>
+            <symbol>InsertNewUnknown</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;PopArr&apos; is never used." verbose="The function &apos;PopArr&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="244" column="10"/>
+            <symbol>PopArr</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;PeekTop&apos; is never used." verbose="The function &apos;PeekTop&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="263" column="14"/>
+            <symbol>PeekTop</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;Capacity&apos; is never used." verbose="The function &apos;Capacity&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="272" column="12"/>
+            <symbol>Capacity</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;Trace&apos; is never used." verbose="The function &apos;Trace&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="408" column="10"/>
+            <symbol>Trace</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;LinkEndChild&apos; is never used." verbose="The function &apos;LinkEndChild&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="846" column="14"/>
+            <symbol>LinkEndChild</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;FloatValue&apos; is never used." verbose="The function &apos;FloatValue&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="1200" column="12"/>
+            <symbol>FloatValue</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;ToNode&apos; is never used." verbose="The function &apos;ToNode&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="2106" column="14"/>
+            <symbol>ToNode</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;ClearBuffer&apos; is never used." verbose="The function &apos;ClearBuffer&apos; is never used." cwe="561">
+            <location file="tinyxml2.h" line="2328" column="10"/>
+            <symbol>ClearBuffer</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

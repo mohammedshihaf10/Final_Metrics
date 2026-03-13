@@ -1,0 +1,5 @@
+{
+  "name": "jscpd",
+  "language": "javascript",
+  "technique": "Code Duplication"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pitest",
+  "technique": "Mutation Score",
+  "language": "Java",
+  "install": {
+    "type": "maven_plugin",
+    "plugin": "org.pitest:pitest-maven"
+  }
+}

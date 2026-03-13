@@ -1,0 +1,6 @@
+{
+  "name": "cflow + lcov",
+  "kind": "system-combination",
+  "language": "c",
+  "purpose": "path and call-path analysis"
+}

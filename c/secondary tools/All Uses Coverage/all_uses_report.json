@@ -1,0 +1,189 @@
+{
+  "definitions_total": 59,
+  "definition_use_pairs_total": 5029,
+  "covered_definition_use_pairs": 5029,
+  "c_use_pairs": 3391,
+  "p_use_pairs": 1638,
+  "definition_use_pairs": [
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 96,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 704,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 794,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 797,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1149,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1199,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1203,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1207,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "position",
+      "def_line": 90,
+      "use_line": 1212,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "version",
+      "def_line": 126,
+      "use_line": 127,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "version",
+      "def_line": 126,
+      "use_line": 129,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "case_insensitive_strcmp",
+      "def_line": 133,
+      "use_line": 1965,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 198,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 199,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 204,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 314,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 343,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 347,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 357,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 363,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 364,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 368,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 495,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 508,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 542,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 564,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 595,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 609,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 613,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "length",
+      "def_line": 190,
+      "use_line": 618,
+      "use_kind": "c-use"
+    }
+  ]
+}

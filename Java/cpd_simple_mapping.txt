@@ -1,0 +1,101 @@
+cpd notebook output to classification mapping
+=============================================
+
+Representative raw data from notebook output
+--------------------------------------------
+
+cpd text output
+```text
+Found a 12 line (65 tokens) duplication in the following files:
+Starting at line 5 of src/main/java/com/example/Calculator.java
+Starting at line 6 of src/main/java/com/example/DiscountService.java
+```
+
+This file shows which metrics from the output of
+cpd_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- CPD text report output
+
+Final classification
+--------------------
+1. Maintainability Testing
+2. Defect Propagation Risk Detection
+3. Refactoring Identification
+4. Code Quality Assessment
+5. Test Maintenance Reduction (partial)
+6. Refactoring Opportunity Detection
+7. Risk-based testing prioritization (partial)
+
+Notebook output files used
+--------------------------
+- D:\Projects\Java\raw_outputs\cpd_raw.txt
+
+Mapping
+-------
+
+Maintainability Testing
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated line count
+  - CPD text output -> token count
+- final mapping:
+  - Maintainability Testing = Duplicate code indicates maintainability burden
+
+Defect Propagation Risk Detection
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated files and line ranges
+- final mapping:
+  - Defect Propagation Risk Detection = Bugs may propagate across duplicated regions
+
+Refactoring Identification
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated files and line ranges
+- final mapping:
+  - Refactoring Identification = Duplicate regions are refactoring candidates
+
+Code Quality Assessment
+- maps to these notebook output metrics:
+  - CPD text output -> number of duplicates
+  - CPD text output -> duplicated token count
+- final mapping:
+  - Code Quality Assessment = More duplication implies lower structural quality
+
+Test Maintenance Reduction (partial)
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated files and line ranges
+- final mapping:
+  - Test Maintenance Reduction = Partial; deduplication can reduce repeated test effort
+
+Refactoring Opportunity Detection
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated files and line ranges
+- final mapping:
+  - Refactoring Opportunity Detection = Duplicate blocks identify extractable logic
+
+Risk-based testing prioritization (partial)
+- maps to these notebook output metrics:
+  - CPD text output -> duplicated files and line ranges
+- final mapping:
+  - Risk-based testing prioritization = Partial; duplicated hotspots deserve more testing attention
+
+Current result from your notebook output
+----------------------------------------
+- Available after running `cpd_notebook.ipynb`
+
+Final classification result
+---------------------------
+- All classifications above = Pending notebook execution
+
+Short version
+-------------
+- CPD -> duplicate blocks, token counts, file pairs
+
+Not covered by CPD
+------------------
+- Statement Coverage -> not available from CPD notebook output
+- Security Vulnerability detection -> not available from CPD notebook output
+
+Parameters from output used for mapping
+---------------------------------------
+- CPD text output -> duplicated lines, tokens, files, start lines

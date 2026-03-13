@@ -1,0 +1,9 @@
+{
+  "name": "secondary-pydriller",
+  "entrypoint": [
+    ".venv/Scripts/python.exe",
+    "analyze_churn.py"
+  ],
+  "kind": "secondary",
+  "language": "csharp"
+}

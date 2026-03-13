@@ -1,0 +1,10 @@
+{
+  "name": "cpd",
+  "technique": "Code Duplication",
+  "language": "Java",
+  "install": {
+    "type": "jar",
+    "url": "https://repo1.maven.org/maven2/net/sourceforge/pmd/pmd-dist/7.10.0/pmd-dist-7.10.0.jar",
+    "archive_name": "pmd-dist-7.10.0.jar"
+  }
+}

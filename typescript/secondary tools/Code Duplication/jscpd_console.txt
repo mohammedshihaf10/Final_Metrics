@@ -1,0 +1,16 @@
+Error: ENOENT: no such file or directory, lstat 'D:\Projects\sample repo\typescript\secondary tools\zod'
+[90m    at realpathSync (node:fs:2786:29)[39m
+    at [90mD:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4m@jscpd\finder[24m\dist\index.js:191:47
+    at Array.map (<anonymous>)
+    at getFilesToDetect [90m(D:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4m@jscpd\finder[24m\dist\index.js:190:45[90m)[39m
+    at detectClones [90m(D:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4mjscpd[24m\dist\chunk-KQBDNALU.js:319:42[90m)[39m
+    at jscpd [90m(D:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4mjscpd[24m\dist\chunk-KQBDNALU.js:360:12[90m)[39m
+    at [90mD:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4mjscpd[24m\dist\bin\jscpd.js:9:34
+    at Object.<anonymous> [90m(D:\Projects\sample repo\typescript\secondary tools\Code Duplication\[39mtools\jscpd\node_modules\[4mjscpd[24m\dist\bin\jscpd.js:14:3[90m)[39m
+[90m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m
+[90m    at Object..js (node:internal/modules/cjs/loader:1839:10)[39m {
+  errno: [33m-4058[39m,
+  code: [32m'ENOENT'[39m,
+  syscall: [32m'lstat'[39m,
+  path: [32m'D:\\Projects\\sample repo\\typescript\\secondary tools\\zod'[39m
+}

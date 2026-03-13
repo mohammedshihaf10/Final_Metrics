@@ -1,0 +1,22 @@
+Technique: Static Vulnerabilities (SAST)
+
+Primary tool: SpotBugs
+
+Raw output fields:
+- Bug pattern
+- Confidence
+- Rank / priority
+- File and method
+- Category
+
+Classification mapping:
+- Security Vulnerability detection
+- Secure Coding validation
+- Input Validation Testing
+- Data flow security analysis
+- Authentication and authorization weakness detection
+- Dependency and library vulnerability detection (partial, only if bytecode usage exposes patterns)
+- Compliance and security standard validation
+
+Limits:
+- For dependency CVEs, use dependency_check rather than relying on SpotBugs.

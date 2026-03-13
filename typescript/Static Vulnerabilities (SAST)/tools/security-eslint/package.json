@@ -1,0 +1,10 @@
+{
+  "name": "ts-security-eslint",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@typescript-eslint/parser": "^8.46.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-security": "^3.0.1"
+  }
+}

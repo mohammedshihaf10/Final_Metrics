@@ -1,0 +1,271 @@
+{
+  "definitions_total": 995,
+  "definition_use_pairs_total": 6375,
+  "covered_definition_use_pairs": 6375,
+  "c_use_pairs": 4524,
+  "p_use_pairs": 1851,
+  "definition_use_pairs": [
+    {
+      "name": "newsize",
+      "def_line": 488,
+      "use_line": 532,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "newsize",
+      "def_line": 488,
+      "use_line": 538,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "newsize",
+      "def_line": 488,
+      "use_line": 564,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 593,
+      "use_line": 635,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 593,
+      "use_line": 636,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 593,
+      "use_line": 647,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 593,
+      "use_line": 651,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "output_pointer",
+      "def_line": 593,
+      "use_line": 653,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "use_line": 607,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "use_line": 611,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "use_line": 618,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "use_line": 621,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "d",
+      "def_line": 594,
+      "use_line": 624,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "use_line": 643,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "use_line": 645,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "use_line": 647,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "use_line": 651,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "i",
+      "def_line": 596,
+      "use_line": 653,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "use_line": 671,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "use_line": 675,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "use_line": 679,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "use_line": 689,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "h",
+      "def_line": 663,
+      "use_line": 693,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 753,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 758,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 764,
+      "use_kind": "p-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 769,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 775,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 781,
+      "use_kind": "c-use"
+    },
+    {
+      "name": "codepoint",
+      "def_line": 700,
+      "use_line": 797,
+      "use_kind": "c-use"
+    }
+  ],
+  "uncovered_definition_use_pairs": [
+    {
+      "name": "require_null_terminated",
+      "def_line": 159
+    },
+    {
+      "name": "cJSON_CreateArray",
+      "def_line": 2243
+    },
+    {
+      "name": "item",
+      "def_line": 235
+    },
+    {
+      "name": "const",
+      "def_line": 169
+    },
+    {
+      "name": "int",
+      "def_line": 194
+    },
+    {
+      "name": "string",
+      "def_line": 244
+    },
+    {
+      "name": "next",
+      "def_line": 1930
+    },
+    {
+      "name": "return",
+      "def_line": 1980
+    },
+    {
+      "name": "NULL",
+      "def_line": 2663
+    },
+    {
+      "name": "sizeof",
+      "def_line": 2885
+    },
+    {
+      "name": "struct",
+      "def_line": 2656
+    },
+    {
+      "name": "long",
+      "def_line": 2698
+    },
+    {
+      "name": "cJSON_Duplicate_rec",
+      "def_line": 2777
+    },
+    {
+      "name": "cJSON_strdup",
+      "def_line": 2816
+    },
+    {
+      "name": "struct",
+      "def_line": 2736
+    },
+    {
+      "name": "child",
+      "def_line": 1896
+    },
+    {
+      "name": "reference",
+      "def_line": 2003
+    },
+    {
+      "name": "size",
+      "def_line": 1897
+    },
+    {
+      "name": "cJSON_AddStringToObject",
+      "def_line": 2205
+    },
+    {
+      "name": "return",
+      "def_line": 2442
+    }
+  ]
+}

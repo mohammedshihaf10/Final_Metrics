@@ -1,0 +1,5 @@
+{
+  "name": "eslint-plugin-sonarjs",
+  "language": "typescript",
+  "purpose": "cognitive complexity analysis"
+}

@@ -1,0 +1,118 @@
+dependency-inventory-audit notebook output to classification mapping
+====================================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dependency-inventory-audit output
+```json
+{
+  "direct_dependencies": [],
+  "embedded_components": [],
+  "build_tools": [
+    "cmake",
+    "ctest",
+    "make"
+  ],
+  "risk_flags": [
+    "no explicit external package declarations in CMakeLists.txt"
+  ]
+}
+```
+
+This file shows which metrics from the output of
+dependency_inventory_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dependency-inventory-audit output
+
+Final classification
+--------------------
+1. Vulnerability dependency detection
+2. Outdated dependency detection
+3. Transitive dependency analysis
+4. License compliance testing
+5. Supply chain security analysis
+6. Dependency health monitoring
+7. Risk Prioritization
+8. Continuous dependency monitoring
+
+Mapping
+-------
+
+Vulnerability dependency detection
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> direct_dependencies, embedded_components, risk_flags
+- final mapping:
+  - Vulnerability dependency detection = Available from dependency-inventory-audit notebook output
+
+Outdated dependency detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Outdated dependency detection = Not available from dependency-inventory-audit notebook output
+
+Transitive dependency analysis
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> embedded_components, build_tools, risk_flags
+- final mapping:
+  - Transitive dependency analysis = Available from dependency-inventory-audit notebook output
+
+License compliance testing
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - License compliance testing = Not available from dependency-inventory-audit notebook output
+
+Supply chain security analysis
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> embedded_components, build_tools, risk_flags
+- final mapping:
+  - Supply chain security analysis = Available from dependency-inventory-audit notebook output
+
+Dependency health monitoring
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Dependency health monitoring = Not available from dependency-inventory-audit notebook output
+
+Risk Prioritization
+- maps to these notebook output metrics:
+  - dependency-inventory-audit output -> risk_flags
+- final mapping:
+  - Risk Prioritization = Available from dependency-inventory-audit notebook output
+
+Continuous dependency monitoring
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Continuous dependency monitoring = Not available from dependency-inventory-audit notebook output
+Current result from your notebook output
+----------------------------------------
+- direct_dependencies = 0
+- embedded_components = 0
+- build_tools = cmake, ctest, make
+- risk_flags = 1
+
+Final classification result
+---------------------------
+- Vulnerability dependency detection = Available
+- Outdated dependency detection = N/A
+- Transitive dependency analysis = Available
+- License compliance testing = N/A
+- Supply chain security analysis = Available
+- Dependency health monitoring = N/A
+- Risk Prioritization = Available
+- Continuous dependency monitoring = N/A
+
+Short version
+-------------
+- Vulnerability dependency detection -> 1 risk flags identified
+- Supply chain security analysis -> build tools seen: cmake, ctest, make
+- Outdated dependency detection -> not available
+- License compliance testing -> not available
+
+Parameters from output used for mapping
+---------------------------------------
+- dependency-inventory-audit output -> direct_dependencies, embedded_components, build_tools, risk_flags

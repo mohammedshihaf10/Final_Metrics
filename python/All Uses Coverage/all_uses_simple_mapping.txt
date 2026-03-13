@@ -1,0 +1,194 @@
+﻿coverage.py + beniget notebook output to classification mapping
+===============================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+all_uses_report.json relevant raw data
+```json
+{
+  "file": "D:\\Projects\\sample repo\\Cyclomatic Complexity\\github-actions-cicd-example\\actionscicd\\somecode.py",
+  "covered_lines": [4, 5, 6, 9, 12, 15, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 32],
+  "missing_lines": [35],
+  "definitions_total": 9,
+  "uses_total": 28,
+  "definition_use_pairs_total": 12,
+  "covered_definition_use_pairs": 12,
+  "c_use_pairs": 10,
+  "p_use_pairs": 2,
+  "definition_use_pairs": [
+    {"name": "arr1", "def_line": 9, "use_line": 12, "use_kind": "c-use", "covered_pair": true},
+    {"name": "file", "def_line": 21, "use_line": 22, "use_kind": "p-use", "covered_pair": true},
+    {"name": "idx", "def_line": 22, "use_line": 23, "use_kind": "p-use", "covered_pair": true}
+  ],
+  "uncovered_definition_use_pairs": []
+}
+```
+
+This file shows which metrics from the output of
+all_uses_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- all_uses_report.json
+
+
+Final classification
+--------------------
+1. Variable definition detection
+2. Computational use detection (c-use)
+3. Predicate use detection (p-use)
+4. Multiple definitions handling
+5. Cross-function use detection
+6. Coverage reporting validation
+7. Definition-use pair identification
+8. Unreachable use detection
+9. All uses coverage verification
+10. Partial uses coverage detection
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\python\All Uses Coverage\all_uses_report.json
+
+
+Mapping
+-------
+
+Variable definition detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definitions_total
+- final mapping:
+  - Variable definition detection = Available from coverage.py + beniget notebook output
+
+
+Computational use detection (c-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> c_use_pairs
+  - all_uses_report.json -> definition_use_pairs[].use_kind = c-use
+- final mapping:
+  - Computational use detection (c-use) = Available from coverage.py + beniget notebook output
+
+
+Predicate use detection (p-use)
+- maps to these notebook output metrics:
+  - all_uses_report.json -> p_use_pairs
+  - all_uses_report.json -> definition_use_pairs[].use_kind = p-use
+- final mapping:
+  - Predicate use detection (p-use) = Available from coverage.py + beniget notebook output
+
+
+Multiple definitions handling
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs_total
+  - all_uses_report.json -> repeated names across multiple use_line values
+- final mapping:
+  - Multiple definitions handling = Available from coverage.py + beniget notebook output
+
+
+Cross-function use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs
+- final mapping:
+  - Cross-function use detection = Not observed from this notebook output
+
+
+Coverage reporting validation
+- maps to these notebook output metrics:
+  - all_uses_report.json -> covered_definition_use_pairs
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Coverage reporting validation = Available from coverage.py + beniget notebook output
+
+
+Definition-use pair identification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> definition_use_pairs[].def_line
+  - all_uses_report.json -> definition_use_pairs[].use_line
+  - all_uses_report.json -> definition_use_pairs[].use_kind
+- final mapping:
+  - Definition-use pair identification = Available from coverage.py + beniget notebook output
+
+
+Unreachable use detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+- final mapping:
+  - Unreachable use detection = Available from coverage.py + beniget notebook output
+
+
+All uses coverage verification
+- maps to these notebook output metrics:
+  - all_uses_report.json -> covered_definition_use_pairs
+  - all_uses_report.json -> definition_use_pairs_total
+- final mapping:
+  - All uses coverage verification = Available from coverage.py + beniget notebook output
+
+
+Partial uses coverage detection
+- maps to these notebook output metrics:
+  - all_uses_report.json -> uncovered_definition_use_pairs
+  - all_uses_report.json -> covered_definition_use_pairs
+- final mapping:
+  - Partial uses coverage detection = Available from coverage.py + beniget notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- all_uses_report.json -> definitions_total = 9
+- all_uses_report.json -> definition_use_pairs_total = 12
+- all_uses_report.json -> covered_definition_use_pairs = 12
+- all_uses_report.json -> c_use_pairs = 10
+- all_uses_report.json -> p_use_pairs = 2
+- all_uses_report.json -> uncovered_definition_use_pairs = []
+
+
+Final classification result
+---------------------------
+- Variable definition detection = Available
+- Computational use detection (c-use) = Available
+- Predicate use detection (p-use) = Available
+- Multiple definitions handling = Available
+- Cross-function use detection = N/A in this sample
+- Coverage reporting validation = Available
+- Definition-use pair identification = Available
+- Unreachable use detection = Available
+- All uses coverage verification = Available
+- Partial uses coverage detection = Available
+
+
+Short version
+-------------
+- Variable definition detection -> definitions_total
+- Computational use detection (c-use) -> c_use_pairs / use_kind
+- Predicate use detection (p-use) -> p_use_pairs / use_kind
+- Multiple definitions handling -> definition_use_pairs_total / repeated uses
+- Cross-function use detection -> not observed in this sample
+- Coverage reporting validation -> covered_definition_use_pairs / uncovered_definition_use_pairs
+- Definition-use pair identification -> def_line / use_line / use_kind
+- Unreachable use detection -> uncovered_definition_use_pairs
+- All uses coverage verification -> covered_definition_use_pairs / definition_use_pairs_total
+- Partial uses coverage detection -> uncovered_definition_use_pairs / covered_definition_use_pairs
+
+
+Not covered by coverage.py + beniget
+------------------------------------
+- Cross-function use detection -> not observed from this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- all_uses_report.json -> covered_lines, missing_lines
+- all_uses_report.json -> definitions_total, uses_total, definition_use_pairs_total, covered_definition_use_pairs
+- all_uses_report.json -> c_use_pairs, p_use_pairs
+- all_uses_report.json -> definition_use_pairs[].def_line, definition_use_pairs[].use_line, definition_use_pairs[].use_kind, definition_use_pairs[].covered_pair
+- all_uses_report.json -> uncovered_definition_use_pairs
+
+Metric derivation
+-----------------
+- definition-use coverage percent = (covered_definition_use_pairs / definition_use_pairs_total) × 100.
+- c-use coverage share = c_use_pairs / definition_use_pairs_total; p-use coverage share = p_use_pairs / definition_use_pairs_total.
+- definition coverage rate = (definitions_covered / definitions_total) × 100 and usage coverage rate = (definitions_with_covered_use / definitions_total) × 100.
+- uncovered definitions are the entries listed in `uncovered_definition_use_pairs`; an empty list (as shown) indicates every definition-use pair was exercised.
+
+

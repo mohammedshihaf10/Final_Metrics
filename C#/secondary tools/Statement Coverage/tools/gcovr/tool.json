@@ -1,0 +1,6 @@
+{
+  "name": "secondary-gcovr",
+  "language": "csharp",
+  "technique": "Statement Coverage",
+  "kind": "secondary"
+}

@@ -1,0 +1,198 @@
+pnpm audit notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+dependency_risk.json relevant raw data
+```json
+{
+  "audit_returncode": 1,
+  "tree_returncode": 0,
+  "top_level_dependencies": 34,
+  "transitive_dependencies": 1946,
+  "vulnerability_summary": {
+    "info": 0,
+    "low": 4,
+    "moderate": 7,
+    "high": 26,
+    "critical": 1
+  }
+}
+```
+
+pnpm_audit.json relevant raw data
+```json
+{
+  "actions": [
+    {
+      "action": "update",
+      "module": "dependency-tree",
+      "target": "11.4.0"
+    }
+  ]
+}
+```
+
+pnpm_list.json relevant raw data
+```json
+[
+  {
+    "path": "D:\\Projects\\sample repo\\typescript\\zod",
+    "private": true,
+    "devDependencies": {
+      "typescript": {
+        "version": "5.5.4"
+      },
+      "vitest": {
+        "version": "4.0.10"
+      }
+    }
+  }
+]
+```
+
+This file shows which metrics from the output of
+pnpm_audit_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- dependency_risk.json
+- pnpm_audit.json
+- pnpm_list.json
+
+
+Final classification
+--------------------
+1. Vulnerability dependency detection
+2. Outdated dependency detection
+3. Transitive dependency analysis
+4. License compliance testing
+5. Supply chain security analysis
+6. Dependency health monitoring
+7. Risk Prioritization
+8. Continuous dependency monitoring
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Dependency Risk (SCA)\pnpm_audit_report\dependency_risk.json
+- D:\Projects\sample repo\typescript\Dependency Risk (SCA)\pnpm_audit_report\pnpm_audit.json
+- D:\Projects\sample repo\typescript\Dependency Risk (SCA)\pnpm_audit_report\pnpm_list.json
+
+
+Mapping
+-------
+
+Vulnerability dependency detection
+- maps to these notebook output metrics:
+  - dependency_risk.json -> vulnerability_summary
+  - pnpm_audit.json -> actions[]
+- final mapping:
+  - Vulnerability dependency detection = Available from pnpm audit notebook output
+
+
+Outdated dependency detection
+- maps to these notebook output metrics:
+  - pnpm_audit.json -> actions[].module
+  - pnpm_audit.json -> actions[].target
+- final mapping:
+  - Outdated dependency detection = Available from pnpm audit notebook output
+
+
+Transitive dependency analysis
+- maps to these notebook output metrics:
+  - dependency_risk.json -> transitive_dependencies
+  - pnpm_list.json -> dependency tree
+- final mapping:
+  - Transitive dependency analysis = Available from pnpm audit notebook output
+
+
+License compliance testing
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - License compliance testing = Not available from pnpm audit notebook output
+
+
+Supply chain security analysis
+- maps to these notebook output metrics:
+  - dependency_risk.json -> top_level_dependencies
+  - dependency_risk.json -> transitive_dependencies
+  - dependency_risk.json -> vulnerability_summary
+- final mapping:
+  - Supply chain security analysis = Available from pnpm audit notebook output
+
+
+Dependency health monitoring
+- maps to these notebook output metrics:
+  - dependency_risk.json -> top_level_dependencies
+  - dependency_risk.json -> transitive_dependencies
+  - dependency_risk.json -> audit_returncode
+- final mapping:
+  - Dependency health monitoring = Available from pnpm audit notebook output
+
+
+Risk Prioritization
+- maps to these notebook output metrics:
+  - dependency_risk.json -> vulnerability_summary.low
+  - dependency_risk.json -> vulnerability_summary.moderate
+  - dependency_risk.json -> vulnerability_summary.high
+  - dependency_risk.json -> vulnerability_summary.critical
+- final mapping:
+  - Risk Prioritization = Available from pnpm audit notebook output
+
+
+Continuous dependency monitoring
+- maps to these notebook output metrics:
+  - dependency_risk.json -> repeatable summary output
+  - pnpm_audit.json -> machine-readable audit output
+  - pnpm_list.json -> machine-readable dependency inventory
+- final mapping:
+  - Continuous dependency monitoring = Available from pnpm audit notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- dependency_risk.json -> top_level_dependencies = 34
+- dependency_risk.json -> transitive_dependencies = 1946
+- dependency_risk.json -> vulnerability_summary.low = 4
+- dependency_risk.json -> vulnerability_summary.moderate = 7
+- dependency_risk.json -> vulnerability_summary.high = 26
+- dependency_risk.json -> vulnerability_summary.critical = 1
+
+
+Final classification result
+---------------------------
+- Vulnerability dependency detection = Available
+- Outdated dependency detection = Available
+- Transitive dependency analysis = Available
+- License compliance testing = N/A
+- Supply chain security analysis = Available
+- Dependency health monitoring = Available
+- Risk Prioritization = Available
+- Continuous dependency monitoring = Available
+
+
+Short version
+-------------
+- Vulnerability dependency detection -> vulnerability_summary / audit actions
+- Outdated dependency detection -> action target updates
+- Transitive dependency analysis -> transitive_dependencies / dependency tree
+- License compliance testing -> not available
+- Supply chain security analysis -> top-level / transitive deps / vulnerability summary
+- Dependency health monitoring -> dependency counts / audit return code
+- Risk Prioritization -> low / moderate / high / critical counts
+- Continuous dependency monitoring -> machine-readable audit and list outputs
+
+
+Not covered by pnpm audit
+-------------------------
+- License compliance testing -> not available from pnpm audit notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- dependency_risk.json -> audit_returncode, tree_returncode, top_level_dependencies, transitive_dependencies, vulnerability_summary.info, vulnerability_summary.low, vulnerability_summary.moderate, vulnerability_summary.high, vulnerability_summary.critical
+- pnpm_audit.json -> actions[].action, actions[].module, actions[].target, actions[].resolves[]
+- pnpm_list.json -> devDependencies, dependency tree, version, path

@@ -1,0 +1,108 @@
+git log --numstat notebook output to classification mapping
+==========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+git churn json output
+```json
+{
+  "summary": {
+    "total_files_touched": 38,
+    "total_commits": 1
+  },
+  "top_file": {
+    "path": ".gitignore",
+    "commit_count": 2,
+    "added_lines": 269,
+    "deleted_lines": 129,
+    "total_churn": 398
+  },
+  "test_file": {
+    "path": "tests/test_somecode.py",
+    "commit_count": 5,
+    "added_lines": 42,
+    "deleted_lines": 15,
+    "total_churn": 57
+  }
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Code Churn\git_churn_report.json`
+
+Final classification
+--------------------
+1. Risk-based testing prioritization
+2. Regression testing focus
+3. Defect prediction
+4. Test case maintenance identification
+5. Change impact analysis
+
+Mapping
+-------
+
+Risk-based testing prioritization
+- maps to:
+  - `summary.total_files_touched`
+  - `top_file.total_churn`
+  - `top_file.commit_count`
+- final mapping:
+  - Risk-based testing prioritization = Available because `.gitignore` and other high-churn files highlight the areas to cover first.
+
+Regression testing focus
+- maps to:
+  - `test_file.commit_count`
+  - `test_file.total_churn`
+- final mapping:
+  - Regression testing focus = Available via the churn data for `tests/test_somecode.py`.
+
+Defect prediction
+- maps to:
+  - `top_file.added_lines`
+  - `top_file.deleted_lines`
+  - `top_file.total_churn`
+- final mapping:
+  - Defect prediction = Available because files with large net churn (269 added + 129 deleted) correspond to increased risk.
+
+Test case maintenance identification
+- maps to:
+  - `test_file.path`
+  - `test_file.total_churn`
+- final mapping:
+  - Test case maintenance identification = Available since test artifacts themselves show measurable churn.
+
+Change impact analysis
+- maps to:
+  - `summary.total_commits`
+  - `summary.total_files_touched`
+- final mapping:
+  - Change impact analysis = Available because the overall scope (38 files touched over 1 commit) indicates how much area changed.
+
+Current result from your notebook output
+----------------------------------------
+- total files touched: 38
+- commits analyzed: 1
+- highest churn file: `.gitignore` with 398 total churn across 2 commits
+- churn in tests: `tests/test_somecode.py` with 57 total churn across 5 commits
+
+Final classification result
+---------------------------
+- Risk-based testing prioritization = Available
+- Regression testing focus = Available
+- Defect prediction = Available
+- Test case maintenance identification = Available
+- Change impact analysis = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `summary.total_files_touched`, `summary.total_commits`
+- `top_file.path`, `top_file.commit_count`, `top_file.added_lines`, `top_file.deleted_lines`, `top_file.total_churn`
+- `test_file.path`, `test_file.commit_count`, `test_file.total_churn`
+
+Metric derivation
+-----------------
+- File risk score = `commit_count + total_churn`; `.gitignore` wins that metric and thus drives the prioritization classification.
+- Regression focus uses the high churn count in `tests/test_somecode.py`, implying test files need careful regression coverage.
+- Change impact is derived from the ratio `total_files_touched / total_commits`, showing how much surface area changed per commit.

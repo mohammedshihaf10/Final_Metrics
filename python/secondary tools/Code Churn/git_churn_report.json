@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "total_files_touched": 29,
+    "total_commits": 2
+  },
+  "top_files": [
+    {
+      "path": ".gitignore",
+      "commit_count": 1,
+      "added_lines": 140,
+      "deleted_lines": 0,
+      "total_churn": 140
+    },
+    {
+      "path": "README.md",
+      "commit_count": 2,
+      "added_lines": 67,
+      "deleted_lines": 0,
+      "total_churn": 67
+    },
+    {
+      "path": ".github/workflows/5_docs_deploy.yml",
+      "commit_count": 1,
+      "added_lines": 60,
+      "deleted_lines": 0,
+      "total_churn": 60
+    },
+    {
+      "path": "docs/source/conf.py",
+      "commit_count": 1,
+      "added_lines": 59,
+      "deleted_lines": 0,
+      "total_churn": 59
+    },
+    {
+      "path": ".github/workflows/2_coverage.yml",
+      "commit_count": 1,
+      "added_lines": 52,
+      "deleted_lines": 0,
+      "total_churn": 52
+    },
+    {
+      "path": ".github/workflows/3_linting.yml",
+      "commit_count": 1,
+      "added_lines": 48,
+      "deleted_lines": 0,
+      "total_churn": 48
+    },
+    {
+      "path": ".github/workflows/6_pypi_release.yml",
+      "commit_count": 1,
+      "added_lines": 44,
+      "deleted_lines": 0,
+      "total_churn": 44
+    },
+    {
+      "path": ".github/workflows/1_tests.yml",
+      "commit_count": 1,
+      "added_lines": 40,
+      "deleted_lines": 0,
+      "total_churn": 40
+    },
+    {
+      "path": ".github/workflows/4_docs_build.yml",
+      "commit_count": 1,
+      "added_lines": 40,
+      "deleted_lines": 0,
+      "total_churn": 40
+    },
+    {
+      "path": "setup.cfg",
+      "commit_count": 1,
+      "added_lines": 40,
+      "deleted_lines": 0,
+      "total_churn": 40
+    }
+  ]
+}

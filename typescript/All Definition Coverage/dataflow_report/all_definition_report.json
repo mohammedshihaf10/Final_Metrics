@@ -1,0 +1,465 @@
+{
+  "mode": "definitions",
+  "definitions_total": 4770,
+  "definitions_covered": 3608,
+  "definitions_with_covered_use": 3331,
+  "definition_use_pairs_total": 464194,
+  "covered_definition_use_pairs": 299807,
+  "uncovered_definition_use_pairs": 164387,
+  "c_use_pairs": 463045,
+  "p_use_pairs": 1149,
+  "uncovered_definitions": [
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeValidationSuite",
+      "def_line": 3
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "MONTHS_31",
+      "def_line": 6
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "MONTHS_30",
+      "def_line": 7
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "simpleDatetimeRegex",
+      "def_line": 9
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeRegexNoLeapYearValidation",
+      "def_line": 10
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeRegexWithLeapYearValidation",
+      "def_line": 12
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "e",
+      "def_line": 52
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "match",
+      "def_line": 29
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "year",
+      "def_line": 33
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "month",
+      "def_line": 34
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "day",
+      "def_line": 35
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "doubleSuite",
+      "def_line": 5
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "manySuite",
+      "def_line": 6
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "aSchema",
+      "def_line": 8
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "objA",
+      "def_line": 11
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "bSchema",
+      "def_line": 15
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "objB",
+      "def_line": 18
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "cSchema",
+      "def_line": 22
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "objC",
+      "def_line": 25
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "dSchema",
+      "def_line": 29
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "double",
+      "def_line": 33
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "many",
+      "def_line": 34
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "e",
+      "def_line": 53
+    },
+    {
+      "file": "v3\\benchmarks\\discriminatedUnion.ts",
+      "name": "e",
+      "def_line": 74
+    },
+    {
+      "file": "v3\\benchmarks\\index.ts",
+      "name": "argv",
+      "def_line": 12
+    },
+    {
+      "file": "v3\\benchmarks\\index.ts",
+      "name": "suites",
+      "def_line": 13
+    },
+    {
+      "file": "v3\\benchmarks\\index.ts",
+      "name": "suite",
+      "def_line": 51
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "suite",
+      "def_line": 3
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "DATA",
+      "def_line": 5
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexA",
+      "def_line": 6
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexB",
+      "def_line": 8
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexC",
+      "def_line": 10
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexD",
+      "def_line": 11
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexE",
+      "def_line": 12
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexF",
+      "def_line": 13
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexG",
+      "def_line": 14
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexH",
+      "def_line": 15
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "ipv4RegexI",
+      "def_line": 16
+    },
+    {
+      "file": "v3\\benchmarks\\ipv4.ts",
+      "name": "e",
+      "def_line": 47
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "emptySuite",
+      "def_line": 5
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "shortSuite",
+      "def_line": 6
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "longSuite",
+      "def_line": 7
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "empty",
+      "def_line": 9
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "short",
+      "def_line": 10
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "long",
+      "def_line": 13
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "e",
+      "def_line": 31
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "e",
+      "def_line": 47
+    },
+    {
+      "file": "v3\\benchmarks\\object.ts",
+      "name": "e",
+      "def_line": 63
+    },
+    {
+      "file": "v3\\benchmarks\\primitives.ts",
+      "name": "val",
+      "def_line": 6
+    }
+  ],
+  "sample_pairs": [
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeValidationSuite",
+      "def_line": 3,
+      "use_line": 53,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeValidationSuite",
+      "def_line": 3,
+      "use_line": 15,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeValidationSuite",
+      "def_line": 3,
+      "use_line": 57,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5,
+      "use_line": 29,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5,
+      "use_line": 26,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5,
+      "use_line": 23,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5,
+      "use_line": 20,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "DATA",
+      "def_line": 5,
+      "use_line": 17,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "MONTHS_31",
+      "def_line": 6,
+      "use_line": 46,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "MONTHS_30",
+      "def_line": 7,
+      "use_line": 43,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "simpleDatetimeRegex",
+      "def_line": 9,
+      "use_line": 29,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "simpleDatetimeRegex",
+      "def_line": 9,
+      "use_line": 20,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeRegexNoLeapYearValidation",
+      "def_line": 10,
+      "use_line": 23,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "datetimeRegexWithLeapYearValidation",
+      "def_line": 12,
+      "use_line": 26,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "e",
+      "def_line": 52,
+      "use_line": 53,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "match",
+      "def_line": 29,
+      "use_line": 30,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "match",
+      "def_line": 29,
+      "use_line": 33,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "match",
+      "def_line": 29,
+      "use_line": 34,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "match",
+      "def_line": 29,
+      "use_line": 35,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "year",
+      "def_line": 33,
+      "use_line": 38,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "year",
+      "def_line": 33,
+      "use_line": 38,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "year",
+      "def_line": 33,
+      "use_line": 38,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "month",
+      "def_line": 34,
+      "use_line": 37,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "month",
+      "def_line": 34,
+      "use_line": 43,
+      "use_kind": "c-use",
+      "covered": false
+    },
+    {
+      "file": "v3\\benchmarks\\datetime.ts",
+      "name": "month",
+      "def_line": 34,
+      "use_line": 46,
+      "use_kind": "c-use",
+      "covered": false
+    }
+  ]
+}

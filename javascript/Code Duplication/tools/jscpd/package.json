@@ -1,0 +1,7 @@
+{
+  "name": "javascript-jscpd-tool",
+  "private": true,
+  "devDependencies": {
+    "jscpd": "^4.0.5"
+  }
+}

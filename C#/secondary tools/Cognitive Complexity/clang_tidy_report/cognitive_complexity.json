@@ -1,0 +1,146 @@
+{
+  "method_count": 97,
+  "max_cognitive_complexity": 7,
+  "top_methods": [
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 150,
+      "end_line": 169,
+      "cognitive_complexity": 7
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 28,
+      "end_line": 46,
+      "cognitive_complexity": 5
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 59,
+      "end_line": 77,
+      "cognitive_complexity": 5
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 53,
+      "end_line": 70,
+      "cognitive_complexity": 5
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstOutOfRangeExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 84,
+      "end_line": 101,
+      "cognitive_complexity": 5
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "function": "Empty",
+      "start_line": 20,
+      "end_line": 33,
+      "cognitive_complexity": 3
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstInvalidFormatExtensions.cs",
+      "function": "InvalidFormat",
+      "start_line": 21,
+      "end_line": 37,
+      "cognitive_complexity": 3
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 211,
+      "end_line": 224,
+      "cognitive_complexity": 3
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstEmptyOrWhiteSpaceExtensions.cs",
+      "function": "WhiteSpace",
+      "start_line": 45,
+      "end_line": 59,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 24,
+      "end_line": 40,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 57,
+      "end_line": 73,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensionsDeprecated.cs",
+      "function": "Obsolete",
+      "start_line": 18,
+      "end_line": 27,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensionsDeprecated.cs",
+      "function": "Obsolete",
+      "start_line": 39,
+      "end_line": 48,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstExpressionExtensionsDeprecated.cs",
+      "function": "Obsolete",
+      "start_line": 61,
+      "end_line": 68,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 132,
+      "end_line": 145,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNegativeExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 273,
+      "end_line": 287,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 21,
+      "end_line": 37,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNotFoundExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 52,
+      "end_line": 69,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 92,
+      "end_line": 106,
+      "cognitive_complexity": 2
+    },
+    {
+      "file": "src\\GuardClauses\\GuardAgainstNullExtensions.cs",
+      "function": "CallerArgumentExpression",
+      "start_line": 121,
+      "end_line": 135,
+      "cognitive_complexity": 2
+    }
+  ]
+}

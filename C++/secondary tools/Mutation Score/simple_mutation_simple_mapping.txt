@@ -1,0 +1,105 @@
+simple-mutation notebook output to classification mapping
+=========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+simple-mutation output
+```json
+{
+  "tested_mutants": 1,
+  "killed_mutants": 1,
+  "survived_mutants": 0,
+  "mutation_score": 100.0,
+  "mutation_description": "replace == with !="
+}
+```
+
+This file shows which metrics from the output of
+simple_mutation_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- simple-mutation output
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Test Case Improvement Identification
+5. Edge Case Detection
+6. Regression Testing Validation
+7. Code Logic Validation
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants, mutation_score
+- final mapping:
+  - Test Suite Effectiveness Evaluation = Available from simple-mutation notebook output
+
+Fault Detection Capability
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants
+- final mapping:
+  - Fault Detection Capability = Available from simple-mutation notebook output
+
+Test Coverage Quality Validation
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants, mutation_score
+- final mapping:
+  - Test Coverage Quality Validation = Available from simple-mutation notebook output
+
+Test Case Improvement Identification
+- maps to these notebook output metrics:
+  - simple-mutation output -> survived_mutants, mutation_description
+- final mapping:
+  - Test Case Improvement Identification = Available from simple-mutation notebook output
+
+Edge Case Detection
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, survived_mutants
+- final mapping:
+  - Edge Case Detection = Available from simple-mutation notebook output
+
+Regression Testing Validation
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, mutation_score
+- final mapping:
+  - Regression Testing Validation = Available from simple-mutation notebook output
+
+Code Logic Validation
+- maps to these notebook output metrics:
+  - simple-mutation output -> mutation_description, killed_mutants, mutation_score
+- final mapping:
+  - Code Logic Validation = Available from simple-mutation notebook output
+Current result from your notebook output
+----------------------------------------
+- tested_mutants = 1
+- killed_mutants = 1
+- survived_mutants = 0
+- mutation_score = 100.0
+- mutation_description = replace == with !=
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Available
+- Fault Detection Capability = Available
+- Test Coverage Quality Validation = Available
+- Test Case Improvement Identification = Available
+- Edge Case Detection = Available
+- Regression Testing Validation = Available
+- Code Logic Validation = Available
+
+Short version
+-------------
+- Test Suite Effectiveness Evaluation -> mutation score 100.0%
+- Fault Detection Capability -> 1 mutants killed out of 1
+- Code Logic Validation -> mutation used: replace == with !=
+
+Parameters from output used for mapping
+---------------------------------------
+- simple-mutation output -> tested_mutants, killed_mutants, survived_mutants, mutation_score, mutation_description

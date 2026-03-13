@@ -1,0 +1,103 @@
+cognitive-ast notebook output to classification mapping
+======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+cognitive-ast json output
+```json
+{
+  "functions": [
+    ["actionscicd\\somecode.py", "add_arrays", 0],
+    ["actionscicd\\somecode.py", "load_datafile", 0],
+    ["actionscicd\\somecode.py", "unused_fn", 0]
+  ],
+  "max_complexity": 0
+}
+```
+
+Generated output used for this mapping
+--------------------------------------
+- `D:\Projects\sample repo\python\secondary tools\Cognitive Complexity\cognitive_ast_report.json`
+
+Final classification
+--------------------
+1. Code Understandability Analysis
+2. Maintainability Evaluation
+3. Testability Analysis
+4. Risk Detection
+5. Refactoring Guidance
+6. Code Review Support
+7. Testing Effort Prioritization
+
+Mapping
+-------
+
+Code Understandability Analysis
+- maps to:
+  - per-function cognitive scores (third element in each tuple)
+- final mapping:
+  - Code Understandability Analysis = Available since all functions reported complexity 0 (easy to read).
+
+Maintainability Evaluation
+- maps to:
+  - `max_complexity`
+- final mapping:
+  - Maintainability Evaluation = Available as the maximum complexity (0) indicates very low risk and good maintainability.
+
+Testability Analysis
+- maps to:
+  - cognitive complexity per function
+- final mapping:
+  - Testability Analysis = Available because zero complexity implies straightforward tests.
+
+Risk Detection
+- maps to:
+  - `max_complexity`
+- final mapping:
+  - Risk Detection = Available; with no functions above zero there are no red-flag risks.
+
+Refactoring Guidance
+- maps to:
+  - per-function listings (names and Complexity)
+- final mapping:
+  - Refactoring Guidance = Available because the tool lists every function in case guidance is needed (even if the values show nothing to refactor).
+
+Code Review Support
+- maps to:
+  - entire `functions` list
+- final mapping:
+  - Code Review Support = Available; reviewers can focus on the documented functions.
+
+Testing Effort Prioritization
+- maps to:
+  - per-function cognitive complexity
+- final mapping:
+  - Testing Effort Prioritization = Available as zero complexity suggests tests can be uniformly distributed.
+
+Current result from your notebook output
+----------------------------------------
+- functions analyzed: `add_arrays`, `load_datafile`, `unused_fn`
+- all cognitive complexity values: 0
+- max_complexity = 0
+
+Final classification result
+---------------------------
+- Code Understandability Analysis = Available
+- Maintainability Evaluation = Available
+- Testability Analysis = Available
+- Risk Detection = Available
+- Refactoring Guidance = Available
+- Code Review Support = Available
+- Testing Effort Prioritization = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- `functions` array (file, name, cognitive_complexity)
+- `max_complexity`
+
+Metric derivation
+-----------------
+- Cognitive complexity per function is reported directly in the third element of each tuple; zero values indicate simple, linear code paths.
+- Maximum complexity is computed by the tool across all functions; a value of 0 anchors the maintainability and risk classifications.
+- The absence of higher complexity numbers means all classifications default to available, but future runs that raise these values will downgrade specific categories.

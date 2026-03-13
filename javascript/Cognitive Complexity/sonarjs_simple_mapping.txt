@@ -1,0 +1,152 @@
+eslint-plugin-sonarjs output to classification mapping
+======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+eslint-plugin-sonarjs summary output
+```json
+{
+  "files": 114,
+  "diagnostics": 59,
+  "rule_counts": {
+    "sonarjs/cognitive-complexity": 59
+  },
+  "top_diagnostics": [
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isDate.js",
+      "line": 24,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 32 to the 5 allowed."
+    },
+    {
+      "file": "D:\\Projects\\sample repo\\javascript\\validator.js\\src\\lib\\isEmail.js",
+      "line": 64,
+      "column": 25,
+      "ruleId": "sonarjs/cognitive-complexity",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 54 to the 5 allowed."
+    }
+  ]
+}
+```
+
+This file shows which metrics from the output of
+sonarjs runner map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- eslint-sonarjs.json
+- cognitive_complexity.json
+
+
+Final classification
+--------------------
+1. Code Understandability Analysis
+2. Maintainability Evaluation
+3. Testability Analysis
+4. Risk Detection
+5. Refactoring Guidance
+6. Code Review Support
+7. Testing Effort Prioritization
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\javascript\Cognitive Complexity\sonarjs_report\eslint-sonarjs.json
+- D:\Projects\sample repo\javascript\Cognitive Complexity\sonarjs_report\cognitive_complexity.json
+
+
+Mapping
+-------
+
+Code Understandability Analysis
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> file, line, ruleId, message
+- final mapping:
+  - Code Understandability Analysis = Available from eslint-plugin-sonarjs output
+
+
+Maintainability Evaluation
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> diagnostics, rule_counts
+  - eslint-sonarjs.json -> cognitive complexity warning locations
+- final mapping:
+  - Maintainability Evaluation = Available from eslint-plugin-sonarjs output
+
+
+Testability Analysis
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> message values with cognitive complexity counts
+- final mapping:
+  - Testability Analysis = Available from eslint-plugin-sonarjs output
+
+
+Risk Detection
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics
+  - eslint-sonarjs.json -> hotspot file and line locations
+- final mapping:
+  - Risk Detection = Available from eslint-plugin-sonarjs output
+
+
+Refactoring Guidance
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> file, line, message
+- final mapping:
+  - Refactoring Guidance = Available from eslint-plugin-sonarjs output
+
+
+Code Review Support
+- maps to these notebook output metrics:
+  - eslint-sonarjs.json -> file path, line, column, message
+- final mapping:
+  - Code Review Support = Available from eslint-plugin-sonarjs output
+
+
+Testing Effort Prioritization
+- maps to these notebook output metrics:
+  - cognitive_complexity.json -> top_diagnostics ordered by severity of cognitive complexity messages
+- final mapping:
+  - Testing Effort Prioritization = Available from eslint-plugin-sonarjs output
+
+
+Current result from your notebook output
+----------------------------------------
+- cognitive_complexity.json -> diagnostics = 59
+- cognitive_complexity.json -> rule_counts.sonarjs/cognitive-complexity = 59
+- top hotspot includes isEmail.js line 64 with cognitive complexity 54
+- top hotspot includes isDate.js line 24 with cognitive complexity 32
+
+
+Final classification result
+---------------------------
+- Code Understandability Analysis = Available
+- Maintainability Evaluation = Available
+- Testability Analysis = Available
+- Risk Detection = Available
+- Refactoring Guidance = Available
+- Code Review Support = Available
+- Testing Effort Prioritization = Available
+
+
+Short version
+-------------
+- Code Understandability Analysis -> file / line / cognitive complexity warning
+- Maintainability Evaluation -> diagnostics / rule counts
+- Testability Analysis -> cognitive complexity values in warning messages
+- Risk Detection -> hotspot files and lines
+- Refactoring Guidance -> message and location
+- Code Review Support -> file / line / column / message
+- Testing Effort Prioritization -> top cognitive hotspots
+
+
+Not covered by eslint-plugin-sonarjs
+------------------------------------
+- Exact per-function cognitive complexity export -> not available from the current output format
+
+
+Parameters from output used for mapping
+---------------------------------------
+- cognitive_complexity.json -> files, diagnostics, rule_counts, top_diagnostics
+- eslint-sonarjs.json -> filePath, line, column, ruleId, message

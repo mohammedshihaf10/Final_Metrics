@@ -1,0 +1,160 @@
+CrossHair notebook output to classification mapping
+===================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+CrossHair cover output
+```text
+route_order(0, True, True)
+route_order(101, False, True)
+route_order(0, True, False)
+route_order(101, False, False)
+```
+
+This file shows which metrics from the output of
+crosshair_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- CrossHair cover output
+
+
+Final classification
+--------------------
+1. Path detection test
+2. Path execution tracking
+3. Complete coverage path verification
+4. Partial path coverage detection
+5. Nested condition path testing
+6. Loop path detection
+7. Unreachable path detection
+8. Exception path handling
+9. Multi function path tracking
+10. CI/CD Integration test
+
+
+Mapping
+-------
+
+Path detection test
+- maps to these notebook output metrics:
+  - CrossHair cover output -> generated concrete input tuples for distinct execution paths
+- final mapping:
+  - Path detection test = Available from CrossHair notebook output
+
+
+Path execution tracking
+- maps to these notebook output metrics:
+  - CrossHair cover output -> multiple route_order(...) calls
+- final mapping:
+  - Path execution tracking = Available from CrossHair notebook output
+
+
+Complete coverage path verification
+- maps to these notebook output metrics:
+  - CrossHair cover output -> separate calls for the discovered path splits
+- final mapping:
+  - Complete coverage path verification = Available from CrossHair notebook output
+
+
+Partial path coverage detection
+- maps to these notebook output metrics:
+  - CrossHair cover output -> discovered path-driving combinations
+- final mapping:
+  - Partial path coverage detection = Available from CrossHair notebook output
+
+
+Nested condition path testing
+- maps to these notebook output metrics:
+  - CrossHair cover output -> boolean combinations over member and express
+- final mapping:
+  - Nested condition path testing = Available from CrossHair notebook output
+
+
+Loop path detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Loop path detection = Not available from CrossHair notebook output
+
+
+Unreachable path detection
+- maps to these notebook output metrics:
+  - CrossHair cover output -> absence of additional generated calls beyond feasible paths
+- final mapping:
+  - Unreachable path detection = Available from CrossHair notebook output
+
+
+Exception path handling
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Exception path handling = Not available from CrossHair notebook output
+
+
+Multi function path tracking
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Multi function path tracking = Not available from CrossHair notebook output
+
+
+CI/CD Integration test
+- maps to these notebook output metrics:
+  - CrossHair cover output -> CLI-generated path examples
+- final mapping:
+  - CI/CD Integration test = Available from CrossHair notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- CrossHair generated 4 concrete calls for route_order
+- the calls cover the high-value path splits in the function
+
+
+Final classification result
+---------------------------
+- Path detection test = Available
+- Path execution tracking = Available
+- Complete coverage path verification = Available
+- Partial path coverage detection = Available
+- Nested condition path testing = Available
+- Loop path detection = N/A
+- Unreachable path detection = Available
+- Exception path handling = N/A
+- Multi function path tracking = N/A
+- CI/CD Integration test = Available
+
+
+Short version
+-------------
+- Path detection test -> generated call examples
+- Path execution tracking -> multiple route_order calls
+- Complete coverage path verification -> discovered path-driving inputs
+- Partial path coverage detection -> generated path combinations
+- Nested condition path testing -> member / express boolean splits
+- Loop path detection -> not available
+- Unreachable path detection -> no extra feasible calls generated
+- Exception path handling -> not available
+- Multi function path tracking -> not available
+- CI/CD Integration test -> scriptable CrossHair CLI output
+
+
+Not covered by CrossHair
+------------------------
+- Loop path detection -> not available from this notebook output
+- Exception path handling -> not available from this notebook output
+- Multi function path tracking -> not available from this notebook output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- CrossHair cover output -> generated call examples
+- CrossHair cover output -> distinct input combinations for branch/path exploration
+
+Metric derivation
+-----------------
+- CrossHair cover output provides generated call examples (raw output); the classification reuses those values directly.
+- CrossHair cover output provides distinct input combinations for branch/path exploration (raw output); the classification reuses those values directly.
+

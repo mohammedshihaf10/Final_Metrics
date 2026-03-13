@@ -1,0 +1,13 @@
+{
+  "name": "pmd",
+  "techniques": [
+    "Cognitive Complexity",
+    "Lint / Rule Violation"
+  ],
+  "language": "Java",
+  "install": {
+    "type": "jar",
+    "url": "https://github.com/pmd/pmd/releases/download/pmd_releases%2F7.10.0/pmd-dist-7.10.0-bin.zip",
+    "archive_name": "pmd-dist-7.10.0-bin.zip"
+  }
+}

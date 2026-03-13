@@ -1,0 +1,13 @@
+{
+  "name": "jacoco",
+  "techniques": [
+    "Statement Coverage",
+    "Branch Coverage"
+  ],
+  "language": "Java",
+  "install": {
+    "type": "jar",
+    "url": "https://repo1.maven.org/maven2/org/jacoco/org.jacoco.cli/0.8.12/org.jacoco.cli-0.8.12-nodeps.jar",
+    "archive_name": "org.jacoco.cli-0.8.12-nodeps.jar"
+  }
+}

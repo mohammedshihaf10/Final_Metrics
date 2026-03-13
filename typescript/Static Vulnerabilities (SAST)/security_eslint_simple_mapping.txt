@@ -1,0 +1,161 @@
+eslint-plugin-security output to classification mapping
+=======================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+security summary output
+```json
+{
+  "files": 277,
+  "diagnostics": 302,
+  "rule_counts": {
+    "security/detect-object-injection": 249,
+    "security/detect-unsafe-regex": 25,
+    "security/detect-non-literal-regexp": 20
+  }
+}
+```
+
+representative security diagnostics
+```json
+[
+  {
+    "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\ZodError.ts",
+    "line": 238,
+    "column": 24,
+    "ruleId": "security/detect-object-injection",
+    "message": "Generic Object Injection Sink"
+  },
+  {
+    "file": "D:\\Projects\\sample repo\\typescript\\zod\\packages\\zod\\src\\v3\\benchmarks\\ipv4.ts",
+    "line": 7,
+    "column": 3,
+    "ruleId": "security/detect-unsafe-regex",
+    "message": "Unsafe Regular Expression"
+  }
+]
+```
+
+This file shows which metrics from the output of
+run_security_eslint.py map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- security-eslint.json
+- security_summary.json
+
+
+Final classification
+--------------------
+1. Security Vulnerability detection
+2. Secure Coding validation
+3. Input Validation Testing
+4. Data flow security analysis
+5. Authentication and authorization weakness detection
+6. Dependency and library vulnerability detection(partial)
+7. Compliance and security standard validation
+
+
+Notebook output files used
+--------------------------
+- D:\Projects\sample repo\typescript\Static Vulnerabilities (SAST)\security_report\security-eslint.json
+- D:\Projects\sample repo\typescript\Static Vulnerabilities (SAST)\security_report\security_summary.json
+
+
+Mapping
+-------
+
+Security Vulnerability detection
+- maps to these notebook output metrics:
+  - security_summary.json -> diagnostics, rule_counts
+  - security-eslint.json -> file path, line, ruleId, message
+- final mapping:
+  - Security Vulnerability detection = Available from eslint-plugin-security output
+
+
+Secure Coding validation
+- maps to these notebook output metrics:
+  - security_summary.json -> security/detect-object-injection
+  - security_summary.json -> security/detect-non-literal-regexp
+  - security_summary.json -> security/detect-unsafe-regex
+- final mapping:
+  - Secure Coding validation = Available from eslint-plugin-security output
+
+
+Input Validation Testing
+- maps to these notebook output metrics:
+  - security-eslint.json -> non-literal regexp findings and unsafe regex findings
+- final mapping:
+  - Input Validation Testing = Available from eslint-plugin-security output
+
+
+Data flow security analysis
+- maps to these notebook output metrics:
+  - security-eslint.json -> object injection sink locations
+- final mapping:
+  - Data flow security analysis = Available from eslint-plugin-security output
+
+
+Authentication and authorization weakness detection
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Authentication and authorization weakness detection = Not available from eslint-plugin-security output
+
+
+Dependency and library vulnerability detection(partial)
+- maps to these notebook output metrics:
+  - none
+- final mapping:
+  - Dependency and library vulnerability detection(partial) = Not available from eslint-plugin-security output
+
+
+Compliance and security standard validation
+- maps to these notebook output metrics:
+  - security_summary.json -> files, diagnostics, rule_counts
+- final mapping:
+  - Compliance and security standard validation = Available from eslint-plugin-security output
+
+
+Current result from your notebook output
+----------------------------------------
+- security_summary.json -> files = 277
+- security_summary.json -> diagnostics = 302
+- security_summary.json -> security/detect-object-injection = 249
+- security_summary.json -> security/detect-unsafe-regex = 25
+- security_summary.json -> security/detect-non-literal-regexp = 20
+
+
+Final classification result
+---------------------------
+- Security Vulnerability detection = Available
+- Secure Coding validation = Available
+- Input Validation Testing = Available
+- Data flow security analysis = Available
+- Authentication and authorization weakness detection = N/A
+- Dependency and library vulnerability detection(partial) = N/A
+- Compliance and security standard validation = Available
+
+
+Short version
+-------------
+- Security Vulnerability detection -> security diagnostics and rule counts
+- Secure Coding validation -> object injection and regex security rules
+- Input Validation Testing -> non-literal regexp and unsafe regex findings
+- Data flow security analysis -> object injection sink locations
+- Authentication and authorization weakness detection -> not available
+- Dependency and library vulnerability detection(partial) -> not available
+- Compliance and security standard validation -> structured security report
+
+
+Not covered by eslint-plugin-security
+-------------------------------------
+- Authentication and authorization weakness detection -> not available from current output
+- Dependency and library vulnerability detection(partial) -> not available from current output
+
+
+Parameters from output used for mapping
+---------------------------------------
+- security_summary.json -> files, diagnostics, rule_counts, top_diagnostics
+- security-eslint.json -> filePath, line, column, ruleId, severity, message

@@ -1,0 +1,12 @@
+{
+  "direct_dependencies": [],
+  "embedded_components": [],
+  "build_tools": [
+    "cmake",
+    "ctest",
+    "make"
+  ],
+  "risk_flags": [
+    "no explicit external package declarations in CMakeLists.txt"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "covered_branches": 3161,
+  "total_branches": 19820,
+  "branch_coverage_percent": 15.95,
+  "sample_call_paths": [
+    "add_item_to_object() -> cJSON_strdup() -> strlen()",
+    "add_item_to_object() -> cJSON_strdup() -> memcpy()",
+    "add_item_to_object() -> add_item_to_array() -> suffix_object()",
+    "create_reference() -> cJSON_New_Item() -> memset()",
+    "print() -> print_value() -> ensure()",
+    "print() -> print_value() -> ensure() -> memcpy()",
+    "print() -> print_value() -> strcpy()",
+    "print() -> print_value() -> print_number()",
+    "print() -> print_value() -> print_number() -> get_decimal_point()",
+    "print() -> print_value() -> print_number() -> get_decimal_point() -> localeconv()",
+    "print() -> print_value() -> print_number() -> isnan()",
+    "print() -> print_value() -> print_number() -> isinf()",
+    "print() -> print_value() -> print_number() -> sprintf()",
+    "print() -> print_value() -> print_number() -> sscanf()",
+    "print() -> print_value() -> print_number() -> compare_double()",
+    "print() -> print_value() -> print_number() -> compare_double() -> fabs()",
+    "print() -> print_value() -> print_number() -> ensure()",
+    "print() -> print_value() -> print_number() -> ensure() -> memcpy()",
+    "print() -> print_value() -> strlen()",
+    "print() -> print_value() -> memcpy()"
+  ],
+  "top_level_functions": 12
+}

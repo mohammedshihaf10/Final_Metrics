@@ -1,0 +1,18 @@
+Technique: Mutation Score
+
+Primary tool: PIT
+
+Raw output fields:
+- Mutation coverage percentage
+- Killed / survived mutants
+- Mutator type
+- File and method
+
+Classification mapping:
+- Test Suite Effectiveness Evaluation
+- Fault Detection Capability
+- Test Coverage Quality Validation
+- Test Case Improvement Identification
+- Edge Case Detection
+- Regression Testing Validation
+- Code Logic Validation

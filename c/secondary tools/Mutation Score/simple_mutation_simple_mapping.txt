@@ -1,0 +1,80 @@
+simple-mutation notebook output to classification mapping
+=========================================================
+
+Actual raw data from notebook output
+------------------------------------
+
+simple-mutation output
+```json
+{
+  "tested_mutants": 1,
+  "killed_mutants": 1,
+  "survived_mutants": 0,
+  "mutation_score": 100.0,
+  "mutation_description": "replace == with !="
+}
+```
+
+This file shows which metrics from the output of
+simple_mutation_notebook.ipynb map to your final classification.
+
+Generated output used for this mapping
+--------------------------------------
+- mutation_summary.json
+
+Final classification
+--------------------
+1. Test Suite Effectiveness Evaluation
+2. Fault Detection Capability
+3. Test Coverage Quality Validation
+4. Edge Case Detection Support
+
+Mapping
+-------
+
+Test Suite Effectiveness Evaluation
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants
+- final mapping:
+  - Test Suite Effectiveness Evaluation = Available from simple-mutation notebook output
+
+
+Fault Detection Capability
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants
+- final mapping:
+  - Fault Detection Capability = Available from simple-mutation notebook output
+
+
+Test Coverage Quality Validation
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants
+- final mapping:
+  - Test Coverage Quality Validation = Available from simple-mutation notebook output
+
+
+Edge Case Detection Support
+- maps to these notebook output metrics:
+  - simple-mutation output -> tested_mutants, killed_mutants, survived_mutants
+- final mapping:
+  - Edge Case Detection Support = Available from simple-mutation notebook output
+
+
+Current result from your notebook output
+----------------------------------------
+- tested_mutants = 1
+- killed_mutants = 1
+- survived_mutants = 0
+- mutation_score = 100.0
+- mutation_description = replace == with !=
+
+Final classification result
+---------------------------
+- Test Suite Effectiveness Evaluation = Available
+- Fault Detection Capability = Available
+- Test Coverage Quality Validation = Available
+- Edge Case Detection Support = Available
+
+Parameters from output used for mapping
+---------------------------------------
+- simple-mutation output -> tested_mutants, killed_mutants, survived_mutants, mutation_score, mutation_description
